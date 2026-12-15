@@ -140,24 +140,26 @@
   .sum .small{font-size:12.5px;color:#a1a1aa;text-align:center}
   .sum .toast{display:none;font-size:13.5px;background:#1f3a2a;border:1px solid #2f6a46;color:#c9f2d8;border-radius:10px;padding:10px}
 
-  /* slot-machine FAQ */
+  /* FAQ: next five (white down arrow) */
   [hidden]{display:none!important}
-  .slot-window{position:relative;overflow:hidden;border-radius:16px}
-  .slot-window.roll .slot-reel{animation:slotRoll .1s linear}
-  .slot-window.land .slot-reel{animation:slotLand .48s cubic-bezier(.2,1.5,.4,1)}
-  @keyframes slotRoll{from{transform:translateY(-35%);filter:blur(4px);opacity:.6}to{transform:translateY(0);filter:blur(1px);opacity:.9}}
-  @keyframes slotLand{0%{transform:translateY(-28%);filter:blur(2px)}100%{transform:none;filter:none}}
-  .slot.spinning .slot-window{box-shadow:inset 0 16px 16px -16px rgba(0,0,0,.3),inset 0 -16px 16px -16px rgba(0,0,0,.3)}
+  .slot-window{position:relative;overflow:hidden;transition:height .7s cubic-bezier(.4,0,.2,1)}
+  .slot-reel{transition:transform .7s cubic-bezier(.4,0,.2,1);will-change:transform}
+  .slot-window.still,.slot-window.still .slot-reel{transition:none}
+  .slot-window.all{overflow:visible;height:auto!important}
   .slot-reel > details[data-topic]::before{content:attr(data-topic);display:block;font-size:11.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--red);margin-bottom:4px}
-  .slot-ctrl{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:24px}
-  .slot-spin{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:14px 26px;font:700 16px Inter,system-ui,sans-serif;cursor:pointer;min-height:48px;box-shadow:0 6px 0 var(--red-dark);transition:transform .1s,box-shadow .1s}
-  .slot-spin:active{transform:translateY(4px);box-shadow:0 2px 0 var(--red-dark)}
-  .slot-spin svg{width:20px;height:20px}
-  .slot.spinning .slot-spin svg{animation:spinIcon .5s linear infinite}
-  @keyframes spinIcon{to{transform:rotate(360deg)}}
+  .slot-ctrl{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:26px}
   .slot-count{font-weight:700;color:var(--gray);font-size:15px;min-width:96px;text-align:center}
-  .linkbtn-x{background:none;border:0;color:var(--red);font:700 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;min-height:32px}
-  @media (prefers-reduced-motion:reduce){.slot-window.roll .slot-reel,.slot-window.land .slot-reel,.slot.spinning .slot-spin svg{animation:none}}
+  .faq-next{position:relative;width:58px;height:58px;border-radius:50%;background:#fff;color:var(--char);border:1.5px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.08);display:grid;place-items:center;cursor:pointer;padding:0;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s}
+  .faq-next svg{width:28px;height:28px;transition:transform .35s}
+  .faq-next:hover,.faq-next:focus-visible{border-color:var(--red);color:var(--red);box-shadow:0 10px 24px rgba(200,16,46,.18)}
+  .faq-next:hover svg{animation:faqNudge 1s ease-in-out infinite}
+  .faq-next.up svg{transform:rotate(180deg)}
+  .faq-next.up:hover svg{animation:none}
+  @keyframes faqNudge{50%{transform:translateY(4px)}}
+  .faq-next-tip{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%);background:var(--char);color:#fff;font:700 12.5px Inter,system-ui,sans-serif;padding:5px 10px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+  .faq-next:hover .faq-next-tip,.faq-next:focus-visible .faq-next-tip{opacity:1}
+  .linkbtn{background:none;border:0;color:var(--red);font:700 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;min-height:32px}
+  @media (prefers-reduced-motion:reduce){.slot-window,.slot-reel{transition:none}.faq-next:hover svg{animation:none}}
   /* rebates by level */
   .rb-title{font-family:var(--display);text-transform:uppercase;font-size:22px;margin:18px 0 4px}
   .rb-found{font-size:15px;color:var(--gray);margin-bottom:12px}
@@ -936,9 +938,9 @@
     <div class="sec-head center" style="text-align:center;margin-left:auto;margin-right:auto">
       <p class="kicker">FAQ</p>
       <h2>Straight answers</h2>
-      <p>28 questions homeowners ask about backup power and solar. Spin for more.</p>
+      <p>28 questions homeowners ask about backup power and solar. Tap the arrow for the next five.</p>
     </div>
-    <div class="slot" data-per="4">
+    <div class="slot" data-per="5">
       <div class="slot-window"><div class="slot-reel">
         <details data-topic="Pricing"><summary>How accurate is the instant price?</summary><p>It's Triton Electric's installed price for a standard install with normal access, based on what you pick. Mark confirms your panel and site, then sends a written price. If your home needs extra work, like a panel upgrade or a long gas line, it's priced in writing first and only done with your OK.</p></details>
         <details data-topic="Pricing"><summary>Can I combine a generator, a battery and solar?</summary><p>Yes. Pick as many systems as you want in the price builder. A common setup is a battery for short outages with a generator that takes over for long ones; the tie-in between them is added to your price automatically.</p></details>
@@ -970,8 +972,8 @@
         <details data-topic="The job"><summary>What areas do you serve?</summary><p>Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek.</p></details>
       </div></div>
       <div class="slot-ctrl">
-        <button type="button" class="slot-spin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>Spin for more answers</button>
-        <span class="slot-count" aria-live="polite">1–4 of 28</span>
+        <span class="slot-count" aria-live="polite">1–5 of 28</span>
+        <button type="button" class="faq-next" aria-label="Show the next 5 answers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="faq-next-tip">Next 5</span></button>
         <button type="button" class="linkbtn slot-all" aria-expanded="false">Show all 28</button>
       </div>
     </div>
@@ -1305,45 +1307,47 @@ var PRICING = {
     });
   })();
 
-  // Slot-machine FAQ: shows a few answers at a time; "Spin" rolls through and lands on the next set.
-  // Every answer stays in the HTML (search engines and AI tools read them all). Reduced motion = instant swap.
+  // FAQ "next five": every answer stays in the HTML (search engines and AI tools read them all).
+  // The window shows one set; the white down arrow slowly slides the list to the next set. "Show all" lists everything.
   (function(){
     [].slice.call(document.querySelectorAll('.slot')).forEach(function(slot){
-      var per = +slot.dataset.per || 4, win = slot.querySelector('.slot-window');
-      var items = [].slice.call(slot.querySelectorAll('.slot-reel > details'));
-      var pages = Math.ceil(items.length / per), cur = 0, busy = false;
-      var count = slot.querySelector('.slot-count'), spin = slot.querySelector('.slot-spin'), all = slot.querySelector('.slot-all');
-      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-      function show(p){
-        items.forEach(function(d, i){ var on = Math.floor(i / per) === p; d.hidden = !on; if (!on) d.open = false; });
-        count.textContent = (p * per + 1) + '–' + Math.min(items.length, (p + 1) * per) + ' of ' + items.length;
+      var per = +slot.dataset.per || 5, win = slot.querySelector('.slot-window'), reel = slot.querySelector('.slot-reel');
+      var items = [].slice.call(reel.querySelectorAll(':scope > details'));
+      var pages = Math.ceil(items.length / per), cur = 0, showingAll = false;
+      var count = slot.querySelector('.slot-count'), next = slot.querySelector('.faq-next'), all = slot.querySelector('.slot-all');
+      function fit(animate){
+        if (showingAll) return;
+        var first = items[cur * per], last = items[Math.min(items.length, (cur + 1) * per) - 1];
+        var top = first.offsetTop, h = last.offsetTop + last.offsetHeight - top;
+        win.classList.toggle('still', !animate);
+        reel.style.transform = 'translateY(' + (-top) + 'px)';
+        win.style.height = h + 'px';
       }
-      function replay(cls){ win.classList.remove('roll', 'land'); void win.offsetWidth; win.classList.add(cls); }
-      show(0);
-      spin.addEventListener('click', function(){
-        if (busy) return;
-        var target = (cur + 1) % pages;
-        if (reduce) { cur = target; show(cur); return; }
-        busy = true; slot.classList.add('spinning');
-        var ticks = 0, total = 7;
-        (function tick(){
-          replay('roll');
-          show((target + 1 + ticks) % pages);           // flick through other sets like reels
-          ticks++;
-          if (ticks < total) setTimeout(tick, 60 + ticks * 22);
-          else setTimeout(function(){
-            cur = target; show(cur); replay('land');
-            setTimeout(function(){ win.classList.remove('land'); slot.classList.remove('spinning'); busy = false; }, 480);
-          }, 120);
-        })();
-      });
+      function setPage(p, animate){
+        cur = p;
+        items.forEach(function(d, i){ var on = Math.floor(i / per) === p; if (!on) d.open = false; d.inert = !on; d.setAttribute('aria-hidden', on ? 'false' : 'true'); });
+        count.textContent = (p * per + 1) + '–' + Math.min(items.length, (p + 1) * per) + ' of ' + items.length;
+        var atEnd = p === pages - 1;
+        next.classList.toggle('up', atEnd);
+        next.setAttribute('aria-label', atEnd ? 'Back to the first answers' : 'Show the next ' + per + ' answers');
+        next.querySelector('.faq-next-tip').textContent = atEnd ? 'Back to top' : 'Next ' + per;
+        fit(animate);
+      }
+      setPage(0, false);
+      next.addEventListener('click', function(){ setPage((cur + 1) % pages, true); });
+      // keep the window the right height when an answer opens or closes, or the screen resizes
+      items.forEach(function(d){ d.addEventListener('toggle', function(){ fit(false); }); });
+      window.addEventListener('resize', function(){ fit(false); });
       all.addEventListener('click', function(){
-        var open = all.getAttribute('aria-expanded') !== 'true';
-        all.setAttribute('aria-expanded', open ? 'true' : 'false');
-        all.textContent = open ? 'Show fewer' : 'Show all ' + items.length;
-        spin.hidden = open;
-        if (open) { items.forEach(function(d){ d.hidden = false; }); count.textContent = 'All ' + items.length + ' answers'; }
-        else show(cur);
+        showingAll = all.getAttribute('aria-expanded') !== 'true';
+        all.setAttribute('aria-expanded', showingAll ? 'true' : 'false');
+        all.textContent = showingAll ? 'Show fewer' : 'Show all ' + items.length;
+        next.hidden = showingAll;
+        if (showingAll) {
+          win.classList.add('all'); win.style.height = ''; reel.style.transform = '';
+          items.forEach(function(d){ d.inert = false; d.setAttribute('aria-hidden', 'false'); });
+          count.textContent = 'All ' + items.length + ' answers';
+        } else { win.classList.remove('all'); setPage(cur, false); }
       });
     });
   })();
