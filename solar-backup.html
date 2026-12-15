@@ -140,6 +140,48 @@
   .sum .small{font-size:12.5px;color:#a1a1aa;text-align:center}
   .sum .toast{display:none;font-size:13.5px;background:#1f3a2a;border:1px solid #2f6a46;color:#c9f2d8;border-radius:10px;padding:10px}
 
+  .trust{background:var(--red);color:#fff}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:18px;padding-bottom:18px}
+  .trust div{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15.5px;justify-content:center}
+  .trust svg{width:26px;height:26px;flex:none}
+  /* warranty + pro polish */
+  ::selection{background:var(--red);color:#fff}
+  h1,h2,h3{text-wrap:balance}
+  .center{text-align:center;margin-left:auto;margin-right:auto}
+  .kicker::before{content:"";display:inline-block;width:22px;height:2px;background:currentColor;margin-right:10px;vertical-align:middle;transform:translateY(-2px)}
+  header{transition:box-shadow .25s ease}
+  header.scrolled{box-shadow:0 8px 28px rgba(0,0,0,.35)}
+  .total,.lines span:last-child{font-variant-numeric:tabular-nums}
+  .reveal{transition:opacity .6s ease,transform .6s ease}
+  .reveal.pre{opacity:0;transform:translateY(18px)}
+  .warranty{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+  .warr-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:stretch}
+  .warr-main,.warr-makers{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 1px 2px rgba(15,15,16,.04),0 12px 32px rgba(15,15,16,.05)}
+  .warr-main{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;border-top:4px solid var(--red)}
+  .warr-main h3,.warr-makers h3{font-size:30px;margin-bottom:8px}
+  .warr-main p{color:var(--gray);font-size:16px}
+  .seal{width:128px;height:128px;border-radius:50%;background:var(--black);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff,0 0 0 7px var(--red),0 10px 26px rgba(200,16,46,.25);text-transform:uppercase;line-height:1}
+  .seal-num{font-family:var(--display);font-weight:800;font-size:52px;color:#fff}
+  .seal-yr{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:3px;color:var(--gold);margin-top:2px}
+  .seal-txt{font-size:9.5px;font-weight:700;letter-spacing:1.2px;margin-top:6px;color:#d6d6dc}
+  .ticks{list-style:none;display:grid;gap:9px;margin-top:16px}
+  .ticks li{position:relative;padding-left:28px;font-size:15px}
+  .ticks li svg{position:absolute;left:0;top:1px;width:19px;height:19px;color:var(--green)}
+  .warr-makers .muted{color:var(--gray);font-size:15px;margin-bottom:14px}
+  .warr-list{display:grid;gap:0}
+  .warr-list > div{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .warr-list > div:first-child{border-top:0}
+  .warr-list dt{font-weight:700;font-size:15px}
+  .warr-list dd b{font-family:var(--display);font-size:24px;font-weight:700;line-height:1;color:var(--black)}
+  .warr-list dd span{display:block;color:var(--gray);font-size:13.5px;margin-top:3px}
+  .warr-makers .fine{font-size:13.5px;color:var(--gray);margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+  .warr-not{text-align:center;color:var(--gray);font-size:14px;margin-top:20px}
+  .sum-warr{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;font-weight:600;color:var(--green);margin:8px 0 6px}
+  .sum-warr svg{width:18px;height:18px;flex:none;margin-top:1px}
+  .sum-warr a{color:inherit}
+  @media (max-width:900px){.warr-grid{grid-template-columns:1fr}}
+  @media (max-width:560px){.warr-main{grid-template-columns:1fr;justify-items:start;padding:24px}.warr-makers{padding:24px}.seal{width:108px;height:108px}.seal-num{font-size:44px}.seal-txt{font-size:8px;letter-spacing:.8px}.warr-list > div{grid-template-columns:1fr;gap:4px}}
+  @media (prefers-reduced-motion:reduce){.reveal,.reveal.pre{transition:none;opacity:1;transform:none}header{transition:none}}
   /* FAQ: next five (white down arrow) */
   [hidden]{display:none!important}
   .slot-window{position:relative;overflow:hidden;transition:height .7s cubic-bezier(.4,0,.2,1)}
@@ -342,6 +384,10 @@
   .foot-badge{width:72px;height:72px;margin-bottom:12px}
   .test-banner{background:#f5b301;color:#0f0f10;text-align:center;font:600 13.5px Inter,system-ui,sans-serif;padding:7px 14px;line-height:1.4}
   .test-banner b{font-weight:800}
+  .test-banner a,.concept-note a,.property a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+  .test-banner a:hover,.concept-note a:hover,.property a:hover{color:var(--red)}
+  .concept-note a:hover,.property a:hover{color:#fff}
+  .property{grid-column:1/-1;color:#7c7c84;font-size:13px;margin-top:-18px}
   footer{background:var(--black);color:#a1a1aa;font-size:14px;padding:44px 0 110px}
   footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
   footer b{color:#fff;display:block;margin-bottom:8px}
@@ -378,238 +424,7 @@
     html{scroll-padding-bottom:80px}
   }
 </style>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "How accurate is the instant price?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It's Triton Electric's installed price for a standard install with normal access, based on what you pick. Mark confirms your panel and site, then sends a written price. If your home needs extra work, like a panel upgrade or a long gas line, it's priced in writing first and only done with your OK."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I combine a generator, a battery and solar?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Pick as many systems as you want in the price builder. A common setup is a battery for short outages with a generator that takes over for long ones; the tie-in between them is added to your price automatically."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Is the transfer switch included?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Every battery, standby generator and EV backup system includes the backup hookup and transfer switch at no extra charge. If you only want a hookup for your own portable generator, that's priced on its own."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Will the final price change after I sign?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Not unless you change what you're getting. The price you sign is the price you pay. If Mark finds something new during the job, he stops, shows you and prices it in writing before doing it."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Should I get a generator or a battery for power outages?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It depends on how long your outages last and what must stay on. A generator runs as long as it has fuel, so it suits multi-day outages and big loads like well pumps. A battery is silent and needs no fuel but runs only until its stored energy is used."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How many batteries do I need?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "One battery usually covers essentials like the fridge, freezer, furnace fan, lights and internet. Two cover most well pumps too, and three run most of a house. Mark sizes it from what must stay on and how long you want it to last."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What size generator do I need?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A 14 kW unit covers essentials and a well pump, a 22 kW unit runs most homes, and a 26 kW unit handles whole-house loads with a shop or electric heat. Mark confirms the size with a load calculation before install."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can a backup system run my well pump?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes, if it's sized for it. Well pumps draw a lot of power when they start, so the generator or battery has to be chosen with the pump in mind. Pick \"Essentials + well\" sizes in the price builder, and Mark confirms before install."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can my electric vehicle back up my house?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Some can. Backup-capable GM EVs and the Ford F-150 Lightning can power a home through a two-way charger and a home backup kit. Other EVs often can't yet, so Mark checks your exact model first."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Is EV home backup better than a home battery?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It can cost less if you already own a backup-capable EV, because the car is the battery. The trade-off is that the car has to be home and charged during an outage. A home battery is always there."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Natural gas or propane for a standby generator?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Natural gas runs as long as the gas line flows and there's no tank to refill. Propane runs from a tank on your property, which suits homes without a gas line. Either one is wired the same way at the panel."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How loud is a standby generator?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It sounds like a loud lawn mower or a large air conditioner while it runs, and it runs a short self-test about once a week. Placement keeps it away from windows and doors and meets the required clearances."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How does a standby generator start in an outage?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "An automatic transfer switch senses the outage, starts the generator and moves your circuits over, usually within seconds. When grid power returns, it switches back and shuts the generator down by itself."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What maintenance does a generator need?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "An oil and filter change and a check-up about once a year, or more often after long outages. The yearly maintenance plan in the price builder covers the first year."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How long will a battery last in an outage?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It depends on its size and what's running. Running only essentials stretches it much longer than running the whole house. Paired with solar, a battery can recharge each sunny day."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Will a battery switch on by itself?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. A home battery takes over automatically and silently when the grid goes down, usually fast enough that most electronics never notice."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Do I need solar to get a battery?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. A battery can stand alone and charge from the grid. Rocky Mountain Power's Wattsmart Battery program also accepts standalone batteries, as long as you're on a Time of Use rate."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Will solar keep my house running during an outage?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Not by itself. Grid-tied solar shuts off during an outage for safety. To keep power on, solar needs a battery and the right equipment to run your home when the grid is down."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What size solar system do I need?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It depends on how much electricity you use. Many Iron County homes land between 6 and 13 kW, while all-electric homes, EV owners and shops go bigger. Mark sizes it from your past power bills."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Roof mount or ground mount?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Roof mount suits most homes and costs less. Ground mount suits acreage, shaded roofs or roofs that face the wrong way, and it's easier to clear of snow."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How does Rocky Mountain Power pay me for extra solar power?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Power your panels send back to the grid earns a credit on your Rocky Mountain Power bill. Mark files the interconnection application so your system is approved before it's turned on."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Are there rebates for batteries and solar?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, Utah's state solar tax credit ended for home solar installed in 2024 or later, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What's the catch with the Wattsmart Battery rebate?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "You agree to a 4-year enrollment where Rocky Mountain Power can draw on your battery at peak times, and you repay part of the rebate if you leave early. It always keeps at least 10% for outages, so plan your battery size with that in mind."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Is the federal solar tax credit still available?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. The 30% residential clean energy credit ended for systems installed after December 31, 2025, according to the IRS. Be careful with any quote that still counts it."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What is a transfer switch and do I need one?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A transfer switch safely moves your home's circuits from utility power to backup power. It keeps backup power from flowing onto the utility lines and is the safe, code-correct way to connect backup power. It's included with every backup system."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Do I need a panel upgrade?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sometimes. Older or full panels may not have room for a transfer switch, solar or a battery. Mark checks on the visit, and you can add a 200 amp panel upgrade in the price builder if you already know you need one."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Who pulls the permits and handles inspection?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Triton Electric pulls the electrical permit and meets the inspector. For solar and batteries, Mark also files the Rocky Mountain Power application before install."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What areas do you serve?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek."
-   }
-  }
- ]
-}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate is the instant price?", "acceptedAnswer": {"@type": "Answer", "text": "It's Triton Electric's installed price for a standard install with normal access, based on what you pick. Mark confirms your panel and site, then sends a written price. If your home needs extra work, like a panel upgrade or a long gas line, it's priced in writing first and only done with your OK."}}, {"@type": "Question", "name": "Can I combine a generator, a battery and solar?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick as many systems as you want in the price builder. A common setup is a battery for short outages with a generator that takes over for long ones; the tie-in between them is added to your price automatically."}}, {"@type": "Question", "name": "Is the transfer switch included?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every battery, standby generator and EV backup system includes the backup hookup and transfer switch at no extra charge. If you only want a hookup for your own portable generator, that's priced on its own."}}, {"@type": "Question", "name": "Will the final price change after I sign?", "acceptedAnswer": {"@type": "Answer", "text": "Not unless you change what you're getting. The price you sign is the price you pay. If Mark finds something new during the job, he stops, shows you and prices it in writing before doing it."}}, {"@type": "Question", "name": "Should I get a generator or a battery for power outages?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how long your outages last and what must stay on. A generator runs as long as it has fuel, so it suits multi-day outages and big loads like well pumps. A battery is silent and needs no fuel but runs only until its stored energy is used."}}, {"@type": "Question", "name": "How many batteries do I need?", "acceptedAnswer": {"@type": "Answer", "text": "One battery usually covers essentials like the fridge, freezer, furnace fan, lights and internet. Two cover most well pumps too, and three run most of a house. Mark sizes it from what must stay on and how long you want it to last."}}, {"@type": "Question", "name": "What size generator do I need?", "acceptedAnswer": {"@type": "Answer", "text": "A 14 kW unit covers essentials and a well pump, a 22 kW unit runs most homes, and a 26 kW unit handles whole-house loads with a shop or electric heat. Mark confirms the size with a load calculation before install."}}, {"@type": "Question", "name": "Can a backup system run my well pump?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if it's sized for it. Well pumps draw a lot of power when they start, so the generator or battery has to be chosen with the pump in mind. Pick \"Essentials + well\" sizes in the price builder, and Mark confirms before install."}}, {"@type": "Question", "name": "Can my electric vehicle back up my house?", "acceptedAnswer": {"@type": "Answer", "text": "Some can. Backup-capable GM EVs and the Ford F-150 Lightning can power a home through a two-way charger and a home backup kit. Other EVs often can't yet, so Mark checks your exact model first."}}, {"@type": "Question", "name": "Is EV home backup better than a home battery?", "acceptedAnswer": {"@type": "Answer", "text": "It can cost less if you already own a backup-capable EV, because the car is the battery. The trade-off is that the car has to be home and charged during an outage. A home battery is always there."}}, {"@type": "Question", "name": "Natural gas or propane for a standby generator?", "acceptedAnswer": {"@type": "Answer", "text": "Natural gas runs as long as the gas line flows and there's no tank to refill. Propane runs from a tank on your property, which suits homes without a gas line. Either one is wired the same way at the panel."}}, {"@type": "Question", "name": "How loud is a standby generator?", "acceptedAnswer": {"@type": "Answer", "text": "It sounds like a loud lawn mower or a large air conditioner while it runs, and it runs a short self-test about once a week. Placement keeps it away from windows and doors and meets the required clearances."}}, {"@type": "Question", "name": "How does a standby generator start in an outage?", "acceptedAnswer": {"@type": "Answer", "text": "An automatic transfer switch senses the outage, starts the generator and moves your circuits over, usually within seconds. When grid power returns, it switches back and shuts the generator down by itself."}}, {"@type": "Question", "name": "What maintenance does a generator need?", "acceptedAnswer": {"@type": "Answer", "text": "An oil and filter change and a check-up about once a year, or more often after long outages. The yearly maintenance plan in the price builder covers the first year."}}, {"@type": "Question", "name": "How long will a battery last in an outage?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on its size and what's running. Running only essentials stretches it much longer than running the whole house. Paired with solar, a battery can recharge each sunny day."}}, {"@type": "Question", "name": "Will a battery switch on by itself?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A home battery takes over automatically and silently when the grid goes down, usually fast enough that most electronics never notice."}}, {"@type": "Question", "name": "Do I need solar to get a battery?", "acceptedAnswer": {"@type": "Answer", "text": "No. A battery can stand alone and charge from the grid. Rocky Mountain Power's Wattsmart Battery program also accepts standalone batteries, as long as you're on a Time of Use rate."}}, {"@type": "Question", "name": "Will solar keep my house running during an outage?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. Grid-tied solar shuts off during an outage for safety. To keep power on, solar needs a battery and the right equipment to run your home when the grid is down."}}, {"@type": "Question", "name": "What size solar system do I need?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how much electricity you use. Many Iron County homes land between 6 and 13 kW, while all-electric homes, EV owners and shops go bigger. Mark sizes it from your past power bills."}}, {"@type": "Question", "name": "Roof mount or ground mount?", "acceptedAnswer": {"@type": "Answer", "text": "Roof mount suits most homes and costs less. Ground mount suits acreage, shaded roofs or roofs that face the wrong way, and it's easier to clear of snow."}}, {"@type": "Question", "name": "How does Rocky Mountain Power pay me for extra solar power?", "acceptedAnswer": {"@type": "Answer", "text": "Power your panels send back to the grid earns a credit on your Rocky Mountain Power bill. Mark files the interconnection application so your system is approved before it's turned on."}}, {"@type": "Question", "name": "Are there rebates for batteries and solar?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, Utah's state solar tax credit ended for home solar installed in 2024 or later, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate."}}, {"@type": "Question", "name": "What's the catch with the Wattsmart Battery rebate?", "acceptedAnswer": {"@type": "Answer", "text": "You agree to a 4-year enrollment where Rocky Mountain Power can draw on your battery at peak times, and you repay part of the rebate if you leave early. It always keeps at least 10% for outages, so plan your battery size with that in mind."}}, {"@type": "Question", "name": "Is the federal solar tax credit still available?", "acceptedAnswer": {"@type": "Answer", "text": "No. The 30% residential clean energy credit ended for systems installed after December 31, 2025, according to the IRS. Be careful with any quote that still counts it."}}, {"@type": "Question", "name": "What is a transfer switch and do I need one?", "acceptedAnswer": {"@type": "Answer", "text": "A transfer switch safely moves your home's circuits from utility power to backup power. It keeps backup power from flowing onto the utility lines and is the safe, code-correct way to connect backup power. It's included with every backup system."}}, {"@type": "Question", "name": "Do I need a panel upgrade?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Older or full panels may not have room for a transfer switch, solar or a battery. Mark checks on the visit, and you can add a 200 amp panel upgrade in the price builder if you already know you need one."}}, {"@type": "Question", "name": "Who pulls the permits and handles inspection?", "acceptedAnswer": {"@type": "Answer", "text": "Triton Electric pulls the electrical permit and meets the inspector. For solar and batteries, Mark also files the Rocky Mountain Power application before install."}}, {"@type": "Question", "name": "What areas do you serve?", "acceptedAnswer": {"@type": "Answer", "text": "Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek."}}, {"@type": "Question", "name": "What warranty comes with my system?", "acceptedAnswer": {"@type": "Answer", "text": "Two. Triton Electric's 1-year workmanship guarantee covers the installation: if anything Mark installed fails within a year because of how it was installed, he fixes it, labor and parts, at no charge. The equipment carries its manufacturer's warranty, typically 5 years or 2,000 hours on a Generac standby generator, 10 to 15 years on a home battery, and 25 years on solar panels and Enphase microinverters. Your written quote lists the exact terms for the brands you pick."}}]}</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -646,7 +461,7 @@
 </script>
 </head>
 <body>
-<div class="test-banner" role="note"><b>Test site by Mindstorm Labs.</b> Not the official Triton Electric website. Prices are samples, and booking and forms don't send anything.</div>
+<div class="test-banner" role="note"><b>Test site by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">Mindstorm Labs</a>.</b> Not the official Triton Electric website. Prices are samples, and booking and forms don't send anything.</div>
 
 <header>
   <div class="wrap nav">
@@ -691,6 +506,15 @@
     </div>
   </div>
 </section>
+
+<div class="trust" role="list" aria-label="Why Triton">
+  <div class="wrap">
+    <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>Utah-Licensed Master Electrician</div>
+    <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>1-Year Workmanship Guarantee</div>
+    <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>Itemized Price in Writing</div>
+    <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>You Deal With the Owner</div>
+  </div>
+</div>
 
 <!-- QUOTE BUILDER: custom system. Pick one or more systems, set each one up, add upgrades, see what's included and your rebates.
      Default numbers are written into the HTML (no-JS fallback, and what search engines and AI tools read); the script re-fills everything from PRICING. -->
@@ -812,7 +636,7 @@
           <div class="step-body" id="inclBody">
             <div class="incl" data-incl="all">
               <h4>With every system</h4>
-              <ul><li>Installed by a Utah-licensed Master Electrician (Mark is on the job)</li><li>Electrical permit and inspection</li><li>Standard placement near your panel</li><li>Startup test and a walkthrough before we leave</li><li>Your itemized price in writing before work starts</li></ul>
+              <ul><li>Installed by a Utah-licensed Master Electrician (Mark is on the job)</li><li>Electrical permit and inspection</li><li>1-year workmanship guarantee on the install (<a href="#warranty">details</a>)</li><li>Standard placement near your panel</li><li>Startup test and a walkthrough before we leave</li><li>Your itemized price in writing before work starts</li></ul>
             </div>
             <div class="incl" data-incl="backup">
               <h4>Backup hookup and transfer switch</h4>
@@ -856,6 +680,7 @@
         <ul class="lines" id="sumLines"><li><span>Standby generator · 22 kW · natural gas</span><span>$18,900</span></li><li><span>Backup hookup + transfer switch</span><span>Included</span></li></ul>
         <p class="tlabel" id="sumLabel">Estimated total, installed</p>
         <p class="total" id="sumTotal" aria-live="polite">$18,900</p>
+        <p class="sum-warr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><span>Includes a 1-year workmanship guarantee plus manufacturer warranties. <a href="#warranty">Details</a></span></p>
         <span class="sample" id="sampleTag">Sample prices for this preview, set at the high end of 2026 market bids. Mark sets the real price list.</span>
         <p class="note" id="sumNote">Standard install. <a href="#not-included">Extra work</a> is priced in writing first, and only done with your OK.</p>
         <div class="rebates" id="sumRebates" hidden><p class="rb-h">Rebates you may qualify for</p><ul id="rbList"></ul><p id="rbAfter">Estimated cost after the rebate, if approved: <strong id="rbAfterAmt"></strong></p></div>
@@ -919,6 +744,39 @@
         </tbody>
       </table>
     </div>
+  </div>
+</section>
+
+<!-- WARRANTY -->
+<section class="warranty" id="warranty">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="kicker">Backed in writing</p>
+      <h2>Two warranties on every install</h2>
+      <p>Mark guarantees the work. The manufacturer guarantees the equipment. Both are on your written quote.</p>
+    </div>
+    <div class="warr-grid">
+      <article class="warr-main">
+        <div class="seal" aria-hidden="true"><span class="seal-num">1</span><span class="seal-yr">Year</span><span class="seal-txt">Workmanship</span></div>
+        <div>
+          <h3>1-Year Workmanship Guarantee</h3>
+          <p>If anything Mark installed fails within a year because of how it was installed, he comes back and makes it right. Labor and parts, no charge.</p>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>Covers the wiring, connections, transfer switch and mounting Mark installs</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>One call to Mark, not a call center</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>In writing on your quote and your final invoice</li></ul>
+        </div>
+      </article>
+      <article class="warr-makers">
+        <h3>Manufacturer warranties</h3>
+        <p class="muted">Typical terms for the equipment we price. Your written quote lists the exact terms for the brand and model you pick.</p>
+        <dl class="warr-list">
+          <div><dt>Standby generator</dt><dd><b>5 years</b> or 2,000 hours<span>Generac residential standby generators</span></dd></div>
+          <div><dt>Home battery</dt><dd><b>10–15 years</b><span>Tesla Powerwall 3: 10 years, keeps at least 70% capacity. Enphase IQ 5P and FranklinWH: 15 years</span></dd></div>
+          <div><dt>Solar panels</dt><dd><b>25 years</b><span>Most panel makers</span></dd></div>
+          <div><dt>Microinverters</dt><dd><b>25 years</b><span>Enphase IQ8</span></dd></div>
+        </dl>
+        <p class="fine">Most manufacturer warranties need the equipment registered and the maker's recommended maintenance. Mark registers your equipment and hands you the warranty paperwork at the final walk-through.</p>
+      </article>
+    </div>
+    <p class="warr-not">The workmanship guarantee doesn't cover storm damage, utility power surges, other people's work, or changes made after the job.</p>
   </div>
 </section>
 
@@ -1021,7 +879,7 @@
     <div class="sec-head center" style="text-align:center;margin-left:auto;margin-right:auto">
       <p class="kicker">FAQ</p>
       <h2>Straight answers</h2>
-      <p>28 questions homeowners ask about backup power and solar. Tap the arrow for the next five.</p>
+      <p>29 questions homeowners ask about backup power and solar. Tap the arrow for the next five.</p>
     </div>
     <div class="slot" data-per="5">
       <div class="slot-window"><div class="slot-reel">
@@ -1053,11 +911,12 @@
         <details data-topic="The job"><summary>Do I need a panel upgrade?</summary><p>Sometimes. Older or full panels may not have room for a transfer switch, solar or a battery. Mark checks on the visit, and you can add a 200 amp panel upgrade in the price builder if you already know you need one.</p></details>
         <details data-topic="The job"><summary>Who pulls the permits and handles inspection?</summary><p>Triton Electric pulls the electrical permit and meets the inspector. For solar and batteries, Mark also files the Rocky Mountain Power application before install.</p></details>
         <details data-topic="The job"><summary>What areas do you serve?</summary><p>Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek.</p></details>
+        <details data-topic="The job"><summary>What warranty comes with my system?</summary><p>Two. Triton Electric's 1-year workmanship guarantee covers the installation: if anything Mark installed fails within a year because of how it was installed, he fixes it, labor and parts, at no charge. The equipment carries its manufacturer's warranty, typically 5 years or 2,000 hours on a Generac standby generator, 10 to 15 years on a home battery, and 25 years on solar panels and Enphase microinverters. Your written quote lists the exact terms for the brands you pick.</p></details>
       </div></div>
       <div class="slot-ctrl">
-        <span class="slot-count" aria-live="polite">1–5 of 28</span>
+        <span class="slot-count" aria-live="polite">1–5 of 29</span>
         <button type="button" class="faq-next" aria-label="Show the next 5 answers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="faq-next-tip">Next 5</span></button>
-        <button type="button" class="linkbtn slot-all" aria-expanded="false">Show all 28</button>
+        <button type="button" class="linkbtn slot-all" aria-expanded="false">Show all 29</button>
       </div>
     </div>
   </div>
@@ -1069,7 +928,8 @@
     <div><img class="foot-badge" src="assets/badge.png" alt="" width="72" height="72"><b>Triton Electric, LLC</b>Backup generators, home batteries &amp; solar for Iron County.<br>3426 South 5175 West, Cedar City, UT 84720<br><a href="tel:4353833570">(435) 383-3570</a></div>
     <div><b>Get help</b><a href="#quote">Get my price</a><br><a href="#outage">Power out?</a><br><a href="index.html">New construction for builders</a></div>
     <div><b>Service area</b>Cedar City · Enoch · Parowan<br>Kanarraville · Brian Head · Duck Creek</div>
-    <p class="concept-note">Sample page by Mindstorm Labs for Triton Electric. Not the official Triton Electric website. Prices on this page are samples, not Triton's price list.</p>
+    <p class="concept-note">Sample page by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">Mindstorm Labs</a> for Triton Electric. Not the official Triton Electric website. Prices on this page are samples, not Triton's price list.</p>
+    <p class="property">Property of <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">mindstormlabs.dev</a></p>
   </div>
 </footer>
 
@@ -1565,6 +1425,22 @@ var PRICING = {
 
   // open "What's included" when someone follows an "Extra work" link
   document.addEventListener('click', function(e){ var a = e.target.closest('a[href="#not-included"]'); if (a) { var s = document.getElementById('st-incl'); if (s) s.open = true; } });
+
+  // polish: header shadow on scroll + gentle reveal of sections below the fold (content stays visible without JS)
+  (function(){
+    var h = document.querySelector('header');
+    function onScroll(){ h.classList.toggle('scrolled', window.scrollY > 8); }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var els = [].slice.call(document.querySelectorAll('section:not(.hero):not(#quote):not(#book):not(#faq) > .wrap > *'));
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.remove('pre'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function(el){
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('reveal', 'pre'); io.observe(el);
+    });
+  })();
 </script>
 </body>
 </html>

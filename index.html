@@ -196,6 +196,44 @@
   .cal-done p{color:var(--gray);margin-bottom:10px}
   .btn-ghost-dark{background:#fff;color:var(--char);border:2px solid var(--char);padding:12px 22px;font-size:16px}
   @media (max-width:600px){.cal-types{grid-template-columns:1fr} form.cal{padding:20px}}
+  /* warranty + pro polish */
+  ::selection{background:var(--red);color:#fff}
+  h1,h2,h3{text-wrap:balance}
+  .center{text-align:center;margin-left:auto;margin-right:auto}
+  .kicker::before{content:"";display:inline-block;width:22px;height:2px;background:currentColor;margin-right:10px;vertical-align:middle;transform:translateY(-2px)}
+  header{transition:box-shadow .25s ease}
+  header.scrolled{box-shadow:0 8px 28px rgba(0,0,0,.35)}
+  .total,.lines span:last-child{font-variant-numeric:tabular-nums}
+  .reveal{transition:opacity .6s ease,transform .6s ease}
+  .reveal.pre{opacity:0;transform:translateY(18px)}
+  .warranty{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+  .warr-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:stretch}
+  .warr-main,.warr-makers{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 1px 2px rgba(15,15,16,.04),0 12px 32px rgba(15,15,16,.05)}
+  .warr-main{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;border-top:4px solid var(--red)}
+  .warr-main h3,.warr-makers h3{font-size:30px;margin-bottom:8px}
+  .warr-main p{color:var(--gray);font-size:16px}
+  .seal{width:128px;height:128px;border-radius:50%;background:var(--black);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff,0 0 0 7px var(--red),0 10px 26px rgba(200,16,46,.25);text-transform:uppercase;line-height:1}
+  .seal-num{font-family:var(--display);font-weight:800;font-size:52px;color:#fff}
+  .seal-yr{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:3px;color:var(--gold);margin-top:2px}
+  .seal-txt{font-size:9.5px;font-weight:700;letter-spacing:1.2px;margin-top:6px;color:#d6d6dc}
+  .ticks{list-style:none;display:grid;gap:9px;margin-top:16px}
+  .ticks li{position:relative;padding-left:28px;font-size:15px}
+  .ticks li svg{position:absolute;left:0;top:1px;width:19px;height:19px;color:var(--green)}
+  .warr-makers .muted{color:var(--gray);font-size:15px;margin-bottom:14px}
+  .warr-list{display:grid;gap:0}
+  .warr-list > div{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .warr-list > div:first-child{border-top:0}
+  .warr-list dt{font-weight:700;font-size:15px}
+  .warr-list dd b{font-family:var(--display);font-size:24px;font-weight:700;line-height:1;color:var(--black)}
+  .warr-list dd span{display:block;color:var(--gray);font-size:13.5px;margin-top:3px}
+  .warr-makers .fine{font-size:13.5px;color:var(--gray);margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+  .warr-not{text-align:center;color:var(--gray);font-size:14px;margin-top:20px}
+  .sum-warr{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;font-weight:600;color:var(--green);margin:8px 0 6px}
+  .sum-warr svg{width:18px;height:18px;flex:none;margin-top:1px}
+  .sum-warr a{color:inherit}
+  @media (max-width:900px){.warr-grid{grid-template-columns:1fr}}
+  @media (max-width:560px){.warr-main{grid-template-columns:1fr;justify-items:start;padding:24px}.warr-makers{padding:24px}.seal{width:108px;height:108px}.seal-num{font-size:44px}.seal-txt{font-size:8px;letter-spacing:.8px}.warr-list > div{grid-template-columns:1fr;gap:4px}}
+  @media (prefers-reduced-motion:reduce){.reveal,.reveal.pre{transition:none;opacity:1;transform:none}header{transition:none}}
   /* FAQ: next five (white down arrow) */
   [hidden]{display:none!important}
   .slot-window{position:relative;overflow:hidden;transition:height .7s cubic-bezier(.4,0,.2,1)}
@@ -235,6 +273,10 @@
   .foot-badge{width:72px;height:72px;margin-bottom:12px}
   .test-banner{background:#f5b301;color:#0f0f10;text-align:center;font:600 13.5px Inter,system-ui,sans-serif;padding:7px 14px;line-height:1.4}
   .test-banner b{font-weight:800}
+  .test-banner a,.concept-note a,.property a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+  .test-banner a:hover,.concept-note a:hover,.property a:hover{color:var(--red)}
+  .concept-note a:hover,.property a:hover{color:#fff}
+  .property{grid-column:1/-1;color:#7c7c84;font-size:13px;margin-top:-18px}
   footer{background:var(--black);color:#a1a1aa;font-size:14px;padding:44px 0 100px}
   footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
   footer b{color:#fff;display:block;margin-bottom:8px}
@@ -271,326 +313,7 @@
     html{scroll-padding-bottom:80px}
   }
 </style>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Does Triton Electric work as a subcontractor for general contractors?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Contractors and home builders are Triton Electric's main clients in Cedar City and Iron County. Mark Martin bids from your plans, schedules rough-in and trim-out around your other trades, and you deal directly with him as the owner and Master Electrician."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Do you work with owner-builders building their own home?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. If you're acting as your own general contractor, Mark reviews your plans, explains what the electrical work involves and when he needs to be on site, and gives you a written bid you can budget around."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Who will I deal with on my job?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Mark Martin, the owner of Triton Electric and a Utah-licensed Master Electrician. He reads the plans, writes the bid and is on the job, so nothing gets lost between a salesperson and a crew."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can Triton handle more than one house at a time?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Tell us how many homes you have going and when each one will be framed. Mark lays out rough-in and trim dates for every house in the bid, so you know up front exactly what he's committing to."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I talk to contractors you've worked with?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Ask for references when you request a bid, and Mark will put you in touch with builders and homeowners whose projects he has wired."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What areas does Triton Electric serve?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek. Building outside that area? Send your plans and ask."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What kinds of projects does Triton Electric take on?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "New homes, additions, remodels and rebuilds, solar installs, and shops and outbuildings. Mark's best work is new construction: the service, the panel and full-house wiring from rough-in to final."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What's included in a Plans-to-Power Bid?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A plan review by Mark, a site walk, a line-by-line written electrical bid, and a schedule matched to your build stages: rough-in, inspection, trim-out and final. Solar can be priced on the same bid."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How does Triton Electric price a new build?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "From your plans, line by line: service and panel, circuits, devices, fixtures and labor. You see what each part of the job costs instead of one lump number, so it's easy to compare bids and drop into your own estimate."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What's included and what's excluded in the bid?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Every bid spells out both. Items that often differ between electricians, like trenching, utility fees, permit fees, fixtures and low-voltage wiring, are marked included or excluded so nothing surprises you later."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Will the final price change after I sign?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Not unless your plans change. The price you sign is the price you pay. If you add or change something mid-build, Mark prices the change in writing before doing it."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How are change orders handled?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "In writing, before the work. If the owner adds a circuit, moves a fixture or upgrades the panel mid-build, Mark prices the change and you approve it first. No surprise extras on the final invoice."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How are payments scheduled?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Payments are tied to build milestones, such as start, rough-in and final, and written into the bid. You pay as each stage of the electrical work is completed."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can the bid include allowances for lighting and fixtures?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. If the owner hasn't picked fixtures yet, the bid can carry line-item allowances for lighting, fans and switches, so the budget holds while choices get made."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "When should I bring an electrician into my build?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "As soon as your plans are final, and well before framing is done. An early bid lets the electrical schedule fit your master schedule and gets the new electrical service request started with the utility."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "When does electrical rough-in happen?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "After framing and usually after plumbing and HVAC rough-in, but before insulation and drywall. Rough-in is when the boxes, wire and panel go in, and the electrical inspection happens before the walls are closed."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Do you schedule around my other trades?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Rough-in, inspection and trim-out dates are set to fit around your framers, plumbers and HVAC, so the electrical work doesn't hold up the next trade."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What happens if rough-in fails inspection?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Mark corrects the items the inspector wrote up and gets the inspection rebooked so drywall can move ahead. Clean, code-correct rough-in is the goal from the first visit."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Will you walk the house to mark switch and outlet locations?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Before rough-in, Mark can walk the framed house with you and the owner to mark switches, outlets, lights, TV locations and floor outlets, so everything ends up where the owner wants it."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Who handles temporary power on the jobsite?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It's spelled out in the bid. Temporary power setup is listed as included or excluded, along with who coordinates the request with Rocky Mountain Power."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What happens at trim-out and final?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Devices, fixtures and the panel are finished, everything is tested, and the final electrical inspection is completed. After that, the utility can set the permanent meter and the house gets power."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What size electrical service does a new home need?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It depends on the home's load: square footage, heating type, a shop, a hot tub and EV chargers all count. Many new homes use a 200-amp service, while larger homes with big electric loads may need 400 amps. Mark sizes it with a load calculation."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What is a load calculation and why does it matter?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A load calculation adds up everything the home will run so the service and panel are sized correctly. Undersize it and the owner pays for an upgrade later. It's also part of what the inspector and the utility review."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can you pre-wire for an EV charger, generator or future shop?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes, and new construction is the cheapest time to do it. Running the circuits or conduit now saves opening finished walls later."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Do you wire smart-home and low-voltage systems?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Smart dimmers, thermostats and security, plus network and phone lines, can go in during rough-in, so you don't need to schedule another trade."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can you wire a detached garage, shop or ADU?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Detached buildings get a properly sized feeder and subpanel, including 240-volt circuits for welders, compressors and other shop tools."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Are surge protection and AFCI/GFCI protection included?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Every circuit is wired to the code the inspector enforces, including AFCI and GFCI protection where it's required. Whole-home surge protection can be added as its own line item in the bid."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Will the panel be labeled?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Every panel gets a clear circuit directory, so the owner and any future electrician know what each breaker controls."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can you add solar to a new build?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. New construction is the easiest time to add solar, because wiring and panel space can be planned for it from the start. Mark prices solar side by side with the electrical."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What does \"solar-ready\" wiring mean?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It means running conduit from the roof to the panel area and leaving panel space for solar during rough-in. Adding solar later is then faster and cleaner, even if the owner isn't ready to buy panels yet."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Does Triton Electric install solar itself?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Solar installation is one of Triton Electric's three core services, alongside new construction electrical and remodels and additions, so the house wiring and the solar come from the same contractor."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can my existing panel handle an addition?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sometimes. Mark checks the panel against the new load (rooms, HVAC, a shop or an EV charger) and tells you in writing whether it fits or needs an upgrade."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Do you rewire older homes?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Mark updates outdated or ungrounded wiring in older homes, often alongside a remodel or addition, and prices it line by line like any other job."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How do you handle surprises inside the walls on a remodel?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Mark stops, shows you what he found, and prices the fix in writing before doing it. You decide how to proceed, and there are no surprise charges."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What do I get at the end of the job?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A labeled panel, a passed final inspection, and a walkthrough of how the panel and any solar or backup equipment work."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How do I book a plan review with Mark?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Use the calendar on this page. Pick a 20-minute plan review call or a 45-minute site walk, choose a day and time, and add your details. Mark texts you to confirm."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What should I have ready for a plan review?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Your plans or a sketch, the address or lot, and your rough timeline for framing and rough-in. If you don't have plans yet, photos of the house or lot work for an addition or remodel."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I send my plans after I book?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. You can attach plans when you book, or reply to Mark's confirmation text with them later."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Should I book a call or a site walk?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Book a call if you have plans and want a bid started. Book a site walk if you're adding on to an existing house or the lot has questions, like the service location or a long run to a shop."
-   }
-  }
- ]
-}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Triton Electric work as a subcontractor for general contractors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Contractors and home builders are Triton Electric's main clients in Cedar City and Iron County. Mark Martin bids from your plans, schedules rough-in and trim-out around your other trades, and you deal directly with him as the owner and Master Electrician."}}, {"@type": "Question", "name": "Do you work with owner-builders building their own home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you're acting as your own general contractor, Mark reviews your plans, explains what the electrical work involves and when he needs to be on site, and gives you a written bid you can budget around."}}, {"@type": "Question", "name": "Who will I deal with on my job?", "acceptedAnswer": {"@type": "Answer", "text": "Mark Martin, the owner of Triton Electric and a Utah-licensed Master Electrician. He reads the plans, writes the bid and is on the job, so nothing gets lost between a salesperson and a crew."}}, {"@type": "Question", "name": "Can Triton handle more than one house at a time?", "acceptedAnswer": {"@type": "Answer", "text": "Tell us how many homes you have going and when each one will be framed. Mark lays out rough-in and trim dates for every house in the bid, so you know up front exactly what he's committing to."}}, {"@type": "Question", "name": "Can I talk to contractors you've worked with?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ask for references when you request a bid, and Mark will put you in touch with builders and homeowners whose projects he has wired."}}, {"@type": "Question", "name": "What areas does Triton Electric serve?", "acceptedAnswer": {"@type": "Answer", "text": "Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek. Building outside that area? Send your plans and ask."}}, {"@type": "Question", "name": "What kinds of projects does Triton Electric take on?", "acceptedAnswer": {"@type": "Answer", "text": "New homes, additions, remodels and rebuilds, solar installs, and shops and outbuildings. Mark's best work is new construction: the service, the panel and full-house wiring from rough-in to final."}}, {"@type": "Question", "name": "What warranty do you give on the electrical work?", "acceptedAnswer": {"@type": "Answer", "text": "Triton Electric gives a 1-year workmanship guarantee from final inspection. If anything Mark installed fails because of how it was installed, he comes back and fixes it, labor and parts, at no charge. Panels, breakers, devices, fixtures and solar equipment also carry their manufacturers' warranties, which pass to the homeowner."}}, {"@type": "Question", "name": "What's included in a Plans-to-Power Bid?", "acceptedAnswer": {"@type": "Answer", "text": "A plan review by Mark, a site walk, a line-by-line written electrical bid, and a schedule matched to your build stages: rough-in, inspection, trim-out and final. Solar can be priced on the same bid."}}, {"@type": "Question", "name": "How does Triton Electric price a new build?", "acceptedAnswer": {"@type": "Answer", "text": "From your plans, line by line: service and panel, circuits, devices, fixtures and labor. You see what each part of the job costs instead of one lump number, so it's easy to compare bids and drop into your own estimate."}}, {"@type": "Question", "name": "What's included and what's excluded in the bid?", "acceptedAnswer": {"@type": "Answer", "text": "Every bid spells out both. Items that often differ between electricians, like trenching, utility fees, permit fees, fixtures and low-voltage wiring, are marked included or excluded so nothing surprises you later."}}, {"@type": "Question", "name": "Will the final price change after I sign?", "acceptedAnswer": {"@type": "Answer", "text": "Not unless your plans change. The price you sign is the price you pay. If you add or change something mid-build, Mark prices the change in writing before doing it."}}, {"@type": "Question", "name": "How are change orders handled?", "acceptedAnswer": {"@type": "Answer", "text": "In writing, before the work. If the owner adds a circuit, moves a fixture or upgrades the panel mid-build, Mark prices the change and you approve it first. No surprise extras on the final invoice."}}, {"@type": "Question", "name": "How are payments scheduled?", "acceptedAnswer": {"@type": "Answer", "text": "Payments are tied to build milestones, such as start, rough-in and final, and written into the bid. You pay as each stage of the electrical work is completed."}}, {"@type": "Question", "name": "Can the bid include allowances for lighting and fixtures?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If the owner hasn't picked fixtures yet, the bid can carry line-item allowances for lighting, fans and switches, so the budget holds while choices get made."}}, {"@type": "Question", "name": "When should I bring an electrician into my build?", "acceptedAnswer": {"@type": "Answer", "text": "As soon as your plans are final, and well before framing is done. An early bid lets the electrical schedule fit your master schedule and gets the new electrical service request started with the utility."}}, {"@type": "Question", "name": "When does electrical rough-in happen?", "acceptedAnswer": {"@type": "Answer", "text": "After framing and usually after plumbing and HVAC rough-in, but before insulation and drywall. Rough-in is when the boxes, wire and panel go in, and the electrical inspection happens before the walls are closed."}}, {"@type": "Question", "name": "Do you schedule around my other trades?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Rough-in, inspection and trim-out dates are set to fit around your framers, plumbers and HVAC, so the electrical work doesn't hold up the next trade."}}, {"@type": "Question", "name": "What happens if rough-in fails inspection?", "acceptedAnswer": {"@type": "Answer", "text": "Mark corrects the items the inspector wrote up and gets the inspection rebooked so drywall can move ahead. Clean, code-correct rough-in is the goal from the first visit."}}, {"@type": "Question", "name": "Will you walk the house to mark switch and outlet locations?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Before rough-in, Mark can walk the framed house with you and the owner to mark switches, outlets, lights, TV locations and floor outlets, so everything ends up where the owner wants it."}}, {"@type": "Question", "name": "Who handles temporary power on the jobsite?", "acceptedAnswer": {"@type": "Answer", "text": "It's spelled out in the bid. Temporary power setup is listed as included or excluded, along with who coordinates the request with Rocky Mountain Power."}}, {"@type": "Question", "name": "What happens at trim-out and final?", "acceptedAnswer": {"@type": "Answer", "text": "Devices, fixtures and the panel are finished, everything is tested, and the final electrical inspection is completed. After that, the utility can set the permanent meter and the house gets power."}}, {"@type": "Question", "name": "What size electrical service does a new home need?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the home's load: square footage, heating type, a shop, a hot tub and EV chargers all count. Many new homes use a 200-amp service, while larger homes with big electric loads may need 400 amps. Mark sizes it with a load calculation."}}, {"@type": "Question", "name": "What is a load calculation and why does it matter?", "acceptedAnswer": {"@type": "Answer", "text": "A load calculation adds up everything the home will run so the service and panel are sized correctly. Undersize it and the owner pays for an upgrade later. It's also part of what the inspector and the utility review."}}, {"@type": "Question", "name": "Can you pre-wire for an EV charger, generator or future shop?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and new construction is the cheapest time to do it. Running the circuits or conduit now saves opening finished walls later."}}, {"@type": "Question", "name": "Do you wire smart-home and low-voltage systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Smart dimmers, thermostats and security, plus network and phone lines, can go in during rough-in, so you don't need to schedule another trade."}}, {"@type": "Question", "name": "Can you wire a detached garage, shop or ADU?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Detached buildings get a properly sized feeder and subpanel, including 240-volt circuits for welders, compressors and other shop tools."}}, {"@type": "Question", "name": "Are surge protection and AFCI/GFCI protection included?", "acceptedAnswer": {"@type": "Answer", "text": "Every circuit is wired to the code the inspector enforces, including AFCI and GFCI protection where it's required. Whole-home surge protection can be added as its own line item in the bid."}}, {"@type": "Question", "name": "Will the panel be labeled?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every panel gets a clear circuit directory, so the owner and any future electrician know what each breaker controls."}}, {"@type": "Question", "name": "Can you add solar to a new build?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. New construction is the easiest time to add solar, because wiring and panel space can be planned for it from the start. Mark prices solar side by side with the electrical."}}, {"@type": "Question", "name": "What does \"solar-ready\" wiring mean?", "acceptedAnswer": {"@type": "Answer", "text": "It means running conduit from the roof to the panel area and leaving panel space for solar during rough-in. Adding solar later is then faster and cleaner, even if the owner isn't ready to buy panels yet."}}, {"@type": "Question", "name": "Does Triton Electric install solar itself?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Solar installation is one of Triton Electric's three core services, alongside new construction electrical and remodels and additions, so the house wiring and the solar come from the same contractor."}}, {"@type": "Question", "name": "Can my existing panel handle an addition?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Mark checks the panel against the new load (rooms, HVAC, a shop or an EV charger) and tells you in writing whether it fits or needs an upgrade."}}, {"@type": "Question", "name": "Do you rewire older homes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mark updates outdated or ungrounded wiring in older homes, often alongside a remodel or addition, and prices it line by line like any other job."}}, {"@type": "Question", "name": "How do you handle surprises inside the walls on a remodel?", "acceptedAnswer": {"@type": "Answer", "text": "Mark stops, shows you what he found, and prices the fix in writing before doing it. You decide how to proceed, and there are no surprise charges."}}, {"@type": "Question", "name": "What do I get at the end of the job?", "acceptedAnswer": {"@type": "Answer", "text": "A labeled panel, a passed final inspection, and a walkthrough of how the panel and any solar or backup equipment work."}}, {"@type": "Question", "name": "How do I book a plan review with Mark?", "acceptedAnswer": {"@type": "Answer", "text": "Use the calendar on this page. Pick a 20-minute plan review call or a 45-minute site walk, choose a day and time, and add your details. Mark texts you to confirm."}}, {"@type": "Question", "name": "What should I have ready for a plan review?", "acceptedAnswer": {"@type": "Answer", "text": "Your plans or a sketch, the address or lot, and your rough timeline for framing and rough-in. If you don't have plans yet, photos of the house or lot work for an addition or remodel."}}, {"@type": "Question", "name": "Can I send my plans after I book?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can attach plans when you book, or reply to Mark's confirmation text with them later."}}, {"@type": "Question", "name": "Should I book a call or a site walk?", "acceptedAnswer": {"@type": "Answer", "text": "Book a call if you have plans and want a bid started. Book a site walk if you're adding on to an existing house or the lot has questions, like the service location or a long run to a shop."}}]}</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -632,7 +355,7 @@
 </script>
 </head>
 <body>
-<div class="test-banner" role="note"><b>Test site by Mindstorm Labs.</b> Not the official Triton Electric website. Prices are samples, and booking and forms don't send anything.</div>
+<div class="test-banner" role="note"><b>Test site by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">Mindstorm Labs</a>.</b> Not the official Triton Electric website. Prices are samples, and booking and forms don't send anything.</div>
 
 <header>
   <div class="wrap nav">
@@ -693,7 +416,7 @@
     <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>Utah-Licensed Master Electrician</div>
     <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>Line-by-Line Written Bids</div>
     <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>You Deal With the Owner</div>
-    <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>New Homes · Additions · Solar</div>
+    <div role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>1-Year Workmanship Guarantee</div>
   </div>
 </div>
 
@@ -784,6 +507,39 @@
       <div class="t"><b>5</b><h3>Trim-out</h3><p>Fixtures, devices and panel finished.</p></div>
       <div class="t"><b>6</b><h3>Power on</h3><p>Final, tested and done.</p></div>
     </div>
+  </div>
+</section>
+
+<!-- WARRANTY -->
+<section class="warranty" id="warranty">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="kicker">Backed in writing</p>
+      <h2>We stand behind the wiring</h2>
+      <p>Every job carries Mark's workmanship guarantee, and the equipment carries its maker's warranty.</p>
+    </div>
+    <div class="warr-grid">
+      <article class="warr-main">
+        <div class="seal" aria-hidden="true"><span class="seal-num">1</span><span class="seal-yr">Year</span><span class="seal-txt">Workmanship</span></div>
+        <div>
+          <h3>1-Year Workmanship Guarantee</h3>
+          <p>If anything Mark installed fails within a year of final inspection because of how it was installed, he comes back and fixes it. Labor and parts, no charge.</p>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>Covers the rough-in, panels, devices and fixtures Mark installs</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>Builder and homeowner callbacks go straight to Mark</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>Listed in your bid and on the final invoice</li></ul>
+        </div>
+      </article>
+      <article class="warr-makers">
+        <h3>Manufacturer warranties</h3>
+        <p class="muted">The equipment carries its makers' warranties, and they pass to the homeowner.</p>
+        <dl class="warr-list">
+          <div><dt>Panels &amp; breakers</dt><dd><b>Maker's warranty</b><span>Per the panel and breaker brand on your bid</span></dd></div>
+          <div><dt>Devices &amp; fixtures</dt><dd><b>Maker's warranty</b><span>Outlets, switches, lighting and fans</span></dd></div>
+          <div><dt>Solar panels</dt><dd><b>25 years</b><span>Most panel makers</span></dd></div>
+          <div><dt>Microinverters</dt><dd><b>25 years</b><span>Enphase IQ8</span></dd></div>
+        </dl>
+        <p class="fine">Warranty paperwork for the equipment goes to you, or straight to the homeowner, at the final walk-through.</p>
+      </article>
+    </div>
+    <p class="warr-not">The workmanship guarantee doesn't cover storm damage, utility power surges, other people's work, or changes made after the job.</p>
   </div>
 </section>
 
@@ -938,7 +694,7 @@
     <div class="sec-head center">
       <p class="kicker">FAQ</p>
       <h2>Straight answers</h2>
-      <p>39 questions contractors and owner-builders ask before they hire an electrician. Tap the arrow for the next five.</p>
+      <p>40 questions contractors and owner-builders ask before they hire an electrician. Tap the arrow for the next five.</p>
     </div>
 
     <div class="slot" data-per="5">
@@ -950,6 +706,7 @@
         <details data-topic="Working with Triton"><summary>Can I talk to contractors you've worked with?</summary><p>Yes. Ask for references when you request a bid, and Mark will put you in touch with builders and homeowners whose projects he has wired.</p></details>
         <details data-topic="Working with Triton"><summary>What areas does Triton Electric serve?</summary><p>Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek. Building outside that area? Send your plans and ask.</p></details>
         <details data-topic="Working with Triton"><summary>What kinds of projects does Triton Electric take on?</summary><p>New homes, additions, remodels and rebuilds, solar installs, and shops and outbuildings. Mark's best work is new construction: the service, the panel and full-house wiring from rough-in to final.</p></details>
+        <details data-topic="Working with Triton"><summary>What warranty do you give on the electrical work?</summary><p>Triton Electric gives a 1-year workmanship guarantee from final inspection. If anything Mark installed fails because of how it was installed, he comes back and fixes it, labor and parts, at no charge. Panels, breakers, devices, fixtures and solar equipment also carry their manufacturers' warranties, which pass to the homeowner.</p></details>
         <details data-topic="Bids &amp; pricing"><summary>What's included in a Plans-to-Power Bid?</summary><p>A plan review by Mark, a site walk, a line-by-line written electrical bid, and a schedule matched to your build stages: rough-in, inspection, trim-out and final. Solar can be priced on the same bid.</p></details>
         <details data-topic="Bids &amp; pricing"><summary>How does Triton Electric price a new build?</summary><p>From your plans, line by line: service and panel, circuits, devices, fixtures and labor. You see what each part of the job costs instead of one lump number, so it's easy to compare bids and drop into your own estimate.</p></details>
         <details data-topic="Bids &amp; pricing"><summary>What's included and what's excluded in the bid?</summary><p>Every bid spells out both. Items that often differ between electricians, like trenching, utility fees, permit fees, fixtures and low-voltage wiring, are marked included or excluded so nothing surprises you later.</p></details>
@@ -984,9 +741,9 @@
         <details data-topic="Booking"><summary>Should I book a call or a site walk?</summary><p>Book a call if you have plans and want a bid started. Book a site walk if you're adding on to an existing house or the lot has questions, like the service location or a long run to a shop.</p></details>
       </div></div>
       <div class="slot-ctrl">
-        <span class="slot-count" aria-live="polite">1–5 of 39</span>
+        <span class="slot-count" aria-live="polite">1–5 of 40</span>
         <button type="button" class="faq-next" aria-label="Show the next 5 answers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="faq-next-tip">Next 5</span></button>
-        <button type="button" class="linkbtn slot-all" aria-expanded="false">Show all 39</button>
+        <button type="button" class="linkbtn slot-all" aria-expanded="false">Show all 40</button>
       </div>
     </div>
   </div>
@@ -998,7 +755,8 @@
     <div><img class="foot-badge" src="assets/badge.png" alt="" width="72" height="72"><b>Triton Electric, LLC</b>New construction, additions &amp; solar for Iron County.<br>3426 South 5175 West, Cedar City, UT 84720<br><a href="tel:4353833570">(435) 383-3570</a></div>
     <div><b>Services</b>New construction electrical<br>Solar installation<br>Remodels &amp; additions<br><a href="solar-backup.html">Home solar &amp; backup power</a></div>
     <div><b>Service area</b>Cedar City · Enoch · Parowan<br>Kanarraville · Brian Head · Duck Creek</div>
-    <p class="concept-note">Sample page by Mindstorm Labs for Triton Electric. Not the official Triton Electric website.</p>
+    <p class="concept-note">Sample page by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">Mindstorm Labs</a> for Triton Electric. Not the official Triton Electric website.</p>
+    <p class="property">Property of <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">mindstormlabs.dev</a></p>
   </div>
 </footer>
 
@@ -1201,6 +959,22 @@
           count.textContent = 'All ' + items.length + ' answers';
         } else { win.classList.remove('all'); setPage(cur, false); }
       });
+    });
+  })();
+
+  // polish: header shadow on scroll + gentle reveal of sections below the fold (content stays visible without JS)
+  (function(){
+    var h = document.querySelector('header');
+    function onScroll(){ h.classList.toggle('scrolled', window.scrollY > 8); }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var els = [].slice.call(document.querySelectorAll('section:not(.hero):not(#quote):not(#book):not(#faq) > .wrap > *'));
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.remove('pre'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function(el){
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('reveal', 'pre'); io.observe(el);
     });
   })();
 </script>
