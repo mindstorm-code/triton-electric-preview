@@ -1,0 +1,107 @@
+/* Light / dark looks for launch.html (its own file: launch.html shares class names like
+   .incl/.promise/.hero with the Triton pages but styles them differently, so it doesn't load theme.css).
+   DARK (data-theme="dark") = the page as designed: all dark, with the white price card as the light accent.
+   LIGHT (default) = mostly light, with dark accents: the price card, the guarantee, the Judah box and the footer.
+   The choice is shared with the Triton pages (theme.js, localStorage 'triton-theme'). */
+
+.hdr-r{display:flex;align-items:center;gap:14px}
+.theme-btn{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border-radius:999px;border:1.5px solid #4a4b52;background:transparent;color:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+.theme-btn:hover{border-color:currentColor;background:rgba(127,127,127,.1)}
+.theme-btn svg{width:20px;height:20px}
+.theme-btn .i-sun{display:none}
+html[data-theme="dark"] .theme-btn .i-sun{display:block}
+html[data-theme="dark"] .theme-btn .i-moon{display:none}
+html[data-theme="dark"]{color-scheme:dark}
+
+/* =========================== LIGHT =========================== */
+html:not([data-theme="dark"]){--l-ink:#1c1d20;--l-soft:#4b4d53;--l-mute:#6b6d73;--l-line:#e4e4e7;--l-cream:#faf8f5;--amber:#a35a00}
+html:not([data-theme="dark"]) body{background:var(--l-cream);color:var(--l-ink)}
+html:not([data-theme="dark"]) :is(h1,h2,h3){color:var(--l-ink)}
+
+/* header + hero */
+html:not([data-theme="dark"]) header{background:rgba(255,255,255,.96);border-bottom-color:var(--l-line)}
+html:not([data-theme="dark"]) header img{content:url(assets/logo-light.png)}
+html:not([data-theme="dark"]) .back{color:var(--l-soft)}
+html:not([data-theme="dark"]) .back:hover{color:var(--red)}
+html:not([data-theme="dark"]) .theme-btn{color:var(--l-ink);border-color:#c9cad0}
+html:not([data-theme="dark"]) .hero{background:radial-gradient(900px 420px at 85% -10%,rgba(245,179,1,.16),transparent 60%),radial-gradient(800px 420px at 0% 110%,rgba(200,16,46,.10),transparent 60%),linear-gradient(170deg,#fff,var(--l-cream));border-bottom:1px solid var(--l-line)}
+html:not([data-theme="dark"]) .kicker{color:var(--amber)}
+html:not([data-theme="dark"]) .hero h1 em{color:var(--red)}
+html:not([data-theme="dark"]) .hero p.lead{color:var(--l-soft)}
+
+/* plan items: white cards (the guarantee stays dark, below) */
+html:not([data-theme="dark"]) .item:not(.guarantee){background:#fff;border-color:var(--l-line);box-shadow:0 1px 2px rgba(15,15,16,.04),0 10px 28px rgba(15,15,16,.05)}
+html:not([data-theme="dark"]) .item:not(.guarantee) li{color:var(--l-soft)}
+html:not([data-theme="dark"]) .item:not(.guarantee) li b{color:var(--l-ink)}
+html:not([data-theme="dark"]) .item:not(.guarantee) .tag{background:#fff7e0;color:var(--amber);border-color:#f3d27a}
+html:not([data-theme="dark"]) .item:not(.guarantee) .val .v{color:var(--l-mute)}
+html:not([data-theme="dark"]) .item:not(.guarantee) .sub{color:var(--l-mute)}
+html:not([data-theme="dark"]) .item li svg{color:#15803d}
+
+/* dark accent 1: the guarantee keeps its dark gold card */
+html:not([data-theme="dark"]) .item.guarantee :is(h2,h3){color:#fff}
+
+/* mid-page checkout */
+html:not([data-theme="dark"]) .mid-cta p{color:var(--l-soft)}
+html:not([data-theme="dark"]) .mid-cta p strong{color:var(--l-ink)}
+html:not([data-theme="dark"]) .mid-cta .waiting{color:var(--l-soft);border-color:#d4d4d8}
+
+/* dark accent 2: the price card flips to dark */
+html:not([data-theme="dark"]) .price{background:#141416;color:#ececf1;box-shadow:0 24px 50px rgba(15,15,16,.25)}
+html:not([data-theme="dark"]) .price h3{color:#fff}
+html:not([data-theme="dark"]) .price .label{color:#ff6b80}
+html:not([data-theme="dark"]) .price .amt span{color:#a1a1aa}
+html:not([data-theme="dark"]) .price :is(.total-val,.you-pay,.next){color:#b4b4bc}
+html:not([data-theme="dark"]) .price .total-val{border-bottom-color:#2e2f35}
+html:not([data-theme="dark"]) .price .total-val b{color:#fff}
+html:not([data-theme="dark"]) .price .today{background:#1f2024;border-color:#2e2f35}
+html:not([data-theme="dark"]) .price .incl{color:#d6d6dc}
+html:not([data-theme="dark"]) .price .incl em{color:#8a8a92}
+html:not([data-theme="dark"]) .price .waiting{color:#b4b4bc;border-color:#3a3b42}
+html:not([data-theme="dark"]) .price .ask{color:#b4b4bc}
+html:not([data-theme="dark"]) .price .ask a{color:#fff}
+
+/* FAQ + score cards */
+html:not([data-theme="dark"]) .faq{border-top-color:var(--l-line)}
+html:not([data-theme="dark"]) .faq details{border-bottom-color:var(--l-line)}
+html:not([data-theme="dark"]) .faq summary{color:var(--l-ink)}
+html:not([data-theme="dark"]) .faq summary::after{color:var(--red)}
+html:not([data-theme="dark"]) .faq details p,
+html:not([data-theme="dark"]) .scores > p{color:var(--l-soft)}
+html:not([data-theme="dark"]) .slot-reel > details[data-topic]::before{color:var(--amber)}
+html:not([data-theme="dark"]) .slot-count{color:var(--l-mute)}
+html:not([data-theme="dark"]) .faq-next{border-color:#d4d4d8;box-shadow:0 6px 18px rgba(15,15,16,.12)}
+html:not([data-theme="dark"]) .faq-next-tip{background:var(--l-ink);color:#fff}
+html:not([data-theme="dark"]) .linkbtn{color:var(--red)}
+html:not([data-theme="dark"]) .score{background:#fff;border-color:var(--l-line)!important}
+html:not([data-theme="dark"]) .s-title{color:var(--l-ink)}
+html:not([data-theme="dark"]) :is(.s-title .lb,.bar){color:var(--l-mute)}
+html:not([data-theme="dark"]) .bar b{color:var(--l-ink)}
+html:not([data-theme="dark"]) .bar b.down{color:#dc2626}
+html:not([data-theme="dark"]) .track{background:#ececef}
+html:not([data-theme="dark"]) .fill.cur{background:#8a8a92}
+html:not([data-theme="dark"]) .fill.launch{background:#e5a500}
+html:not([data-theme="dark"]) .more{color:var(--amber)}
+html:not([data-theme="dark"]) .s-body{border-top-color:var(--l-line)}
+html:not([data-theme="dark"]) :is(.s-body p,.fx-sum){color:var(--l-soft)}
+html:not([data-theme="dark"]) :is(.s-body b,.fx-sum b,.iss b){color:var(--l-ink)}
+html:not([data-theme="dark"]) .fx-sum b.hi{color:#dc2626}
+html:not([data-theme="dark"]) .iss.high .sev{background:#fee2e2;color:#b91c1c;border-color:#fca5a5}
+html:not([data-theme="dark"]) .iss.medium .sev{background:#fff7e0;color:var(--amber);border-color:#f3d27a}
+html:not([data-theme="dark"]) .iss .fixed{color:#15803d!important}
+html:not([data-theme="dark"]) .qr{background:#fff1f2;border-color:#fda4af}
+html:not([data-theme="dark"]) .scores .fine{color:var(--l-mute)!important}
+
+/* dark accent 3: the Judah box stays dark */
+html:not([data-theme="dark"]) .judah{background:var(--l-ink);border-color:var(--l-ink)}
+html:not([data-theme="dark"]) .judah h3{color:#fff}
+
+/* closing band + dark accent 4: footer */
+html:not([data-theme="dark"]) .cta-band{border-top-color:var(--l-line)}
+html:not([data-theme="dark"]) .cta-band p{color:var(--l-soft)}
+html:not([data-theme="dark"]) footer{background:#0f0f10;border-top-color:#0f0f10;color:#a1a1aa}
+
+/* header fits one line on phones */
+.back{white-space:nowrap}
+@media (max-width:420px){.hdr-r{gap:10px}.back{font-size:13px}header img{height:34px}}
+html[data-theme="dark"] .price .incl em{color:#6b6d73}
