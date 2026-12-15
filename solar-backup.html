@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Backup Generator, Home Battery &amp; Solar Prices | Triton Electric | Cedar City</title>
+<meta name="description" content="Build your installed price for a backup generator, home battery or solar in Cedar City and Iron County. Your full, itemized price in writing before Triton Electric starts.">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#c8102e; --red-dark:#9e0c24; --black:#0f0f10; --char:#1c1d20; --gray:#55575d;
+    --light:#f4f4f5; --cream:#faf8f5; --line:#e4e4e7; --gold:#f5b301; --green:#15803d;
+    --radius:14px; --wrap:1180px;
+    --display:"Barlow Condensed",Impact,"Arial Narrow",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:88px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--char);background:#fff;line-height:1.55;font-size:17px}
+  h1,h2,h3{font-family:var(--display);line-height:1.02;letter-spacing:.3px;text-transform:uppercase}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  :focus-visible{outline:3px solid var(--char);outline-offset:2px;box-shadow:0 0 0 6px var(--gold);border-radius:6px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,15,16,.97);color:#fff;border-bottom:1px solid #2a2a2e}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{height:46px;width:auto;aspect-ratio:339/120}
+  .brand small{display:block;font-size:12px;color:#b9b9c0;letter-spacing:1.5px;text-transform:uppercase;line-height:1.3}
+  .brand-txt{font-family:var(--display);font-size:24px;letter-spacing:1px;text-transform:uppercase;white-space:nowrap;color:#fff}
+  .nav-r{display:flex;align-items:center;gap:18px}
+  .nav-r .out{color:var(--gold);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;font-weight:700;text-decoration:none;cursor:pointer;font-family:inherit;min-height:48px;white-space:nowrap;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-red{background:var(--red);color:#fff;padding:14px 28px;font-size:17px}
+  .btn-red:hover{background:var(--red-dark)}
+  .btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.85);padding:12px 24px;font-size:17px}
+  .btn-line{background:transparent;color:#fff;border:1.5px solid #4a4b52;padding:11px 18px;font-size:15px;border-radius:12px;width:100%}
+  .btn-line:hover{border-color:#fff}
+  .btn-sm{padding:10px 18px;font-size:15px;min-height:44px}
+
+  /* hero */
+  .hero{background:radial-gradient(1000px 500px at 85% -10%,rgba(245,179,1,.20),transparent 60%),radial-gradient(900px 500px at 10% 110%,rgba(200,16,46,.30),transparent 60%),linear-gradient(160deg,#121214 0%,#1c1d20 60%,#121214 100%);color:#fff}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:60px}
+  .eyebrow{font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:clamp(44px,6vw,74px);margin:14px 0 16px}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero .lead{font-size:20px;color:#d6d6dc;max-width:580px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 18px}
+  .from{font-size:15.5px;color:#cfcfd5}
+  .from b{color:#fff}
+  .steps3{list-style:none;display:grid;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px}
+  .steps3 li{display:flex;align-items:center;gap:14px;font-family:var(--display);text-transform:uppercase;font-size:26px}
+  .steps3 b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--red);font-size:22px;flex:none}
+  .steps3 li:last-child b{background:var(--gold);color:var(--black)}
+  .promise-list{list-style:none;display:grid;gap:10px;margin-top:18px;font-size:15px;color:#d6d6dc}
+  .promise-list li{display:flex;gap:10px}
+  .promise-list svg{flex:none;width:20px;height:20px;color:var(--gold);margin-top:2px}
+
+  /* quote builder */
+  .quote{background:var(--cream);padding:72px 0}
+  .q-head{max-width:760px;margin-bottom:28px}
+  .kicker{color:var(--red);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px}
+  .q-head h2{font-size:clamp(40px,5vw,60px);margin:6px 0 10px}
+  .q-head p{color:var(--gray);font-size:18px}
+  .q-head .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:#ececef;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+  .chip svg{width:16px;height:16px;color:var(--red)}
+  .q-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+  .step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:18px}
+  .step[hidden]{display:none}
+  .step h3{display:flex;align-items:center;gap:12px;font-size:28px;margin-bottom:6px}
+  .step h3 .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--char);color:#fff;font-size:18px;flex:none}
+  .step .hint{color:var(--gray);font-size:15px;margin-bottom:14px}
+  .opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .opt{position:relative;display:flex;gap:12px;align-items:flex-start;text-align:left;background:#fff;border:1.5px solid #d4d4d8;border-radius:14px;padding:14px 44px 14px 16px;cursor:pointer;font:inherit;color:inherit;min-height:64px;width:100%}
+  .opt:hover{border-color:var(--char)}
+  .opt:has(input:checked){border:2.5px solid var(--char);padding:13px 43px 13px 15px}
+  .opt:has(input:focus-visible){outline:3px solid var(--char);outline-offset:2px;box-shadow:0 0 0 6px var(--gold)}
+  .opt input,.seg3 input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  fieldset{border:0;padding:0;margin:0;min-width:0}
+  legend{padding:0;width:100%}
+  .tier .feats{display:grid;gap:6px;margin-top:10px;font-size:14px;color:var(--char)}
+  .tier .feats span{display:flex;gap:6px;font-size:14px;color:var(--char)}
+  .tier .feats span::before{content:"\2713";color:var(--green);font-weight:700}
+  .opt:has(input:checked)::after{content:"✓";position:absolute;top:10px;right:10px;width:22px;height:22px;border-radius:50%;background:var(--char);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+  .opt .ic{flex:none;width:40px;height:40px;border-radius:10px;background:#fff1e6;color:var(--red);display:grid;place-items:center}
+  .opt .ic svg{width:22px;height:22px}
+  .opt b{display:block;font-size:16px}
+  .opt span{display:block;font-size:14px;color:var(--gray)}
+  .size-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .tier{flex-direction:column;gap:2px;min-height:0}
+  .tier .lbl{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--red)}
+  .tier .nm{font-family:var(--display);text-transform:uppercase;font-size:26px;line-height:1.05}
+  .tier .pr{font-family:var(--display);font-size:32px;line-height:1.1}
+  .tier .sub{font-size:12.5px;color:var(--gray)}
+  .tier ul{list-style:none;display:grid;gap:6px;margin-top:10px;font-size:14px}
+  .tier li{display:flex;gap:6px}
+  .tier li::before{content:"✓";color:var(--green);font-weight:700}
+  .addons{display:grid;gap:10px}
+  .addon{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1.5px solid #d4d4d8;border-radius:12px;padding:14px 16px;cursor:pointer;font-weight:600;font-size:15.5px}
+  .addon:has(input:checked){border-color:var(--char);background:#fafafa}
+  .addon input{width:20px;height:20px;accent-color:var(--char);flex:none}
+  .addon .l{display:flex;align-items:center;gap:12px}
+  .addon .p{white-space:nowrap}
+  .addon.incl{opacity:.6;cursor:default}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .seg3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .seg3 button{border:1.5px solid #d4d4d8;background:#fff;border-radius:10px;font:600 15px Inter,system-ui,sans-serif;min-height:46px;cursor:pointer}
+  .seg3 label{display:grid;place-items:center;border:1.5px solid #d4d4d8;background:#fff;border-radius:10px;font:600 15px Inter,system-ui,sans-serif;min-height:46px;cursor:pointer;position:relative}
+  .seg3 label:has(input:checked){border:2.5px solid var(--char)}
+  .seg3 label:has(input:focus-visible){outline:3px solid var(--char);outline-offset:2px;box-shadow:0 0 0 6px var(--gold)}
+  .rmp legend{font-size:14px;font-weight:600;margin-bottom:6px}
+  label.f{font-size:14px;font-weight:600;display:grid;gap:6px}
+  input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d4d4d8;border-radius:10px;width:100%;background:#fff}
+  input:focus,select:focus,textarea:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 3px rgba(200,16,46,.15)}
+  .area-msg{margin-top:12px;font-size:15px;color:var(--gray)}
+  .area-msg b{color:var(--char)}
+
+  .sum{position:sticky;top:90px;background:var(--black);color:#fff;border-radius:20px;padding:24px;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+  .sum h3{font-size:30px;margin-bottom:10px}
+  .sum .lines{list-style:none;border-bottom:1px solid #2e2f35;padding-bottom:12px;margin-bottom:12px;font-size:14.5px;color:#d6d6dc;display:grid;gap:6px}
+  .sum .lines li{display:flex;justify-content:space-between;gap:12px}
+  .sum .tlabel{font-size:14px;color:#cfcfd5}
+  .sum .total{font-family:var(--display);font-size:56px;line-height:1;color:var(--gold);margin:4px 0 6px}
+  .sum .note{font-size:13px;color:#a1a1aa;margin-bottom:6px}
+  .sum .sample{display:inline-block;font-size:12.5px;font-weight:700;color:var(--black);background:var(--gold);border-radius:6px;padding:3px 8px;margin:4px 0 12px}
+  .sum .note a{color:#fff}
+  .sum .acts{display:grid;gap:10px;margin-top:14px}
+  .sum .acts .btn-red{width:100%}
+  .sum .small{font-size:12.5px;color:#a1a1aa;text-align:center}
+  .sum .toast{display:none;font-size:13.5px;background:#1f3a2a;border:1px solid #2f6a46;color:#c9f2d8;border-radius:10px;padding:10px}
+
+  /* slot-machine FAQ */
+  [hidden]{display:none!important}
+  .slot-window{position:relative;overflow:hidden;border-radius:16px}
+  .slot-window.roll .slot-reel{animation:slotRoll .1s linear}
+  .slot-window.land .slot-reel{animation:slotLand .48s cubic-bezier(.2,1.5,.4,1)}
+  @keyframes slotRoll{from{transform:translateY(-35%);filter:blur(4px);opacity:.6}to{transform:translateY(0);filter:blur(1px);opacity:.9}}
+  @keyframes slotLand{0%{transform:translateY(-28%);filter:blur(2px)}100%{transform:none;filter:none}}
+  .slot.spinning .slot-window{box-shadow:inset 0 16px 16px -16px rgba(0,0,0,.3),inset 0 -16px 16px -16px rgba(0,0,0,.3)}
+  .slot-reel > details[data-topic]::before{content:attr(data-topic);display:block;font-size:11.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+  .slot-ctrl{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:24px}
+  .slot-spin{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:14px 26px;font:700 16px Inter,system-ui,sans-serif;cursor:pointer;min-height:48px;box-shadow:0 6px 0 var(--red-dark);transition:transform .1s,box-shadow .1s}
+  .slot-spin:active{transform:translateY(4px);box-shadow:0 2px 0 var(--red-dark)}
+  .slot-spin svg{width:20px;height:20px}
+  .slot.spinning .slot-spin svg{animation:spinIcon .5s linear infinite}
+  @keyframes spinIcon{to{transform:rotate(360deg)}}
+  .slot-count{font-weight:700;color:var(--gray);font-size:15px;min-width:96px;text-align:center}
+  .linkbtn-x{background:none;border:0;color:var(--red);font:700 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;min-height:32px}
+  @media (prefers-reduced-motion:reduce){.slot-window.roll .slot-reel,.slot-window.land .slot-reel,.slot.spinning .slot-spin svg{animation:none}}
+  /* custom system builder */
+  .sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .sysopt .from{color:var(--char)!important;font-weight:700;margin-top:2px}
+  .sysopt.incl{background:#f0faf3;border-color:#86efac;cursor:default}
+  .incl-note{color:#166534!important;font-weight:700}
+  .cfg{border:0;padding:0;margin:0 0 20px;min-width:0}
+  .cfg legend{font-weight:700;font-size:16px;margin-bottom:10px;padding:0}
+  .cfg-sub{font-weight:700;font-size:14px;margin:12px 0 8px;color:var(--gray)}
+  .seg-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .seg-opts.five{grid-template-columns:repeat(5,1fr)}
+  .seg-opts.two{grid-template-columns:1fr 1fr}
+  .seg-opts label{position:relative;display:grid;gap:2px;align-content:start;border:1.5px solid #d4d4d8;border-radius:12px;padding:12px;cursor:pointer;background:#fff}
+  .seg-opts label b{font-size:15.5px}
+  .seg-opts label span{font-size:13px;color:var(--gray)}
+  .seg-opts label .p{font-family:var(--display);font-size:20px;color:var(--char);margin-top:4px}
+  .seg-opts input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .seg-opts label:has(input:checked){border:2.5px solid var(--char);padding:11px;background:#fafafa}
+  .seg-opts label:has(input:focus-visible){outline:3px solid var(--char);outline-offset:2px;box-shadow:0 0 0 6px var(--gold)}
+  .cfg-empty{color:var(--gray)}
+  .incl{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;background:#fff}
+  .incl h4{font-family:var(--display);text-transform:uppercase;font-size:20px;margin-bottom:6px}
+  .incl ul{list-style:none;display:grid;gap:6px;font-size:14.5px}
+  .incl li{padding-left:22px;position:relative}
+  .incl li::before{content:"\2713";position:absolute;left:0;color:#15803d;font-weight:800}
+  .incl.no li::before{content:"\2022";color:var(--red)}
+  .incl.no p{font-size:13.5px;color:var(--gray);margin-top:8px}
+  @media (max-width:980px){.seg-opts.five{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:640px){.sys-grid,.seg-opts,.seg-opts.two{grid-template-columns:1fr}.seg-opts.five{grid-template-columns:1fr 1fr}}
+  /* collapsible steps, system info, rebates */
+  .steps-tools{text-align:right;margin:-6px 0 8px}
+  .linkbtn{background:none;border:0;color:var(--red);font:700 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;min-height:32px}
+  .step > summary{align-items:center;cursor:pointer}
+  .step > summary h3{margin:0;flex:1;min-width:0}
+  .step > summary .chosen{font:600 14px Inter,system-ui,sans-serif;color:var(--gray);text-transform:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:42%}
+  .step[open] > summary .chosen{display:none}
+  .step-body{margin-top:14px}
+  .rb-tag{display:inline-block;margin-top:4px;font-style:normal;font-size:12px;font-weight:700;color:#166534;background:#e7f6ec;border-radius:6px;padding:2px 6px}
+  .sys-info{margin-top:16px}
+  .sys{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .sys h4{font-family:var(--display);text-transform:uppercase;font-size:22px;margin-bottom:6px}
+  .sys p{font-size:15px;color:var(--gray);margin-bottom:10px}
+  .sys dl{display:grid;gap:8px}
+  .sys dl div{display:grid;grid-template-columns:130px 1fr;gap:10px;font-size:14.5px}
+  .sys dt{font-weight:700}
+  .sys dd{color:var(--gray)}
+  .btn-line-dark{background:#fff;color:var(--char);border:1.5px solid var(--char);padding:11px 18px;font-size:15px;border-radius:12px;margin-top:12px}
+  .rebates{margin-top:12px;background:rgba(255,255,255,.08);border-radius:12px;padding:14px;font-size:13.5px;color:#d6d6dc}
+  .rebates[hidden]{display:none}
+  .rebates .rb-h{font-weight:700;color:#fff;margin-bottom:6px;font-size:14.5px}
+  .rebates ul{list-style:none;display:grid;gap:8px}
+  .rebates b{color:#fff}
+  .rebates #rbAfter{margin-top:10px}
+  .rebates strong{font-size:22px;color:var(--gold);font-family:var(--display)}
+  .rb-hints{list-style:none;display:grid;gap:6px;margin-top:10px;font-size:13px;color:#b4b4bc}
+  @media (max-width:640px){.sys dl div{grid-template-columns:1fr;gap:2px} .step > summary .chosen{max-width:38%}}
+  /* includes */
+  .inc{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:10px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+  .card h3{font-size:30px;margin-bottom:6px}
+  .card > p{color:var(--gray);font-size:15px;margin-bottom:14px}
+  .card ul{list-style:none;display:grid;gap:12px}
+  .card li b{display:block;font-size:15.5px}
+  .card li span{display:block;color:var(--gray);font-size:14.5px}
+  .card.yes li{padding-left:28px;position:relative}
+  .card.yes li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:800}
+  .card.no li{padding-left:22px;position:relative;font-size:15.5px}
+  .card.no li::before{content:"•";position:absolute;left:6px;color:var(--red);font-weight:800}
+  .about-q{margin-top:22px;font-size:14.5px;color:var(--gray);max-width:900px}
+
+  section{padding:80px 0}
+  .sec-head{max-width:740px;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(36px,4.4vw,54px);margin:8px 0 12px}
+  .sec-head p{color:var(--gray);font-size:18px}
+
+  /* outage first steps */
+  .outage{background:var(--black);color:#fff}
+  .outage .sec-head p{color:#c9c9cf}
+  .outage ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;counter-reset:o}
+  .outage li{counter-increment:o;background:#1b1c1f;border:1px solid #2e2f35;border-radius:14px;padding:18px 18px 18px 64px;position:relative;font-size:16px;color:#e4e4e7}
+  .outage li::before{content:counter(o);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-weight:800}
+  .outage li:first-child{border-color:#dc2626;background:#2a1215}
+  .outage li b{color:#fff}
+
+  /* compare */
+  .compare{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:640px;font-size:15.5px}
+  th,td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  thead th{font-family:var(--display);text-transform:uppercase;font-size:22px;background:var(--light)}
+  thead th:first-child{background:#fff}
+  tbody th{font-weight:700;width:22%}
+  td{color:var(--gray)}
+
+  .reviews-sec{background:var(--light)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .rev{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .rev blockquote{font-size:16px;margin:6px 0 8px}
+  .rev cite{font-style:normal;color:var(--gray);font-size:14px}
+  .stars{color:var(--gold);letter-spacing:2px}
+
+  /* reach out */
+  .book{background:linear-gradient(160deg,#121214,#1c1d20);color:#fff}
+  .book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+  .book h2{font-size:clamp(36px,4.4vw,54px);margin:8px 0 14px}
+  .book p{color:#cfcfd5}
+  .who-card{display:flex;align-items:center;gap:16px;margin-top:22px;background:#1f2024;border:1px solid #2f3036;border-radius:16px;padding:16px}
+  .who-card img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--red)}
+  .who-card b{display:block;font-size:17px}
+  .who-card span{display:block;color:#a1a1aa;font-size:14px}
+  .callbox{margin-top:22px;background:#1f2024;border:1px solid #2f3036;border-radius:16px;padding:22px}
+  .callbox a.big{font-family:var(--display);font-size:clamp(32px,10vw,44px);white-space:nowrap;color:#fff;text-decoration:none;display:block}
+  form.lead{background:#fff;color:var(--char);border-radius:20px;padding:28px;display:grid;gap:14px}
+  form.lead h3{font-size:28px}
+  .sent{display:none;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;border-radius:10px;padding:12px;font-size:15px}
+  .ferr{display:block;color:#b91c1c;font-size:14px;font-weight:600}
+  .ferr[hidden]{display:none}
+  input[aria-invalid="true"]{border-color:#b91c1c;box-shadow:0 0 0 3px rgba(185,28,28,.15)}
+
+  details{border-bottom:1px solid var(--line);padding:18px 0}
+  summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--red);font-size:24px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--gray);margin-top:10px}
+
+  .foot-badge{width:72px;height:72px;margin-bottom:12px}
+  .test-banner{background:#f5b301;color:#0f0f10;text-align:center;font:600 13.5px Inter,system-ui,sans-serif;padding:7px 14px;line-height:1.4}
+  .test-banner b{font-weight:800}
+  footer{background:var(--black);color:#a1a1aa;font-size:14px;padding:44px 0 110px}
+  footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+  footer b{color:#fff;display:block;margin-bottom:8px}
+  .concept-note{grid-column:1/-1;border-top:1px solid #2a2a2e;padding-top:18px;color:#7c7c84;font-size:13px}
+
+  /* phone: live price bar */
+  .mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0f0f10;border-top:1px solid #2a2a2e;padding:10px 12px;gap:10px;align-items:center}
+  .mobile-bar .mp{flex:1;color:#fff;text-decoration:none;line-height:1.15}
+  .mobile-bar .mp small{display:block;font-size:12px;color:#a1a1aa}
+  .mobile-bar .mp b{font-family:var(--display);font-size:28px;color:var(--gold)}
+  .mobile-bar .btn{padding:12px 16px;font-size:15px}
+
+  @media (max-width:980px){
+    .hero .wrap,.q-grid,.book .wrap,.inc{grid-template-columns:minmax(0,1fr)}
+    .sum{position:static}
+    .reviews,.outage ol{grid-template-columns:1fr}
+    footer .wrap{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    section,.quote{padding:56px 0}
+    .nav-r .out{display:none}
+    .brand small{display:none}
+    .brand img{height:38px}
+    .nav .btn-sm{padding:10px 14px;font-size:14px}
+    .hero .wrap{padding-top:34px;padding-bottom:40px;gap:28px}
+    .hero .lead{font-size:18px}
+    .hero .cta-row .btn,.outage .cta-row .btn{width:100%}
+    .btn{white-space:normal;text-align:center}
+    .opt-grid,.tiers,.row2{grid-template-columns:1fr}
+    .size-grid{grid-template-columns:1fr}
+    .step{padding:18px}
+    .mobile-bar{display:flex}
+    html{scroll-padding-bottom:80px}
+  }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How accurate is the instant price?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It's Triton Electric's installed price for a standard install with normal access, based on what you pick. Mark confirms your panel and site, then sends a written price. If your home needs extra work, like a panel upgrade or a long gas line, it's priced in writing first and only done with your OK."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I combine a generator, a battery and solar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Pick as many systems as you want in the price builder. A common setup is a battery for short outages with a generator that takes over for long ones; the tie-in between them is added to your price automatically."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is the transfer switch included?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Every battery, standby generator and EV backup system includes the backup hookup and transfer switch at no extra charge. If you only want a hookup for your own portable generator, that's priced on its own."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will the final price change after I sign?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not unless you change what you're getting. The price you sign is the price you pay. If Mark finds something new during the job, he stops, shows you and prices it in writing before doing it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I get a generator or a battery for power outages?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It depends on how long your outages last and what must stay on. A generator runs as long as it has fuel, so it suits multi-day outages and big loads like well pumps. A battery is silent and needs no fuel but runs only until its stored energy is used."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many batteries do I need?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "One battery usually covers essentials like the fridge, freezer, furnace fan, lights and internet. Two cover most well pumps too, and three run most of a house. Mark sizes it from what must stay on and how long you want it to last."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What size generator do I need?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A 14 kW unit covers essentials and a well pump, a 22 kW unit runs most homes, and a 26 kW unit handles whole-house loads with a shop or electric heat. Mark confirms the size with a load calculation before install."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can a backup system run my well pump?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, if it's sized for it. Well pumps draw a lot of power when they start, so the generator or battery has to be chosen with the pump in mind. Pick \"Essentials + well\" sizes in the price builder, and Mark confirms before install."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can my electric vehicle back up my house?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Some can. Backup-capable GM EVs and the Ford F-150 Lightning can power a home through a two-way charger and a home backup kit. Other EVs often can't yet, so Mark checks your exact model first."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is EV home backup better than a home battery?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It can cost less if you already own a backup-capable EV, because the car is the battery. The trade-off is that the car has to be home and charged during an outage. A home battery is always there."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Natural gas or propane for a standby generator?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Natural gas runs as long as the gas line flows and there's no tank to refill. Propane runs from a tank on your property, which suits homes without a gas line. Either one is wired the same way at the panel."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How loud is a standby generator?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It sounds like a loud lawn mower or a large air conditioner while it runs, and it runs a short self-test about once a week. Placement keeps it away from windows and doors and meets the required clearances."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does a standby generator start in an outage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "An automatic transfer switch senses the outage, starts the generator and moves your circuits over, usually within seconds. When grid power returns, it switches back and shuts the generator down by itself."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What maintenance does a generator need?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "An oil and filter change and a check-up about once a year, or more often after long outages. The yearly maintenance plan in the price builder covers the first year."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long will a battery last in an outage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It depends on its size and what's running. Running only essentials stretches it much longer than running the whole house. Paired with solar, a battery can recharge each sunny day."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will a battery switch on by itself?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. A home battery takes over automatically and silently when the grid goes down, usually fast enough that most electronics never notice."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need solar to get a battery?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. A battery can stand alone and charge from the grid. Rocky Mountain Power's Wattsmart Battery program also accepts standalone batteries, as long as you're on a Time of Use rate."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will solar keep my house running during an outage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not by itself. Grid-tied solar shuts off during an outage for safety. To keep power on, solar needs a battery and the right equipment to run your home when the grid is down."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What size solar system do I need?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It depends on how much electricity you use. Many Iron County homes land between 6 and 13 kW, while all-electric homes, EV owners and shops go bigger. Mark sizes it from your past power bills."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Roof mount or ground mount?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Roof mount suits most homes and costs less. Ground mount suits acreage, shaded roofs or roofs that face the wrong way, and it's easier to clear of snow."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does Rocky Mountain Power pay me for extra solar power?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Power your panels send back to the grid earns a credit on your Rocky Mountain Power bill. Mark files the interconnection application so your system is approved before it's turned on."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are there rebates for batteries and solar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What's the catch with the Wattsmart Battery rebate?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You agree to a 4-year enrollment where Rocky Mountain Power can draw on your battery at peak times, and you repay part of the rebate if you leave early. It always keeps at least 10% for outages, so plan your battery size with that in mind."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is the federal solar tax credit still available?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The 30% residential clean energy credit ended for systems installed after December 31, 2025, according to the IRS. Be careful with any quote that still counts it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a transfer switch and do I need one?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A transfer switch safely moves your home's circuits from utility power to backup power. It keeps backup power from flowing onto the utility lines and is the safe, code-correct way to connect backup power. It's included with every backup system."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need a panel upgrade?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sometimes. Older or full panels may not have room for a transfer switch, solar or a battery. Mark checks on the visit, and you can add a 200 amp panel upgrade in the price builder if you already know you need one."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who pulls the permits and handles inspection?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Triton Electric pulls the electrical permit and meets the inspector. For solar and batteries, Mark also files the Rocky Mountain Power application before install."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What areas do you serve?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Electrician",
+ "name": "Triton Electric, LLC",
+ "description": "Backup generator, home battery and solar installation in Cedar City and Iron County, Utah, with an instant online price.",
+ "telephone": "+1-435-383-3570",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "3426 South 5175 West",
+  "addressLocality": "Cedar City",
+  "addressRegion": "UT",
+  "postalCode": "84720",
+  "addressCountry": "US"
+ },
+ "areaServed": [
+  "Cedar City, UT",
+  "Enoch, UT",
+  "Parowan, UT",
+  "Kanarraville, UT",
+  "New Harmony, UT",
+  "Brian Head, UT",
+  "Duck Creek Village, UT",
+  "Iron County, UT"
+ ],
+ "knowsAbout": [
+  "Standby generator installation",
+  "Vehicle-to-home EV backup",
+  "Home battery backup",
+  "Transfer switch installation",
+  "Residential solar installation"
+ ]
+}
+</script>
+</head>
+<body>
+<div class="test-banner" role="note"><b>Test site by Mindstorm Labs.</b> Not the official Triton Electric website. Prices are samples, and booking and forms don't send anything.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Triton Electric home">
+      <img src="assets/logo-dark.png" alt="Triton Electric, LLC" width="130" height="46" onerror="var b=document.createElement('b');b.className='brand-txt';b.textContent='Triton Electric';this.replaceWith(b)">
+      <small>Cedar City<br>Iron County</small>
+    </a>
+    <div class="nav-r">
+      <a class="out" href="#outage">Power out?</a>
+      <a class="btn btn-red btn-sm" href="#quote">Get my price</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO: price first -->
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Southern Utah backup power &amp; solar</p>
+      <h1>When the power goes out, <em>your house stays on.</em></h1>
+      <p class="lead">Backup generators, home batteries and solar for Cedar City and Iron County. Build your price online in two minutes, then get your full, itemized price in writing before we start.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="#quote">Get my price</a>
+        <a class="btn btn-ghost" href="#outage">Power out right now?</a>
+      </div>
+      <p class="from" id="heroFrom">Standby generators from <b data-from="gen">$14,900</b>, home batteries from <b data-from="battery">$16,200</b>, solar from <b data-from="solar">$20,100</b> and generator hookups from <b data-from="portable">$2,200</b>, installed. Utah-licensed Master Electrician.</p>
+    </div>
+    <div>
+      <ol class="steps3" aria-label="How it works">
+        <li><b>1</b>See your price</li>
+        <li><b>2</b>We install it</li>
+        <li><b>3</b>Your lights stay on</li>
+      </ol>
+      <ul class="promise-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your full price in writing before we start. It holds unless you approve a change.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Every quote lists the transfer switch, permit and inspection line by line.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sized to what must stay on, so you don't pay for more than you need.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Send the quote to your spouse or family in one tap.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE BUILDER: custom system. Pick one or more systems, set each one up, add upgrades, see what's included and your rebates.
+     Default numbers are written into the HTML (no-JS fallback, and what search engines and AI tools read); the script re-fills everything from PRICING. -->
+<section class="quote" id="quote">
+  <div class="wrap">
+    <div class="q-head">
+      <p class="kicker">Instant price</p>
+      <h2>Build your system</h2>
+      <p>Pick one system or combine several, set each one up the way you want, then check your rebates. Your price updates as you go. No phone number needed.</p>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/></svg>Utah-licensed Master Electrician</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your full price in writing before we start</span>
+      </div>
+    </div>
+
+    <div class="q-grid">
+      <div id="steps">
+        <p class="steps-tools"><button type="button" class="linkbtn" id="expandAll">Show all steps</button></p>
+
+        <!-- 1. Pick systems (multi-select) -->
+        <details class="step" id="st-pick" open>
+          <summary><h3><span class="n">1</span>Pick your systems</h3><span class="chosen" data-chosen="pick">Standby generator</span></summary>
+          <div class="step-body">
+            <fieldset>
+              <legend class="hint" style="margin-bottom:12px">Pick as many as you want. Mix and match for the backup you need.</legend>
+              <div class="sys-grid">
+                <label class="opt sysopt"><input type="checkbox" name="sys" value="battery"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M10 2h4M12 9l-2 4h4l-2 4"/></svg></span><span><b>Home battery</b><span>Standalone or with solar</span><span class="from" data-from-line="battery">From $16,200</span><em class="rb-tag">Rebate may apply</em></span></label>
+                <label class="opt sysopt"><input type="checkbox" name="sys" value="solar"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg></span><span><b>Solar</b><span>Roof or ground mount</span><span class="from" data-from-line="solar">From $20,100</span></span></label>
+                <label class="opt sysopt"><input type="checkbox" name="sys" value="gen" checked><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M13 9l-3 5h4l-3 5"/></svg></span><span><b>Standby generator</b><span>Starts itself in an outage</span><span class="from" data-from-line="gen">From $14,900</span></span></label>
+                <label class="opt sysopt"><input type="checkbox" name="sys" value="ev"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 10h3l2 2v2h-5M7 12h5"/></svg></span><span><b>EV home backup</b><span>Your EV powers the house</span><span class="from" data-from-line="ev">From $12,500</span></span></label>
+                <label class="opt sysopt" id="portableOpt"><input type="checkbox" name="sys" value="portable"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v8H7z"/><path d="M9 15v4M15 15v4M17 9h3v4"/></svg></span><span><b>Portable generator hookup</b><span class="incl-note">Included with any backup system</span><span class="from" data-from-line="portable">From $2,200</span></span></label>
+              </div>
+            </fieldset>
+          </div>
+        </details>
+
+        <!-- 2. Set up each system -->
+        <details class="step" id="st-config">
+          <summary><h3><span class="n">2</span>Set up your systems</h3><span class="chosen" data-chosen="config">22 kW natural gas</span></summary>
+          <div class="step-body" id="configs">
+            <fieldset class="cfg" data-cfg="battery" hidden>
+              <legend>Home battery: how many?</legend>
+              <div class="seg-opts">
+                <label><input type="radio" name="bcount" value="1" checked><b>1 battery</b><span>About 13.5 kWh · essentials</span><span class="p" data-price="battery-1">$16,200</span></label>
+                <label><input type="radio" name="bcount" value="2"><b>2 batteries</b><span>About 27 kWh · essentials + well</span><span class="p" data-price="battery-2">$26,000</span></label>
+                <label><input type="radio" name="bcount" value="3"><b>3 batteries</b><span>About 40 kWh · most of the house</span><span class="p" data-price="battery-3">$37,000</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="cfg" data-cfg="solar" hidden>
+              <legend>Solar: system size</legend>
+              <div class="seg-opts five">
+                <label><input type="radio" name="skw" value="6"><b>6 kW</b><span>Smaller home</span><span class="p" data-price="solar-6">$20,100</span></label>
+                <label><input type="radio" name="skw" value="8"><b>8 kW</b><span>Average home</span><span class="p" data-price="solar-8">$26,800</span></label>
+                <label><input type="radio" name="skw" value="10" checked><b>10 kW</b><span>Larger home</span><span class="p" data-price="solar-10">$33,500</span></label>
+                <label><input type="radio" name="skw" value="13"><b>13 kW</b><span>Big home or EV</span><span class="p" data-price="solar-13">$43,550</span></label>
+                <label><input type="radio" name="skw" value="16"><b>16 kW</b><span>All-electric or shop</span><span class="p" data-price="solar-16">$53,600</span></label>
+              </div>
+              <p class="cfg-sub">Mount</p>
+              <div class="seg-opts two">
+                <label><input type="radio" name="smount" value="roof" checked><b>Roof mount</b><span>Most homes</span><span class="p">Included</span></label>
+                <label><input type="radio" name="smount" value="ground"><b>Ground mount</b><span>Acreage or shaded roof</span><span class="p" data-price="solar-ground">+$6,500</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="cfg" data-cfg="gen">
+              <legend>Standby generator: size</legend>
+              <div class="seg-opts">
+                <label><input type="radio" name="gkw" value="14"><b>14 kW</b><span>Essentials + well</span><span class="p" data-price="gen-14">$14,900</span></label>
+                <label><input type="radio" name="gkw" value="22" checked><b>22 kW</b><span>Most of the house</span><span class="p" data-price="gen-22">$18,900</span></label>
+                <label><input type="radio" name="gkw" value="26"><b>26 kW</b><span>Whole house + shop</span><span class="p" data-price="gen-26">$21,900</span></label>
+              </div>
+              <p class="cfg-sub">Fuel</p>
+              <div class="seg-opts two">
+                <label><input type="radio" name="gfuel" value="ng" checked><b>Natural gas</b><span>Runs as long as gas flows</span><span class="p">Included</span></label>
+                <label><input type="radio" name="gfuel" value="lp"><b>Propane</b><span>Runs from your tank</span><span class="p">Included</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="cfg" data-cfg="ev" hidden>
+              <legend>EV home backup: what do you drive?</legend>
+              <div class="seg-opts">
+                <label><input type="radio" name="evmake" value="gm" checked><b>GM EV</b><span>Chevy, GMC, Cadillac with V2H</span><span class="p" data-price="ev">$12,500</span></label>
+                <label><input type="radio" name="evmake" value="ford"><b>Ford F-150 Lightning</b><span>With Ford's home backup system</span><span class="p" data-price="ev">$12,500</span></label>
+                <label><input type="radio" name="evmake" value="other"><b>Something else</b><span>Mark checks if it can back up a home</span><span class="p">Checked on visit</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="cfg" data-cfg="portable" hidden>
+              <legend>Portable generator hookup: your generator's plug</legend>
+              <div class="seg-opts two">
+                <label><input type="radio" name="pamp" value="30" checked><b>30 amp</b><span>Most portables</span><span class="p" data-price="portable-30">$2,200</span></label>
+                <label><input type="radio" name="pamp" value="50"><b>50 amp</b><span>Larger portables</span><span class="p" data-price="portable-50">$2,600</span></label>
+              </div>
+            </fieldset>
+            <p class="cfg-empty" id="cfgEmpty" hidden>Pick at least one system in step 1.</p>
+          </div>
+        </details>
+
+        <!-- 3. Upgrades -->
+        <details class="step" id="st-add">
+          <summary><h3><span class="n">3</span>Upgrades (optional)</h3><span class="chosen" data-chosen="add">None yet</span></summary>
+          <div class="step-body">
+            <fieldset>
+              <legend class="sr">Upgrades (optional)</legend>
+              <div class="addons" id="addons">
+                <label class="addon" data-addon="surge"><span class="l"><input type="checkbox" value="surge"><span>Whole-home surge protector</span></span><span class="p">+$650</span></label>
+                <label class="addon" data-addon="panel"><span class="l"><input type="checkbox" value="panel"><span>Main panel upgrade (200 amp)</span></span><span class="p">+$5,800</span></label>
+                <label class="addon" data-addon="smart"><span class="l"><input type="checkbox" value="smart"><span>Smart panel (control every circuit from your phone)</span></span><span class="p">+$5,500</span></label>
+                <label class="addon" data-addon="subpanel"><span class="l"><input type="checkbox" value="subpanel"><span>Critical-loads subpanel</span></span><span class="p">+$2,400</span></label>
+                <label class="addon" data-addon="gasline"><span class="l"><input type="checkbox" value="gasline"><span>Gas line to the generator (up to 40 ft)</span></span><span class="p">+$1,800</span></label>
+                <label class="addon" data-addon="evcharger"><span class="l"><input type="checkbox" value="evcharger"><span>EV charger circuit (240V, 60 amp)</span></span><span class="p">+$1,600</span></label>
+                <label class="addon" data-addon="service"><span class="l"><input type="checkbox" value="service"><span>Yearly maintenance plan (first year)</span></span><span class="p">+$399</span></label>
+              </div>
+              <button type="button" class="btn btn-line-dark" data-next="st-incl">Next: see what's included</button>
+            </fieldset>
+          </div>
+        </details>
+
+        <!-- 4. What's included -->
+        <details class="step" id="st-incl">
+          <summary><h3><span class="n">4</span>What's included?</h3><span class="chosen" data-chosen="incl">Straight answers</span></summary>
+          <div class="step-body" id="inclBody">
+            <div class="incl" data-incl="all">
+              <h4>With every system</h4>
+              <ul><li>Installed by a Utah-licensed Master Electrician (Mark is on the job)</li><li>Electrical permit and inspection</li><li>Standard placement near your panel</li><li>Startup test and a walkthrough before we leave</li><li>Your itemized price in writing before work starts</li></ul>
+            </div>
+            <div class="incl" data-incl="backup">
+              <h4>Backup hookup and transfer switch</h4>
+              <ul><li>Included free with any battery, generator or EV backup</li><li>Keeps backup power from flowing onto the utility lines</li><li>Wired to code at your main panel</li></ul>
+            </div>
+            <div class="incl" data-incl="battery" hidden><h4>Home battery</h4><ul><li>Battery and backup gateway, wall or floor mounted</li><li>Automatic switchover in an outage</li><li>App setup and backup reserve settings</li><li>Rocky Mountain Power pre-approval paperwork (needed for the Wattsmart rebate)</li></ul></div>
+            <div class="incl" data-incl="solar" hidden><h4>Solar</h4><ul><li>Panels, inverter and racking for the size you picked</li><li>Roof mount with flashing, or ground mount if picked</li><li>Rocky Mountain Power interconnection application</li><li>Monitoring app setup</li></ul></div>
+            <div class="incl" data-incl="gen"><h4>Standby generator</h4><ul><li>Generator on a pad, set to code from the house</li><li>Automatic transfer switch</li><li>Hookup to an existing gas line or propane tank at the unit (longer gas runs are an upgrade)</li><li>Startup, first oil change schedule and exercise timer set</li></ul></div>
+            <div class="incl" data-incl="ev" hidden><h4>EV home backup</h4><ul><li>Bidirectional (two-way) charger</li><li>Home backup kit so the car can power the house safely</li><li>Everyday charging included: it's your home charger too</li><li>Needs a backup-capable EV. Mark confirms your model first</li></ul></div>
+            <div class="incl" data-incl="portable" hidden><h4>Portable generator hookup</h4><ul><li>Outdoor inlet box for your generator's plug</li><li>Interlock or manual transfer switch at the panel</li><li>You start the generator by hand and run it outdoors only</li></ul></div>
+            <div class="incl" data-incl="combo" hidden><h4>Generator + battery together</h4><ul><li>Tie-in so the battery covers short outages and the generator takes over for long ones (+$2,000, added to your price)</li></ul></div>
+            <div class="incl no" id="not-included"><h4>Not in the instant price</h4><ul><li>Panel upgrade, unless you add it above</li><li>Trenching or wire runs beyond a standard distance</li><li>New gas meter, propane tank or gas lines over 40 ft</li><li>Roof repairs or structural work for solar</li><li>Bringing other existing wiring up to code</li></ul><p>If your home needs any of these, Mark explains why and gives you a written price first.</p></div>
+            <button type="button" class="btn btn-line-dark" data-next="st-area">Next: check your rebates</button>
+          </div>
+        </details>
+
+        <!-- 5. Rebates -->
+        <details class="step" id="st-area">
+          <summary><h3><span class="n">5</span>Check your rebates</h3><span class="chosen" data-chosen="area">Not checked yet</span></summary>
+          <div class="step-body">
+            <p class="hint">Rebates come from your utility, not from Triton. Enter your ZIP and answer one question to see what you may qualify for.</p>
+            <div class="row2">
+              <label class="f">ZIP code<input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="84720"></label>
+              <fieldset class="f rmp"><legend>Do you get a bill from Rocky Mountain Power?</legend>
+                <div class="seg3">
+                  <label><input type="radio" name="rmp" value="1"><span>Yes</span></label><label><input type="radio" name="rmp" value="0"><span>No</span></label><label><input type="radio" name="rmp" value="" checked><span>Not sure</span></label>
+                </div>
+              </fieldset>
+            </div>
+            <p class="area-msg" id="areaMsg" aria-live="polite"></p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Live summary -->
+      <aside class="sum" id="summary" aria-labelledby="sumTitle">
+        <h3 id="sumTitle">Your instant price</h3>
+        <ul class="lines" id="sumLines"><li><span>Standby generator · 22 kW · natural gas</span><span>$18,900</span></li><li><span>Backup hookup + transfer switch</span><span>Included</span></li></ul>
+        <p class="tlabel" id="sumLabel">Estimated total, installed</p>
+        <p class="total" id="sumTotal" aria-live="polite">$18,900</p>
+        <span class="sample" id="sampleTag">Sample prices for this preview, set at the high end of 2026 market bids. Mark sets the real price list.</span>
+        <p class="note" id="sumNote">Standard install. <a href="#not-included">Extra work</a> is priced in writing first, and only done with your OK.</p>
+        <div class="rebates" id="sumRebates" hidden><p class="rb-h">Rebates you may qualify for</p><ul id="rbList"></ul><p id="rbAfter">Estimated cost after the rebate, if approved: <strong id="rbAfterAmt"></strong></p></div>
+        <ul class="rb-hints" id="rbHints"><li>No utility rebate matches generators right now.</li></ul>
+        <div class="acts">
+          <a class="btn btn-red" href="#book" id="bookBtn">Book my install</a>
+          <a class="btn btn-line" href="tel:4353833570">Call to book (435) 383-3570</a>
+          <button type="button" class="btn btn-line" id="shareBtn">Send this quote to someone</button>
+          <button type="button" class="btn btn-line" id="textBtn">Copy a text to send Mark</button>
+          <button type="button" class="btn btn-line" id="copyBtn">Copy the quote link</button>
+          <p class="toast" id="toast" role="status"></p>
+          <p class="small">Utah-licensed Master Electrician. Your quote is saved in the link.</p>
+        </div>
+      </aside>
+    </div>
+
+    <p class="about-q"><b>About this instant price:</b> it's an estimate based on what you picked, for a standard install with normal access, not a contract. Your written quote, confirmed after Mark checks your panel and site, is the final price. Prices and equipment availability can change. Utility programs are set and paid by your utility, not by Triton Electric, and they can change or end.</p>
+  </div>
+</section>
+
+<!-- OUTAGE FIRST STEPS -->
+<section class="outage" id="outage">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Power out right now?</p>
+      <h2>Your first 60 seconds</h2>
+      <p>Do these first, then call. If anyone is hurt or you see fire, call 911.</p>
+    </div>
+    <ol>
+      <li><b>Downed line, sparks or smoke? Stay away.</b> Keep everyone back, call 911, then report it to Rocky Mountain Power.</li>
+      <li><b>Check if it's just you.</b> If the neighbors are out too, it's the utility. Check Rocky Mountain Power's outage map.</li>
+      <li><b>Only your house is out?</b> Check the main breaker in your panel. If it won't reset, call Mark.</li>
+      <li><b>Unplug electronics</b> like TVs and computers, so a power surge can't hit them when power returns.</li>
+      <li><b>Running a portable generator? Outside only.</b> Never in the garage, and never plug it into a wall outlet. That can send power back onto the lines.</li>
+      <li><b>Keep the fridge and freezer closed</b> to hold the cold as long as possible.</li>
+    </ol>
+    <div class="cta-row">
+      <a class="btn btn-red" href="tel:4353833570">Call Mark (435) 383-3570</a>
+      <a class="btn btn-ghost" href="#quote">Price backup power</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section id="compare">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Not sure which?</p>
+      <h2>Generator, battery, or solar + battery?</h2>
+      <p>Each one solves a different problem. Plenty of homes end up with a mix.</p>
+    </div>
+    <div class="compare">
+      <table>
+        <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Backup generator</th><th scope="col">Home battery</th><th scope="col">Solar + battery</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">During an outage</th><td>Runs as long as it has fuel</td><td>Runs until the stored energy is used</td><td>Recharges from the sun each day</td></tr>
+          <tr><th scope="row">Power bills</th><td>No change</td><td>Small change, if any</td><td>Lowers what you buy from the utility</td></tr>
+          <tr><th scope="row">Noise &amp; fuel</th><td>Engine noise; needs propane, gas or diesel</td><td>Silent; no fuel</td><td>Silent; no fuel</td></tr>
+          <tr><th scope="row">Upkeep</th><td>Regular exercise and service</td><td>Very little</td><td>Very little; keep panels clear</td></tr>
+          <tr><th scope="row">Best for</th><td>Multi-day outages, big loads, well pumps</td><td>Short outages, quiet backup</td><td>Bills and backup together</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-sec" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Reviews</p>
+      <h2>What neighbors say about Mark</h2>
+    </div>
+    <div class="reviews">
+      <div class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>"Mark goes above and beyond and does outstanding work. Great to work with, will answer all questions and explain everything."</blockquote><cite>McKinley D. · HomeAdvisor</cite></div>
+      <div class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>"Honest, professional, reliable and took pride in their work. Highly recommended."</blockquote><cite>Mike M. · HomeAdvisor</cite></div>
+      <div class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>"Mark and his team went above and beyond to get my Tesla charger installed. I decided to go ahead and have him install 3 240V outlets around my house for mini-splits I'm installing."</blockquote><cite>Fernando Z. · Washington, UT</cite></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK / REACH OUT -->
+<section class="book" id="book">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Book it</p>
+      <h2>Book your install, or have Mark reach out</h2>
+      <p>Your instant price is attached automatically. Mark confirms your panel and site, then sends the written price before anything is scheduled.</p>
+      <div class="who-card"><img src="assets/mark-martin.jpg" alt="Mark Martin, owner and Master Electrician at Triton Electric" width="84" height="84" loading="lazy"><div><b>You deal with Mark Martin</b><span>Owner and Utah-licensed Master Electrician. He prices it, installs it and stands behind it.</span></div></div>
+      <div class="callbox">
+        <p style="color:#a1a1aa;font-size:14px">Rather talk? Call or text a photo of your electrical panel</p>
+        <a class="big" href="tel:4353833570">(435) 383-3570</a>
+      </div>
+    </div>
+    <form class="lead" id="bookForm" novalidate>
+      <h3>Send me my price</h3>
+      <p id="formQuote" style="font-size:14.5px;color:var(--gray)"></p>
+      <div class="row2">
+        <label class="f">Name<input name="name" autocomplete="name" required aria-describedby="b-e-name"><span class="ferr" id="b-e-name" hidden></span></label>
+        <label class="f">Mobile phone<input name="phone" type="tel" autocomplete="tel" required aria-describedby="b-e-phone"><span class="ferr" id="b-e-phone" hidden></span></label>
+      </div>
+      <label class="f">Address or town<input name="addr" autocomplete="street-address" placeholder="e.g. Enoch"></label>
+      <label class="f">How did you hear about us? (optional)
+        <select name="src"><option>Choose one</option><option>Google search</option><option>Google Maps</option><option>AI assistant (ChatGPT, Gemini...)</option><option>Friend or neighbor</option><option>Contractor or builder</option><option>Facebook</option><option>Other</option></select>
+      </label>
+      <button class="btn btn-red" type="submit">Send me my price</button>
+      <p class="sent" id="bookSent" role="status">Sample page: nothing was sent. On the live site Mark gets your quote by text and email, and you get a text back.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ: slot-machine reel. Every answer is in the HTML so search engines and AI tools can read all of them. -->
+<section id="faq">
+  <div class="wrap" style="max-width:860px">
+    <div class="sec-head center" style="text-align:center;margin-left:auto;margin-right:auto">
+      <p class="kicker">FAQ</p>
+      <h2>Straight answers</h2>
+      <p>28 questions homeowners ask about backup power and solar. Spin for more.</p>
+    </div>
+    <div class="slot" data-per="4">
+      <div class="slot-window"><div class="slot-reel">
+        <details data-topic="Pricing"><summary>How accurate is the instant price?</summary><p>It's Triton Electric's installed price for a standard install with normal access, based on what you pick. Mark confirms your panel and site, then sends a written price. If your home needs extra work, like a panel upgrade or a long gas line, it's priced in writing first and only done with your OK.</p></details>
+        <details data-topic="Pricing"><summary>Can I combine a generator, a battery and solar?</summary><p>Yes. Pick as many systems as you want in the price builder. A common setup is a battery for short outages with a generator that takes over for long ones; the tie-in between them is added to your price automatically.</p></details>
+        <details data-topic="Pricing"><summary>Is the transfer switch included?</summary><p>Yes. Every battery, standby generator and EV backup system includes the backup hookup and transfer switch at no extra charge. If you only want a hookup for your own portable generator, that's priced on its own.</p></details>
+        <details data-topic="Pricing"><summary>Will the final price change after I sign?</summary><p>Not unless you change what you're getting. The price you sign is the price you pay. If Mark finds something new during the job, he stops, shows you and prices it in writing before doing it.</p></details>
+        <details data-topic="Choosing"><summary>Should I get a generator or a battery for power outages?</summary><p>It depends on how long your outages last and what must stay on. A generator runs as long as it has fuel, so it suits multi-day outages and big loads like well pumps. A battery is silent and needs no fuel but runs only until its stored energy is used.</p></details>
+        <details data-topic="Choosing"><summary>How many batteries do I need?</summary><p>One battery usually covers essentials like the fridge, freezer, furnace fan, lights and internet. Two cover most well pumps too, and three run most of a house. Mark sizes it from what must stay on and how long you want it to last.</p></details>
+        <details data-topic="Choosing"><summary>What size generator do I need?</summary><p>A 14 kW unit covers essentials and a well pump, a 22 kW unit runs most homes, and a 26 kW unit handles whole-house loads with a shop or electric heat. Mark confirms the size with a load calculation before install.</p></details>
+        <details data-topic="Choosing"><summary>Can a backup system run my well pump?</summary><p>Yes, if it's sized for it. Well pumps draw a lot of power when they start, so the generator or battery has to be chosen with the pump in mind. Pick "Essentials + well" sizes in the price builder, and Mark confirms before install.</p></details>
+        <details data-topic="Choosing"><summary>Can my electric vehicle back up my house?</summary><p>Some can. Backup-capable GM EVs and the Ford F-150 Lightning can power a home through a two-way charger and a home backup kit. Other EVs often can't yet, so Mark checks your exact model first.</p></details>
+        <details data-topic="Choosing"><summary>Is EV home backup better than a home battery?</summary><p>It can cost less if you already own a backup-capable EV, because the car is the battery. The trade-off is that the car has to be home and charged during an outage. A home battery is always there.</p></details>
+        <details data-topic="Generators"><summary>Natural gas or propane for a standby generator?</summary><p>Natural gas runs as long as the gas line flows and there's no tank to refill. Propane runs from a tank on your property, which suits homes without a gas line. Either one is wired the same way at the panel.</p></details>
+        <details data-topic="Generators"><summary>How loud is a standby generator?</summary><p>It sounds like a loud lawn mower or a large air conditioner while it runs, and it runs a short self-test about once a week. Placement keeps it away from windows and doors and meets the required clearances.</p></details>
+        <details data-topic="Generators"><summary>How does a standby generator start in an outage?</summary><p>An automatic transfer switch senses the outage, starts the generator and moves your circuits over, usually within seconds. When grid power returns, it switches back and shuts the generator down by itself.</p></details>
+        <details data-topic="Generators"><summary>What maintenance does a generator need?</summary><p>An oil and filter change and a check-up about once a year, or more often after long outages. The yearly maintenance plan in the price builder covers the first year.</p></details>
+        <details data-topic="Batteries"><summary>How long will a battery last in an outage?</summary><p>It depends on its size and what's running. Running only essentials stretches it much longer than running the whole house. Paired with solar, a battery can recharge each sunny day.</p></details>
+        <details data-topic="Batteries"><summary>Will a battery switch on by itself?</summary><p>Yes. A home battery takes over automatically and silently when the grid goes down, usually fast enough that most electronics never notice.</p></details>
+        <details data-topic="Batteries"><summary>Do I need solar to get a battery?</summary><p>No. A battery can stand alone and charge from the grid. Rocky Mountain Power's Wattsmart Battery program also accepts standalone batteries, as long as you're on a Time of Use rate.</p></details>
+        <details data-topic="Solar"><summary>Will solar keep my house running during an outage?</summary><p>Not by itself. Grid-tied solar shuts off during an outage for safety. To keep power on, solar needs a battery and the right equipment to run your home when the grid is down.</p></details>
+        <details data-topic="Solar"><summary>What size solar system do I need?</summary><p>It depends on how much electricity you use. Many Iron County homes land between 6 and 13 kW, while all-electric homes, EV owners and shops go bigger. Mark sizes it from your past power bills.</p></details>
+        <details data-topic="Solar"><summary>Roof mount or ground mount?</summary><p>Roof mount suits most homes and costs less. Ground mount suits acreage, shaded roofs or roofs that face the wrong way, and it's easier to clear of snow.</p></details>
+        <details data-topic="Solar"><summary>How does Rocky Mountain Power pay me for extra solar power?</summary><p>Power your panels send back to the grid earns a credit on your Rocky Mountain Power bill. Mark files the interconnection application so your system is approved before it's turned on.</p></details>
+        <details data-topic="Rebates"><summary>Are there rebates for batteries and solar?</summary><p>Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate.</p></details>
+        <details data-topic="Rebates"><summary>What's the catch with the Wattsmart Battery rebate?</summary><p>You agree to a 4-year enrollment where Rocky Mountain Power can draw on your battery at peak times, and you repay part of the rebate if you leave early. It always keeps at least 10% for outages, so plan your battery size with that in mind.</p></details>
+        <details data-topic="Rebates"><summary>Is the federal solar tax credit still available?</summary><p>No. The 30% residential clean energy credit ended for systems installed after December 31, 2025, according to the IRS. Be careful with any quote that still counts it.</p></details>
+        <details data-topic="The job"><summary>What is a transfer switch and do I need one?</summary><p>A transfer switch safely moves your home's circuits from utility power to backup power. It keeps backup power from flowing onto the utility lines and is the safe, code-correct way to connect backup power. It's included with every backup system.</p></details>
+        <details data-topic="The job"><summary>Do I need a panel upgrade?</summary><p>Sometimes. Older or full panels may not have room for a transfer switch, solar or a battery. Mark checks on the visit, and you can add a 200 amp panel upgrade in the price builder if you already know you need one.</p></details>
+        <details data-topic="The job"><summary>Who pulls the permits and handles inspection?</summary><p>Triton Electric pulls the electrical permit and meets the inspector. For solar and batteries, Mark also files the Rocky Mountain Power application before install.</p></details>
+        <details data-topic="The job"><summary>What areas do you serve?</summary><p>Cedar City and Iron County, including Enoch, Parowan, Kanarraville, New Harmony, Brian Head and Duck Creek.</p></details>
+      </div></div>
+      <div class="slot-ctrl">
+        <button type="button" class="slot-spin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>Spin for more answers</button>
+        <span class="slot-count" aria-live="polite">1–4 of 28</span>
+        <button type="button" class="linkbtn slot-all" aria-expanded="false">Show all 28</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img class="foot-badge" src="assets/badge.png" alt="" width="72" height="72"><b>Triton Electric, LLC</b>Backup generators, home batteries &amp; solar for Iron County.<br>3426 South 5175 West, Cedar City, UT 84720<br><a href="tel:4353833570">(435) 383-3570</a></div>
+    <div><b>Get help</b><a href="#quote">Get my price</a><br><a href="#outage">Power out?</a><br><a href="index.html">New construction for builders</a></div>
+    <div><b>Service area</b>Cedar City · Enoch · Parowan<br>Kanarraville · Brian Head · Duck Creek</div>
+    <p class="concept-note">Sample page by Mindstorm Labs for Triton Electric. Not the official Triton Electric website. Prices on this page are samples, not Triton's price list.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="mp" href="#summary"><small id="mbLabel">Your instant price</small><b id="mbTotal">$13,995</b></a>
+  <a class="btn btn-ghost" href="tel:4353833570" style="padding:11px 14px">Call</a>
+  <a class="btn btn-red" href="#quote" id="mbBtn">Get my price</a>
+</div>
+
+<script>
+/* ============================================================
+   PRICE LIST — the single source for every number on this page.
+   SAMPLE NUMBERS set at the HIGH END of 2026 market bids
+   (researched 2026-12-14: Utah solar $2.32–$3.35/W; one 13.5 kWh battery $12,000–$16,200 installed,
+   two $20–26k, three $29–37k; 26 kW standby about $17,700 installed; GM V2H charger + kit $7,648 before install;
+   generator + battery tie-in about $2,000). Mark replaces them with his real prices. Bump `version` when any price changes.
+   ============================================================ */
+var PRICING = {
+  version: 'sample-2026-12-14b',
+  sampleNote: 'Sample prices for this preview, set at the high end of 2026 market bids. Mark sets the real price list.',
+  systems: {
+    battery:  { name: 'Home battery', backup: true, options: { 1: 16200, 2: 26000, 3: 37000 }, label: function(c){ return c.bcount + (c.bcount == 1 ? ' battery' : ' batteries'); } },
+    solar:    { name: 'Solar', backup: false, perWatt: 3.35, sizes: [6, 8, 10, 13, 16], groundAdd: 6500, label: function(c){ return c.skw + ' kW · ' + (c.smount === 'ground' ? 'ground mount' : 'roof mount'); } },
+    gen:      { name: 'Standby generator', backup: true, options: { 14: 14900, 22: 18900, 26: 21900 }, label: function(c){ return c.gkw + ' kW · ' + (c.gfuel === 'lp' ? 'propane' : 'natural gas'); } },
+    ev:       { name: 'EV home backup', backup: true, price: 12500, label: function(c){ return { gm: 'GM EV', ford: 'Ford F-150 Lightning', other: 'EV model to confirm' }[c.evmake]; } },
+    portable: { name: 'Portable generator hookup', backup: false, options: { 30: 2200, 50: 2600 }, label: function(c){ return c.pamp + ' amp inlet'; } }
+  },
+  comboGenBattery: 2000,   // tie-in when a generator and a battery are both picked
+  addons: [
+    { id: 'surge',     name: 'Whole-home surge protector', price: 650 },
+    { id: 'panel',     name: 'Main panel upgrade (200 amp)', price: 5800 },
+    { id: 'smart',     name: 'Smart panel', price: 5500 },
+    { id: 'subpanel',  name: 'Critical-loads subpanel', price: 2400 },
+    { id: 'gasline',   name: 'Gas line to the generator (up to 40 ft)', price: 1800, needs: 'gen' },
+    { id: 'evcharger', name: 'EV charger circuit (240V, 60 amp)', price: 1600 },
+    { id: 'service',   name: 'Yearly maintenance plan (first year)', price: 399 }
+  ],
+  // ZIP -> town and whether Rocky Mountain Power is the utility (flags from Hot Water Hero's verified list; null = ask)
+  zips: { '84720':{place:'Cedar City',rmp:true}, '84721':{place:'Cedar City or Enoch',rmp:true}, '84719':{place:'Brian Head',rmp:true},
+          '84761':{place:'Parowan',rmp:false}, '84756':{place:'Newcastle',rmp:null}, '84714':{place:'Beryl',rmp:null},
+          '84742':{place:'Kanarraville',rmp:null}, '84757':{place:'New Harmony',rmp:null}, '84762':{place:'Duck Creek',rmp:null} },
+  // VERIFIED 2026-12-14: RMP Utah Wattsmart Battery change notice (May 1, 2026, effective June 15, 2026), program page + FAQ
+  // (standalone batteries qualify; Time of Use rate required; keeps 10% reserve), Terms & Conditions (4-year term, pro-rated
+  // payback, must own the home); IRS OBBB FAQ (25D ends after Dec 31, 2025); RMP EV page (no home charger rebate).
+  rebates: {
+    battery: { amount: 1000, source: 'Rocky Mountain Power (Wattsmart Battery)',
+      condition: 'an approved battery model, a Time of Use rate, pre-approval before install, and a 4-year enrollment where Rocky Mountain Power can draw on your battery at peak times (it keeps at least 10% for outages). Leave early and you repay part of it. It\'s $2,000 instead if Mark installs a single battery of 10 kW or more. Capped per household. Utah terms effective June 15, 2026.' },
+    federalNote: 'The federal 30% residential clean energy tax credit ended for systems installed after December 31, 2025 (IRS).',
+    evNote: 'Rocky Mountain Power has no home EV charger install rebate right now. EV drivers can ask about its Wattsmart Drive bill credits.'
+  }
+};
+
+(function(){
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return [].slice.call((r||document).querySelectorAll(s)); };
+  var money = function(n){ return '$' + Math.round(n).toLocaleString('en-US'); };
+  var SY = PRICING.systems;
+  var solarPrice = function(kw){ return Math.round(kw * 1000 * SY.solar.perWatt / 50) * 50; };
+  var minOf = { battery: SY.battery.options[1], solar: solarPrice(SY.solar.sizes[0]), gen: SY.gen.options[14], ev: SY.ev.price, portable: SY.portable.options[30] };
+
+  // re-fill every printed price from the table (the HTML holds the same numbers as a fallback)
+  Object.keys(minOf).forEach(function(k){
+    $$('[data-from="'+k+'"]').forEach(function(e){ e.textContent = money(minOf[k]); });
+    $$('[data-from-line="'+k+'"]').forEach(function(e){ e.textContent = 'From ' + money(minOf[k]); });
+  });
+  [1,2,3].forEach(function(n){ $$('[data-price="battery-'+n+'"]').forEach(function(e){ e.textContent = money(SY.battery.options[n]); }); });
+  SY.solar.sizes.forEach(function(kw){ $$('[data-price="solar-'+kw+'"]').forEach(function(e){ e.textContent = money(solarPrice(kw)); }); });
+  $$('[data-price="solar-ground"]').forEach(function(e){ e.textContent = '+' + money(SY.solar.groundAdd); });
+  [14,22,26].forEach(function(kw){ $$('[data-price="gen-'+kw+'"]').forEach(function(e){ e.textContent = money(SY.gen.options[kw]); }); });
+  $$('[data-price="ev"]').forEach(function(e){ e.textContent = money(SY.ev.price); });
+  [30,50].forEach(function(a){ $$('[data-price="portable-'+a+'"]').forEach(function(e){ e.textContent = money(SY.portable.options[a]); }); });
+  PRICING.addons.forEach(function(a){ var l = $('.addon[data-addon="'+a.id+'"] .p'); if (l) l.textContent = '+' + money(a.price); });
+
+  // state, restored from the link
+  var S = { sys: ['gen'], c: { bcount: '1', skw: '10', smount: 'roof', gkw: '22', gfuel: 'ng', evmake: 'gm', pamp: '30' }, add: [], zip: '', rmp: '' };
+  var sp = new URLSearchParams(location.search);
+  if (sp.has('sys')) S.sys = sp.get('sys').split(',').filter(function(s){ return SY[s]; });
+  var allowed = { bcount: ['1','2','3'], skw: ['6','8','10','13','16'], smount: ['roof','ground'], gkw: ['14','22','26'], gfuel: ['ng','lp'], evmake: ['gm','ford','other'], pamp: ['30','50'] };
+  Object.keys(allowed).forEach(function(k){ if (allowed[k].indexOf(sp.get(k)) > -1) S.c[k] = sp.get(k); });
+  var okAdd = PRICING.addons.map(function(a){ return a.id; });
+  S.add = (sp.get('a') || '').split(',').filter(function(a){ return okAdd.indexOf(a) > -1; });
+  if (/^\d{5}$/.test(sp.get('z') || '')) S.zip = sp.get('z');
+  if (sp.get('r') === '1' || sp.get('r') === '0') S.rmp = sp.get('r');
+  var staleLink = sp.has('v') && sp.get('v') !== PRICING.version;
+  var touched = sp.has('sys');
+  function act(){ touched = true; render(); }
+
+  // put the restored state into the inputs
+  $$('input[name="sys"]').forEach(function(i){ i.checked = S.sys.indexOf(i.value) > -1; });
+  Object.keys(S.c).forEach(function(k){ var i = $('input[name="'+k+'"][value="'+S.c[k]+'"]'); if (i) i.checked = true; });
+  $$('input[name="rmp"]').forEach(function(i){ i.checked = i.value === S.rmp; });
+  $('#zip').value = S.zip;
+
+  var has = function(s){ return S.sys.indexOf(s) > -1; };
+  var anyBackup = function(){ return ['battery','gen','ev'].some(has); };
+
+  function compute(){
+    var lines = [], total = 0, pending = false;
+    if (has('battery')) { var b = SY.battery.options[S.c.bcount]; lines.push([SY.battery.name + ' · ' + SY.battery.label(S.c), money(b)]); total += b; }
+    if (has('solar'))   { var s = solarPrice(+S.c.skw) + (S.c.smount === 'ground' ? SY.solar.groundAdd : 0); lines.push([SY.solar.name + ' · ' + SY.solar.label(S.c), money(s)]); total += s; }
+    if (has('gen'))     { var g = SY.gen.options[S.c.gkw]; lines.push([SY.gen.name + ' · ' + SY.gen.label(S.c), money(g)]); total += g; }
+    if (has('ev'))      { if (S.c.evmake === 'other') { lines.push([SY.ev.name + ' · ' + SY.ev.label(S.c), 'Checked on visit']); pending = true; } else { lines.push([SY.ev.name + ' · ' + SY.ev.label(S.c), money(SY.ev.price)]); total += SY.ev.price; } }
+    if (anyBackup())    lines.push(['Backup hookup + transfer switch', 'Included']);
+    else if (has('portable')) { var p = SY.portable.options[S.c.pamp]; lines.push([SY.portable.name + ' · ' + SY.portable.label(S.c), money(p)]); total += p; }
+    if (has('gen') && has('battery')) { lines.push(['Generator + battery tie-in', '+' + money(PRICING.comboGenBattery)]); total += PRICING.comboGenBattery; }
+    PRICING.addons.forEach(function(a){
+      if (S.add.indexOf(a.id) > -1 && !(a.needs && !has(a.needs))) { lines.push([a.name, '+' + money(a.price)]); total += a.price; }
+    });
+    return { lines: lines, total: total, pending: pending, empty: !S.sys.length };
+  }
+
+  function rebates(){
+    var R = PRICING.rebates, out = { list: [], hints: [] };
+    var area = PRICING.zips[S.zip];
+    var onRmp = S.rmp === '1' || (S.rmp === '' && area && area.rmp === true);
+    var offRmp = S.rmp === '0' || (S.rmp === '' && area && area.rmp === false);
+    if (has('battery')) {
+      if (onRmp) out.list.push({ amount: R.battery.amount, source: R.battery.source, condition: R.battery.condition });
+      else if (offRmp) out.hints.push('Wattsmart Battery is a Rocky Mountain Power program' + (area && area.rmp === false ? ' (' + area.place + ' has its own city power)' : '') + ', so it won\'t apply. Mark checks what your utility offers.');
+      else out.hints.push('Answer the Rocky Mountain Power question in step 5 to check the Wattsmart Battery rebate.');
+    }
+    if (has('battery') || has('solar')) out.hints.push(R.federalNote);
+    if (has('solar')) out.hints.push('Solar panels have no utility rebate right now. Rocky Mountain Power credits the extra power you send back on your bill.');
+    if (has('gen') || has('portable')) out.hints.push('No utility rebate matches generators right now.');
+    if (has('ev') || S.add.indexOf('evcharger') > -1) out.hints.push(R.evNote);
+    out.total = out.list.reduce(function(s, r){ return s + r.amount; }, 0);
+    return out;
+  }
+
+  function chosen(name, text){ var e = $('[data-chosen="'+name+'"]'); if (e) e.textContent = text; }
+
+  function render(){
+    var q = compute(), rb = rebates();
+
+    // portable hookup is included (and locked) whenever a backup system is picked
+    var po = $('#portableOpt'), pin = $('input', po), inc = anyBackup();
+    po.classList.toggle('incl', inc); pin.disabled = inc;
+    if (inc) pin.checked = true; else pin.checked = has('portable');
+    $('.incl-note', po).hidden = !inc;
+
+    // step 2: show only the set-up blocks for picked systems
+    $$('.cfg').forEach(function(f){ var k = f.dataset.cfg; f.hidden = k === 'portable' ? !(has('portable') && !anyBackup()) : !has(k); });
+    $('#cfgEmpty').hidden = !q.empty;
+
+    // step 3: gas line upgrade only with a generator
+    $$('.addon').forEach(function(l){
+      var a = PRICING.addons.filter(function(x){ return x.id === l.dataset.addon; })[0];
+      l.hidden = !!(a.needs && !has(a.needs));
+      $('input', l).checked = S.add.indexOf(a.id) > -1;
+    });
+
+    // step 4: what's included, for what's picked
+    $$('.incl[data-incl]').forEach(function(d){
+      var k = d.dataset.incl;
+      d.hidden = k === 'all' ? q.empty : k === 'backup' ? !anyBackup() : k === 'combo' ? !(has('gen') && has('battery')) : k === 'portable' ? !(has('portable') && !anyBackup()) : !has(k);
+    });
+
+    // what each collapsed step shows
+    chosen('pick', q.empty ? 'Nothing picked yet' : S.sys.filter(function(s){ return !(s === 'portable' && anyBackup()); }).map(function(s){ return SY[s].name; }).join(' + '));
+    chosen('config', q.empty ? '' : S.sys.filter(function(s){ return !(s === 'portable' && anyBackup()); }).map(function(s){ return SY[s].label(S.c); }).join(' · '));
+    var picked = PRICING.addons.filter(function(a){ return S.add.indexOf(a.id) > -1 && !(a.needs && !has(a.needs)); });
+    chosen('add', picked.length ? picked.length + ' added' : 'None yet');
+    chosen('area', rb.list.length ? money(rb.total) + ' rebate found' : (S.zip.length === 5 || S.rmp ? 'Checked' : 'Not checked yet'));
+
+    // area message
+    var msg = '';
+    if (S.zip.length === 5) { var area = PRICING.zips[S.zip]; msg = area ? '<b>Good news: Triton serves ' + area.place + '.</b>' : '<b>That ZIP may be outside our usual area.</b> Send your quote anyway and Mark will let you know.'; }
+    $('#areaMsg').innerHTML = msg;
+
+    // summary card
+    $('#sumLines').innerHTML = q.empty ? '<li><span>Pick at least one system</span><span></span></li>' : q.lines.map(function(l){ return '<li><span>'+l[0]+'</span><span>'+l[1]+'</span></li>'; }).join('');
+    $('#sumLabel').textContent = q.pending ? 'Estimated total so far (EV setup checked on visit)' : 'Estimated total, installed';
+    $('#sumTotal').textContent = q.empty ? '$0' : money(q.total);
+    $('#sumNote').innerHTML = (staleLink ? '<b style="color:#fff">Prices were updated since this link was made.</b> ' : '') + 'Standard install. <a href="#not-included">Extra work</a> is priced in writing first, and only done with your OK.';
+    $('#bookBtn').textContent = has('solar') ? 'Book my site visit' : 'Book my install';
+    var box = $('#sumRebates'); box.hidden = !rb.list.length;
+    if (rb.list.length) {
+      $('#rbList').innerHTML = rb.list.map(function(r){ return '<li><b>' + money(r.amount) + ' rebate from ' + r.source + '</b>, paid to you by the utility after you enroll. Not a discount from Triton. Requires: ' + r.condition + '</li>'; }).join('');
+      $('#rbAfterAmt').textContent = money(Math.max(0, q.total - rb.total));
+    }
+    $('#rbHints').innerHTML = rb.hints.map(function(h){ return '<li>' + h + '</li>'; }).join('');
+    $('#sampleTag').textContent = PRICING.sampleNote;
+    $('#mbTotal').textContent = q.empty ? '$0' : money(q.total);
+    $('#mbLabel').textContent = rb.list.length ? money(Math.max(0, q.total - rb.total)) + ' after rebate' : 'Your instant price';
+    $('#formQuote').textContent = q.empty ? '' : 'Your quote: ' + q.lines.map(function(l){ return l[0] + ' ' + l[1]; }).join(', ') + '. Estimated total ' + money(q.total) + '.' + (rb.list.length ? ' Possible rebate: ' + money(rb.total) + ' from Rocky Mountain Power if approved.' : '');
+
+    // keep the quote in the link (after a real change, or when it came from a shared link)
+    if (touched) {
+      var p = new URLSearchParams({ sys: S.sys.join(','), v: PRICING.version });
+      if (has('battery')) p.set('bcount', S.c.bcount);
+      if (has('solar')) { p.set('skw', S.c.skw); p.set('smount', S.c.smount); }
+      if (has('gen')) { p.set('gkw', S.c.gkw); p.set('gfuel', S.c.gfuel); }
+      if (has('ev')) p.set('evmake', S.c.evmake);
+      if (has('portable') && !anyBackup()) p.set('pamp', S.c.pamp);
+      if (S.add.length) p.set('a', S.add.join(','));
+      if (S.zip) p.set('z', S.zip);
+      if (S.rmp) p.set('r', S.rmp);
+      try { history.replaceState(null, '', location.pathname + '?' + p.toString() + location.hash); } catch(e) {}
+    }
+  }
+
+  // collapse a step and open the next visible one (buttons only; picking systems is multi-select, so step 1 stays open)
+  function advance(fromStep){
+    var steps = $$('#steps .step').filter(function(s){ return !s.hidden; }), i = steps.indexOf(fromStep);
+    if (i < 0 || i === steps.length - 1) return;
+    fromStep.open = false; var next = steps[i + 1]; next.open = true;
+    var sum = $('summary', next); if (sum) sum.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+
+  // events
+  $$('input[name="sys"]').forEach(function(i){ i.addEventListener('change', function(){
+    S.sys = $$('input[name="sys"]').filter(function(x){ return x.checked && !x.disabled; }).map(function(x){ return x.value; });
+    act();
+  }); });
+  Object.keys(S.c).forEach(function(k){ $$('input[name="'+k+'"]').forEach(function(i){ i.addEventListener('change', function(){ S.c[k] = i.value; act(); }); }); });
+  $$('input[name="rmp"]').forEach(function(i){ i.addEventListener('change', function(){ S.rmp = i.value; act(); }); });
+  $('#addons').addEventListener('change', function(e){ var id = e.target.value; if (!id) return; S.add = S.add.filter(function(x){ return x !== id; }); if (e.target.checked) S.add.push(id); act(); });
+  $('#zip').addEventListener('input', function(e){ S.zip = e.target.value.replace(/\D/g,'').slice(0,5); e.target.value = S.zip; act(); });
+  $$('[data-next]').forEach(function(b){ b.addEventListener('click', function(){ advance(b.closest('.step')); }); });
+  $('#expandAll').addEventListener('click', function(){
+    var steps = $$('#steps .step'), openAll = steps.some(function(s){ return !s.open; });
+    steps.forEach(function(s){ s.open = openAll; }); this.textContent = openAll ? 'Collapse steps' : 'Show all steps';
+  });
+  if (touched) { $('#st-pick').open = false; $('#st-area').open = true; }
+
+  // share / copy
+  function toast(t){ var el = $('#toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(function(){ el.style.display = 'none'; }, 6000); }
+  function copy(text, done){
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function(){ toast(done); }, function(){ window.prompt('Copy this:', text); });
+    else window.prompt('Copy this:', text);
+  }
+  function quoteText(){
+    touched = true; render();
+    var q = compute(), rb = rebates();
+    return 'Hi Mark, I\'d like to book this. Triton instant price: ' + q.lines.map(function(l){ return l[0] + ' ' + l[1]; }).join(', ') + '. Estimated total ' + money(q.total) + ' installed' + (rb.list.length ? ', possible ' + money(rb.total) + ' Rocky Mountain Power rebate' : '') + '. ' + location.href;
+  }
+  $('#copyBtn').addEventListener('click', function(){ touched = true; render(); copy(location.href, 'Quote link copied. Paste it anywhere.'); });
+  $('#textBtn').addEventListener('click', function(){ copy(quoteText(), 'Text copied. Paste it in a message to (435) 383-3570.'); });
+  $('#shareBtn').addEventListener('click', function(){
+    if (navigator.share) navigator.share({ title: 'My Triton Electric quote', text: quoteText(), url: location.href }).catch(function(){});
+    else { touched = true; render(); copy(location.href, 'Quote link copied. Send it to anyone.'); }
+  });
+
+  render();
+})();
+
+  // form check: one clear message under each field that needs fixing (sample page: sends nothing)
+  (function(){
+    var form = document.getElementById('bookForm'); if (!form) return;
+    var rules = {
+      name: function(v){ return v.trim() ? '' : 'Enter your name so Mark knows who to ask for.'; },
+      phone: function(v){ var d = v.replace(/\D/g, ''); return !v.trim() ? 'Enter a mobile number so Mark can text you.' : (d.length < 10 ? 'Enter a 10-digit phone number, like 435-555-0100.' : ''); }
+    };
+    function checkField(i){
+      var msg = rules[i.name](i.value), e = document.getElementById(i.getAttribute('aria-describedby'));
+      i.setAttribute('aria-invalid', msg ? 'true' : 'false'); e.textContent = msg; e.hidden = !msg; return !msg;
+    }
+    Object.keys(rules).forEach(function(n){
+      var i = form.elements[n];
+      i.addEventListener('blur', function(){ if (i.value.trim()) checkField(i); });
+      i.addEventListener('input', function(){ if (i.getAttribute('aria-invalid') === 'true') checkField(i); });
+    });
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var first = null;
+      Object.keys(rules).forEach(function(n){ var i = form.elements[n]; if (!checkField(i) && !first) first = i; });
+      if (first) { first.focus(); return; }
+      document.getElementById('bookSent').style.display = 'block';
+    });
+  })();
+
+  // Slot-machine FAQ: shows a few answers at a time; "Spin" rolls through and lands on the next set.
+  // Every answer stays in the HTML (search engines and AI tools read them all). Reduced motion = instant swap.
+  (function(){
+    [].slice.call(document.querySelectorAll('.slot')).forEach(function(slot){
+      var per = +slot.dataset.per || 4, win = slot.querySelector('.slot-window');
+      var items = [].slice.call(slot.querySelectorAll('.slot-reel > details'));
+      var pages = Math.ceil(items.length / per), cur = 0, busy = false;
+      var count = slot.querySelector('.slot-count'), spin = slot.querySelector('.slot-spin'), all = slot.querySelector('.slot-all');
+      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function show(p){
+        items.forEach(function(d, i){ var on = Math.floor(i / per) === p; d.hidden = !on; if (!on) d.open = false; });
+        count.textContent = (p * per + 1) + '–' + Math.min(items.length, (p + 1) * per) + ' of ' + items.length;
+      }
+      function replay(cls){ win.classList.remove('roll', 'land'); void win.offsetWidth; win.classList.add(cls); }
+      show(0);
+      spin.addEventListener('click', function(){
+        if (busy) return;
+        var target = (cur + 1) % pages;
+        if (reduce) { cur = target; show(cur); return; }
+        busy = true; slot.classList.add('spinning');
+        var ticks = 0, total = 7;
+        (function tick(){
+          replay('roll');
+          show((target + 1 + ticks) % pages);           // flick through other sets like reels
+          ticks++;
+          if (ticks < total) setTimeout(tick, 60 + ticks * 22);
+          else setTimeout(function(){
+            cur = target; show(cur); replay('land');
+            setTimeout(function(){ win.classList.remove('land'); slot.classList.remove('spinning'); busy = false; }, 480);
+          }, 120);
+        })();
+      });
+      all.addEventListener('click', function(){
+        var open = all.getAttribute('aria-expanded') !== 'true';
+        all.setAttribute('aria-expanded', open ? 'true' : 'false');
+        all.textContent = open ? 'Show fewer' : 'Show all ' + items.length;
+        spin.hidden = open;
+        if (open) { items.forEach(function(d){ d.hidden = false; }); count.textContent = 'All ' + items.length + ' answers'; }
+        else show(cur);
+      });
+    });
+  })();
+
+  // open "What's included" when someone follows an "Extra work" link
+  document.addEventListener('click', function(e){ var a = e.target.closest('a[href="#not-included"]'); if (a) { var s = document.getElementById('st-incl'); if (s) s.open = true; } });
+</script>
+</body>
+</html>
