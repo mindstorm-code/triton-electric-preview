@@ -1,0 +1,51 @@
+/* Light / dark switch for the Triton pages (index.html, solar-backup.html).
+   Light is the designed default. Dark is set by theme.js as <html data-theme="dark">
+   and remembered in localStorage ('triton-theme'). The header, hero, outage and
+   footer are already dark, so dark mode only re-colors the light sections and cards. */
+
+/* the switch button (always sits on the dark header) */
+:where(.nav-r){display:flex;align-items:center;gap:12px}
+.theme-btn{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border-radius:999px;border:1.5px solid #4a4b52;background:transparent;color:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+.theme-btn:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.theme-btn svg{width:20px;height:20px}
+.theme-btn .i-sun{display:none}
+html[data-theme="dark"] .theme-btn .i-sun{display:block}
+html[data-theme="dark"] .theme-btn .i-moon{display:none}
+
+/* palette */
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --gray:#a6a6ae; --line:#2e2f35; --light:#141416; --cream:#141416;
+  --d-bg:#0f0f10; --d-card:#1a1b1e; --d-card2:#222328; --d-text:#ececef; --d-border:#33343a;
+}
+html[data-theme="dark"] body{background:var(--d-bg);color:var(--d-text)}
+
+/* light sections become dark */
+html[data-theme="dark"] :is(.services,.reviews-sec,.quote,.warranty,#who,#process,#compare,#faq){background:var(--d-bg);color:var(--d-text)}
+
+/* white cards become dark cards */
+html[data-theme="dark"] :is(.offer,.svc,.rev,.who article,form,form.cal,form.lead,.warr-main,.warr-makers,.step,.opt,.card,.sys,.lvl,.incl,.cal-quote,.cal-type,.cal-day,.cal-slot,.seg-opts label,.seg3 button,.seg3 label,.sysopt,.faq-tabs button,.faq-arrow,.chip,.t b){background:var(--d-card);color:var(--d-text);border-color:var(--d-border)}
+html[data-theme="dark"] :is(input,select,textarea){background:var(--d-card2);color:var(--d-text);border-color:#45464d}
+html[data-theme="dark"] :is(input,textarea)::placeholder{color:#8a8a92}
+
+/* chosen options: red tint instead of pale pink */
+html[data-theme="dark"] :is(.seg label:has(input:checked),.addon:has(input:checked),.seg-opts label:has(input:checked),.cal-type:has(input:checked),.cal-day:has(input:checked),.cal-slot:has(input:checked),.promise){background:rgba(200,16,46,.16);border-color:var(--red);color:var(--d-text)}
+
+/* text that was hard-coded dark */
+html[data-theme="dark"] :is(h1,h2,h3,h4,summary,dt,legend,label,th,td,.warr-list dd b,.cal-day b,.cal-type b,.who li,.svc li,.stack li,.step h3,.sys dd,.sys dt,.lvl-h,.area-msg b,.cfg-sub,.seg-opts label .p,.sysopt .from){color:var(--d-text)}
+html[data-theme="dark"] :is(.step h3 .n){background:#3a3b42;color:#fff}
+html[data-theme="dark"] thead th{background:var(--d-card2)}
+html[data-theme="dark"] td{border-color:var(--d-border)}
+
+/* buttons drawn for a white background */
+html[data-theme="dark"] :is(.btn-ghost-dark,.btn-line-dark){background:transparent;color:#fff;border-color:#8a8a92}
+html[data-theme="dark"] .faq-next{background:var(--d-card2);color:#fff;border-color:var(--d-border)}
+html[data-theme="dark"] .seal{box-shadow:0 0 0 3px var(--d-card),0 0 0 6px var(--red)}
+
+/* keep these exactly as designed */
+html[data-theme="dark"] .test-banner{color:#0f0f10}
+html[data-theme="dark"] .test-banner a:not(.plan-cta){color:inherit}
+html[data-theme="dark"] .sysopt .from{color:var(--d-text)!important}
+html[data-theme="dark"] .sysopt.incl{background:rgba(21,128,61,.16);border-color:#2f8f55}
+html[data-theme="dark"] .incl-note{color:#86efac!important}
+html[data-theme="dark"] :is(.linkbtn,.who a,.svc a,.also a,.promise b,.offer .label){color:#ff6b80}

@@ -5,6 +5,8 @@
    Paste the plan's private link between the quotes (https://mindstormlabs.vosapp.dev/discovery/r/...).
    While it is empty, every Launch It! and checkout button stays hidden. One place to change it for every page. */
 window.TRITON_PLAN_URL = 'https://mindstormlabs.vosapp.dev/discovery/r/9Md1YKUtllBu_rRjogpzqx8weuynftxmd-Z3VdqkfGY';
+/* Inside preview.html the toggle already has Launch It!, so pages hide their banner copy when framed. */
+try { if (window.self !== window.top) document.documentElement.classList.add('framed'); } catch (e) { document.documentElement.classList.add('framed'); }
 (function(){
   var url = window.TRITON_PLAN_URL;
   var ok = /^https:\/\/[a-z0-9.-]+\.vosapp\.dev\/discovery\//.test(url);
