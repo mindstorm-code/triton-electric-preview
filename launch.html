@@ -51,7 +51,10 @@
   .item.guarantee .num{background:var(--gold);color:var(--black)}
   .promise{font-family:var(--display);font-size:30px;font-weight:800;text-transform:uppercase;color:#fff;line-height:1.08;margin:4px 0 8px}
   .promise em{font-style:normal;color:var(--gold)}
-  .sub{color:var(--muted);font-size:14.5px}
+  .sub{color:var(--muted);font-size:14.5px;margin-top:14px}
+  .g-h{font-size:19px;letter-spacing:.6px;color:var(--gold);margin:16px 0 10px}
+  .item ul.yours li{padding-left:22px}
+  .item ul.yours li::before{content:"";position:absolute;left:4px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
 
   .price{position:sticky;top:84px;background:#fff;color:var(--black);border-radius:22px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
   .price .label{font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red)}
@@ -157,7 +160,21 @@
         <div><h2>Our guarantee</h2></div>
       </div>
       <p class="promise">If it&rsquo;s not working in 90 days, <em>we work for free until it does.</em></p>
-      <p class="sub">From Mindstorm Labs, in writing.</p>
+      <h3 class="g-h">&ldquo;Working&rdquo; means, within 90 days of launch:</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Every lead reaches you:</b> calls, quote requests and bookings all land in your VOS CRM, and you&rsquo;re notified</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>You&rsquo;re found by name:</b> both pages are on Google, and a search for &ldquo;Triton Electric Cedar City&rdquo; shows your site</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>AI can read you:</b> your answers pass Google&rsquo;s rich results check, so assistants like ChatGPT and Gemini can quote them</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Visitors turn into leads:</b> at least 3 in every 100 visitors call, book or ask for a quote, measured in VOS once the site has 100 visits</li>
+      </ul>
+      <h3 class="g-h">Your part:</h3>
+      <ul class="yours">
+        <li>Call or text new leads back within 1 business day</li>
+        <li>Give us manager access to your Google Business Profile</li>
+        <li>Review and OK site changes within 5 business days</li>
+        <li>Keep the $100/month current during the 90 days</li>
+      </ul>
+      <p class="sub">We guarantee the site, not how many people search for an electrician. New sites take longer than 90 days to grow search traffic, so we measure what the site controls.</p>
     </article>
 
   </div>
@@ -172,7 +189,7 @@
       <li>2 funnel site pages, unlimited revisions</li>
       <li>Basic SEO + AI search (AEO / GEO)</li>
       <li>VOS Lite: CRM + booking</li>
-      <li>90-day guarantee</li>
+      <li>90-day &ldquo;it works&rdquo; guarantee</li>
     </ul>
     <a class="go" data-plan-link hidden>Continue to secure checkout &rarr;</a>
     <p class="next" data-plan-note hidden>Next: add your name and email, then pay on Stripe&rsquo;s secure page.</p>
