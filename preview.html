@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%}
+  html,body{height:100%;overflow-x:hidden}
   body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#0f0f10;color:#fff;display:flex;flex-direction:column}
   :focus-visible{outline:3px solid #f5b301;outline-offset:3px}
 
@@ -41,7 +41,8 @@
     .title{display:none}
     .view{display:none}
     .toggle{min-width:100%}
-    .toggle button{font-size:14px;padding:9px 8px}
+    .toggle{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:100%}
+    .toggle button{font-size:13.5px;padding:8px 8px;white-space:normal;line-height:1.15;min-width:0}
     .toggle button small{display:none}
   }
   @media (prefers-reduced-motion:reduce){.toggle .thumb,iframe{transition:none}}
