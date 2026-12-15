@@ -13,14 +13,17 @@
   body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#0f0f10;color:#fff;display:flex;flex-direction:column}
   :focus-visible{outline:3px solid #f5b301;outline-offset:3px}
 
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 20px;background:#18191c;border-bottom:1px solid #2a2a2e}
-  .title{display:flex;align-items:center;gap:14px}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:nowrap;padding:12px 20px;background:#18191c;border-bottom:1px solid #2a2a2e}
+  .title{display:flex;align-items:center;gap:14px;min-width:0;flex:1 1 auto}
+  .title > div{min-width:0}
+  .title span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .right{display:flex;align-items:center;gap:10px;flex:none}
   .title img{height:40px;width:auto}
   .title b{display:block;font-size:16px;letter-spacing:.3px}
   .title span{font-size:13px;color:#a1a1aa}
 
   /* the site toggle */
-  .toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#26272c;border:1px solid #3a3b42;border-radius:999px;padding:4px;min-width:min(520px,100%)}
+  .toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#26272c;border:1px solid #3a3b42;border-radius:999px;padding:4px;min-width:min(470px,100%);flex:none}
   .toggle .thumb{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:#c8102e;transition:transform .25s ease}
   .toggle[data-site="solar"] .thumb{transform:translateX(100%)}
   .toggle button{position:relative;z-index:1;border:0;background:transparent;color:#cfcfd5;font:700 15px Inter,system-ui,sans-serif;padding:11px 16px;border-radius:999px;cursor:pointer;white-space:nowrap;min-height:44px}
@@ -39,11 +42,22 @@
   .stage.phone{padding:18px 0}
   .stage.phone iframe{width:390px;max-width:100%;border-radius:28px;box-shadow:0 0 0 10px #0f0f10,0 20px 50px rgba(0,0,0,.5)}
 
+  .title b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @media (max-width:1240px){
+    .title > div{display:none}
+  }
+  @media (max-width:1080px){
+    .bar{flex-wrap:wrap;justify-content:center}
+    .title{flex:none}
+    .right{width:100%;justify-content:center}
+  }
   @media (max-width:760px){
     .bar{padding:10px 12px}
     .title{display:none}
     .view{display:none}
-    .get{order:3;width:100%;justify-content:center}
+    .bar{flex-wrap:wrap}
+    .right{width:100%}
+    .get{width:100%;justify-content:center}
     .toggle{min-width:100%}
     .toggle{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:100%}
     .toggle button{font-size:13.5px;padding:8px 8px;white-space:normal;line-height:1.15;min-width:0}
@@ -67,11 +81,13 @@
     <button type="button" data-site="solar" aria-pressed="false">Home Solar &amp; Backup<small>Solar, batteries, generators</small></button>
   </div>
 
+  <div class="right">
   <a class="get" data-plan-link hidden>Get started with this site &rarr;</a>
 
   <div class="view" role="group" aria-label="Screen size">
     <button type="button" data-view="desktop" aria-pressed="true">Computer</button>
     <button type="button" data-view="phone" aria-pressed="false">Phone</button>
+  </div>
   </div>
 </div>
 
