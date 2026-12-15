@@ -141,6 +141,7 @@
   .s-title .lb{font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:none;color:var(--muted)}
   .bars{display:grid;gap:8px}
   .bar{display:grid;grid-template-columns:62px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:13.5px;color:var(--muted)}
+  .bar b.down{color:#f87171}
   .bar b{color:#fff;font-family:var(--display);font-size:22px;text-align:right;font-variant-numeric:tabular-nums}
   .track{height:12px;border-radius:999px;background:#2a2b30;overflow:hidden}
   .fill{display:block;height:100%;border-radius:999px;transform-origin:left;animation:grow .9s ease-out both}
@@ -287,53 +288,53 @@
     <div class="slot" data-per="5">
       <div class="slot-window"><div class="slot-reel">
         <details data-topic="Your scores"><summary>Where does my site score today, and where will it score after launch?</summary><div class="scores">
-          <p>We ran your current site and the new pages through our own scoring tools at mindstormlabs.dev. Tap any score to see the details.</p>
+          <p>We ran the site on your business card and your new pages through our own scoring tools at mindstormlabs.dev. Tap any score to see the details.</p>
+          <p class="qr"><b>Today your site is down.</b> The QR code and web address on your business card open a page that no longer exists (error 404), so every card you hand out leads to a dead end. The new site fixes that.</p>
           <details class="score">
             <summary>
               <span class="s-title">SEO (Page Audit)</span>
-              <span class="bars" role="img" aria-label="SEO (Page Audit): today 83/100, at launch 94/100">
-                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:83%"></span></span><b>83/100</b></span>
+              <span class="bars" role="img" aria-label="SEO (Page Audit): today your site is down, at launch 94/100">
+                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:0%"></span></span><b class="down">Down</b></span>
                 <span class="bar"><span class="lbl">Launch</span><span class="track"><span class="fill launch" style="width:94%"></span></span><b>94/100</b></span>
               </span>
               <span class="more" aria-hidden="true">Details +</span>
             </summary>
-            <div class="s-body"><p><b>What it measures:</b> About 30 technical checks Google cares about: indexing, titles, descriptions, headings, links, image text, sitemap and robots.</p><p><b>What changes:</b> Your current site has a 15-character title, no meta description, dead &ldquo;#&rdquo; links and missing share tags. The new pages fix all of those. Builders page 97, solar page 94.</p></div>
+            <div class="s-body"><p><b>What it measures:</b> About 30 technical checks Google cares about: indexing, titles, descriptions, headings, links, image text, sitemap and robots.</p><p><b>What changes:</b> Today the site on your card returns an error, so Google has nothing of yours to index. At launch both pages pass the checks: builders page 97, solar page 94.</p></div>
           </details>
           <details class="score">
             <summary>
               <span class="s-title">AI search (AEO / GEO)</span>
-              <span class="bars" role="img" aria-label="AI search (AEO / GEO): today 77/100, at launch 88/100">
-                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:77%"></span></span><b>77/100</b></span>
+              <span class="bars" role="img" aria-label="AI search (AEO / GEO): today your site is down, at launch 88/100">
+                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:0%"></span></span><b class="down">Down</b></span>
                 <span class="bar"><span class="lbl">Launch</span><span class="track"><span class="fill launch" style="width:88%"></span></span><b>88/100</b></span>
               </span>
               <span class="more" aria-hidden="true">Details +</span>
             </summary>
-            <div class="s-body"><p><b>What it measures:</b> How likely ChatGPT, Gemini and other AI assistants are to quote your page: clear answers, your location, proof, authority and access.</p><p><b>What changes:</b> Your site today scores 43 of 100 on location and 25 on authority, because nothing tells AI where you work or who you are. The new pages state your service area, license, answers and dates. Builders page 88, solar page 92.</p></div>
+            <div class="s-body"><p><b>What it measures:</b> How likely ChatGPT, Gemini and other AI assistants are to quote your page: clear answers, your location, proof, authority and access.</p><p><b>What changes:</b> Today there&rsquo;s no page for an AI assistant to read. At launch your service area, license, straight answers and dates are all readable: builders page 88, solar page 92.</p></div>
           </details>
           <details class="score">
             <summary>
               <span class="s-title">AI crawler access</span>
-              <span class="bars" role="img" aria-label="AI crawler access: today 3/3, at launch 3/3">
-                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:100%"></span></span><b>3/3</b></span>
+              <span class="bars" role="img" aria-label="AI crawler access: today your site is down, at launch 3/3">
+                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:0%"></span></span><b class="down">Down</b></span>
                 <span class="bar"><span class="lbl">Launch</span><span class="track"><span class="fill launch" style="width:100%"></span></span><b>3/3</b></span>
               </span>
               <span class="more" aria-hidden="true">Details +</span>
             </summary>
-            <div class="s-body"><p><b>What it measures:</b> Three gates: can AI crawlers fetch the page, may they quote it, and is there text for them to read.</p><p><b>What changes:</b> Your current site already passes all three. The new pages keep it that way and add an llms.txt file for AI assistants.</p></div>
+            <div class="s-body"><p><b>What it measures:</b> Three gates: can AI crawlers fetch the page, may they quote it, and is there text for them to read.</p><p><b>What changes:</b> Today the first gate fails because the page doesn&rsquo;t load. At launch all three pass, with an llms.txt file for AI assistants.</p></div>
           </details>
           <details class="score">
             <summary>
               <span class="s-title">Friction (Friction Score)<span class="lb">lower is better</span></span>
-              <span class="bars" role="img" aria-label="Friction (Friction Score): today 41/100, at launch 33/100">
-                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:41%"></span></span><b>41/100</b></span>
+              <span class="bars" role="img" aria-label="Friction (Friction Score): today your site is down, at launch 33/100">
+                <span class="bar"><span class="lbl">Today</span><span class="track"><span class="fill today" style="width:0%"></span></span><b class="down">Down</b></span>
                 <span class="bar"><span class="lbl">Launch</span><span class="track"><span class="fill launch" style="width:33%"></span></span><b>33/100</b></span>
               </span>
               <span class="more" aria-hidden="true">Details +</span>
             </summary>
-            <div class="s-body"><p><b>What it measures:</b> What stands between a visitor and calling or booking: form burden, competing buttons, exit paths and reading difficulty.</p><p><b>What changes:</b> Your current site scores 41 (moderate). The new pages score 26 (builders, low) and 33 (solar, moderate), so it&rsquo;s easier for a visitor to become a lead.</p></div>
+            <div class="s-body"><p><b>What it measures:</b> What stands between a visitor and calling or booking: form burden, competing buttons, exit paths and reading difficulty.</p><p><b>What changes:</b> Today a visitor from your card hits a dead page and leaves. At launch: 26 on the builders page (low) and 33 on the solar page (moderate).</p></div>
           </details>
-          <p class="qr"><b>One more thing:</b> the QR code on your business card opens a page that no longer exists (error 404). The new site fixes that.</p>
-          <p class="fine">&ldquo;Today&rdquo; is tritonelectricinc.com. &ldquo;Launch&rdquo; is the lower of your two new pages, measured with the same tools.</p>
+          <p class="fine">&ldquo;Launch&rdquo; is the lower of your two new pages, measured with the same tools. There&rsquo;s also a site at tritonelectricinc.com with your name and number; it scores 83 for SEO and 77 for AI search, but it isn&rsquo;t the one on your card.</p>
         </div></details>
         <details data-topic="Worth it"><summary>Is this worth it if I'm already busy with work?</summary><p>That's who it's for. When you're on a job and miss a call, that customer usually calls the next electrician. These pages let people book a time or ask for a quote on their own, and it all lands in one place for you to answer when you're off the ladder.</p></details>
         <details data-topic="Worth it"><summary>Why only $997? What's the catch?</summary><p>No catch. It's our launch price for local service businesses: $997 setup, then $100 a month. Everything you get is listed line by line on this page, and nothing is added later without your OK.</p></details>
