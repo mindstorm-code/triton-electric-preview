@@ -152,6 +152,18 @@
   .s-body{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
   .s-body p{color:#d6d6dc;font-size:15px;margin-top:6px!important}
   .s-body b{color:#fff}
+  .fx-sum{font-size:15px;color:#d6d6dc}
+  .fx-sum b{font-family:var(--display);font-size:22px;color:#fff}
+  .fx-sum b.hi{color:#f87171}
+  .issues{list-style:none;display:grid;gap:12px;margin-top:4px}
+  .iss{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:start}
+  .iss .sev{font-size:11.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;text-align:center;padding:4px 6px;border-radius:999px}
+  .iss.high .sev{background:rgba(248,113,113,.16);color:#f87171;border:1px solid rgba(248,113,113,.45)}
+  .iss.medium .sev{background:rgba(245,179,1,.14);color:var(--gold);border:1px solid rgba(245,179,1,.4)}
+  .iss b{color:#fff;font-size:15.5px}
+  .iss p{margin-top:4px!important;font-size:14.5px}
+  .iss .fixed{color:#86efac!important}
+  .iss .fixed span{font-weight:700}
   .qr{background:rgba(200,16,46,.16);border:1px solid rgba(200,16,46,.5);border-radius:12px;padding:12px 14px;margin-top:14px!important}
   .scores .fine{font-size:13px;color:var(--muted)!important}
   @media (max-width:900px){
@@ -159,6 +171,8 @@
     .price{position:static;order:-1}
   }
   @media (max-width:520px){
+    .iss{grid-template-columns:1fr;gap:6px}
+    .iss .sev{justify-self:start}
     .bar{grid-template-columns:1fr 64px;row-gap:4px}
     .bar .lbl{grid-column:1/-1}
 
@@ -338,6 +352,25 @@
               <span class="more" aria-hidden="true">Details +</span>
             </summary>
             <div class="s-body"><p><b>What it measures:</b> What stands between a visitor and calling or booking: form burden, competing buttons, exit paths and reading difficulty.</p><p><b>What changes:</b> A visitor from your card or Facebook hits a dead page and leaves. tritonelectricinc.com scores 41 (moderate). At launch: 26 on the builders page (low) and 33 on the solar page (moderate).</p></div>
+          </details>
+          <details class="score fixlist">
+            <summary>
+              <span class="s-title">What needs fixing on tritonelectricinc.com</span>
+              <span class="fx-sum"><b>7</b> problems found &middot; <b class="hi">4</b> high impact</span>
+              <span class="more" aria-hidden="true">See the list +</span>
+            </summary>
+            <div class="s-body">
+              <ol class="issues">
+              <li class="iss high"><span class="sev">High</span><div><b>Customers get sent to a dead site</b><p>Your business card QR code and your Facebook page link to a different address that no longer loads. Anyone who scans your card or taps through from Facebook never reaches tritonelectricinc.com.</p><p class="fixed"><span>Fixed at launch:</span> One web address everywhere: card, Facebook, Google and the site.</p></div></li>
+              <li class="iss high"><span class="sev">High</span><div><b>Google and AI can&rsquo;t tell where you work</b><p>No machine-readable business location or service area. AI search scores this 43 of 100 for location, and assistants skip unscoped businesses for &ldquo;electrician near me&rdquo; questions.</p><p class="fixed"><span>Fixed at launch:</span> Business schema with your address and every town you serve.</p></div></li>
+              <li class="iss high"><span class="sev">High</span><div><b>Too hard to read</b><p>The copy reads above an 8th-grade level. It&rsquo;s the biggest single thing on the page stopping visitors from calling.</p><p class="fixed"><span>Fixed at launch:</span> Short, plain sentences written the way homeowners and builders talk.</p></div></li>
+              <li class="iss high"><span class="sev">High</span><div><b>Weak Google listing</b><p>A 15-character page title and no meta description, so Google writes its own snippet for you.</p><p class="fixed"><span>Fixed at launch:</span> A full title and description on every page, written for Cedar City and Iron County.</p></div></li>
+              <li class="iss medium"><span class="sev">Medium</span><div><b>No proof for AI to trust</b><p>No named owner or author, no dates and no links to your Google Business Profile or Facebook. Authority scores 25 of 100.</p><p class="fixed"><span>Fixed at launch:</span> Mark named as the Master Electrician, dates on each page, and your profiles linked.</p></div></li>
+              <li class="iss medium"><span class="sev">Medium</span><div><b>Dead and vague links</b><p>3 links go nowhere (&ldquo;#&rdquo;) and 9 say things like &ldquo;learn more&rdquo; without naming where they go.</p><p class="fixed"><span>Fixed at launch:</span> Every link goes somewhere real and says what it is.</p></div></li>
+              <li class="iss medium"><span class="sev">Medium</span><div><b>Too many distractions</b><p>3 buttons compete for the click, 29 scripts load in the background, and possible pop-ups interrupt first-time visitors.</p><p class="fixed"><span>Fixed at launch:</span> One clear next step on each page: book or call.</p></div></li>
+              </ol>
+              <p class="fine">Found by our Page Audit, AI Readiness and Friction tools on December 15, 2026.</p>
+            </div>
           </details>
           <p class="fine">&ldquo;At launch&rdquo; is the lower of your two new pages, measured with the same tools.</p>
         </div></details>
