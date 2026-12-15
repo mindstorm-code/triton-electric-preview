@@ -160,6 +160,41 @@
   .faq-next:hover .faq-next-tip,.faq-next:focus-visible .faq-next-tip{opacity:1}
   .linkbtn{background:none;border:0;color:var(--red);font:700 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;min-height:32px}
   @media (prefers-reduced-motion:reduce){.slot-window,.slot-reel{transition:none}.faq-next:hover svg{animation:none}}
+  /* calendar booking */
+  form.cal{display:block;background:#fff;color:var(--char);border-radius:20px;padding:28px}
+  .cal h3{font-size:28px}
+  .cal-note{font-size:13px;color:var(--gray);margin:4px 0 16px}
+  .cal-start{display:grid;gap:10px;justify-items:center;text-align:center;padding:10px 0 4px}
+  .cal-start p{color:var(--gray);font-size:15.5px;max-width:420px}
+  .cal-start .btn{width:100%}
+  .cal-q{border:0;padding:0;margin:0 0 18px;min-width:0}
+  .cal-q legend{font-weight:700;font-size:15px;margin-bottom:10px;padding:0}
+  .cal-q legend .tz{font-weight:500;color:var(--gray)}
+  .cal-types{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .cal-type,.cal-day,.cal-slot{position:relative;cursor:pointer;border:1.5px solid #d4d4d8;border-radius:12px;background:#fff}
+  .cal-type{display:grid;gap:2px;padding:12px 14px}
+  .cal-type b{font-size:15.5px}
+  .cal-type span{font-size:13.5px;color:var(--gray)}
+  .cal-days{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 8px;scrollbar-width:thin}
+  .cal-day{flex:none;display:grid;place-items:center;width:66px;padding:8px 4px;text-align:center}
+  .cal-day b{font-size:12.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--gray)}
+  .cal-day span{font-size:15px;font-weight:700}
+  .cal-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+  .cal-slot{display:grid;place-items:center;min-height:44px;font-weight:600;font-size:14.5px}
+  .cal-type input,.cal-day input,.cal-slot input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .cal-type:has(input:checked),.cal-day:has(input:checked),.cal-slot:has(input:checked){border:2.5px solid var(--red);background:#fff6f7}
+  .cal-type:has(input:focus-visible),.cal-day:has(input:focus-visible),.cal-slot:has(input:focus-visible){outline:3px solid var(--char);outline-offset:2px;box-shadow:0 0 0 6px var(--gold)}
+  .cal-empty{color:var(--gray);font-size:14.5px}
+  .cal .btn-red{width:100%;margin-top:6px}
+  .cal-done{text-align:center;padding:10px 0;outline:none}
+  .cal-check{width:64px;height:64px;border-radius:50%;background:#15803d;color:#fff;display:grid;place-items:center;font-size:32px;margin:0 auto 10px}
+  .cal-when{font-weight:700;font-size:17px;margin:6px 0 10px;color:var(--char)!important}
+  .cal-done p{color:var(--gray);margin-bottom:10px}
+  .btn-ghost-dark{background:#fff;color:var(--char);border:2px solid var(--char);padding:12px 22px;font-size:16px}
+  @media (max-width:600px){.cal-types{grid-template-columns:1fr} form.cal{padding:20px}}
+  .cal-quote{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:16px;font-size:14px}
+  .cal-quote b{display:block;margin-bottom:4px}
+  .cal-quote p{color:var(--gray)}
   /* rebates by level */
   .rb-title{font-family:var(--display);text-transform:uppercase;font-size:22px;margin:18px 0 4px}
   .rb-found{font-size:15px;color:var(--gray);margin-bottom:12px}
@@ -902,32 +937,80 @@
   </div>
 </section>
 
-<!-- BOOK / REACH OUT -->
+<!-- BOOK: calendar booking with the instant quote attached (sample availability).
+     LIVE: set BOOKING in the script: 'vos' links to Mark's VOS booking page today; a VOS embedded widget needs a VOS update first. -->
 <section class="book" id="book">
   <div class="wrap">
     <div>
       <p class="kicker">Book it</p>
-      <h2>Book your install, or have Mark reach out</h2>
-      <p>Your instant price is attached automatically. Mark confirms your panel and site, then sends the written price before anything is scheduled.</p>
+      <h2>Book a time with Mark</h2>
+      <p>Pick a site visit or a quick call. Your instant price comes with your booking, so Mark shows up knowing what you picked and confirms the written price before anything is installed.</p>
       <div class="who-card"><img src="assets/mark-martin.jpg" alt="Mark Martin, owner and Master Electrician at Triton Electric" width="84" height="84" loading="lazy"><div><b>You deal with Mark Martin</b><span>Owner and Utah-licensed Master Electrician. He prices it, installs it and stands behind it.</span></div></div>
       <div class="callbox">
         <p style="color:#a1a1aa;font-size:14px">Rather talk? Call or text a photo of your electrical panel</p>
         <a class="big" href="tel:4353833570">(435) 383-3570</a>
       </div>
     </div>
-    <form class="lead" id="bookForm" novalidate>
-      <h3>Send me my price</h3>
-      <p id="formQuote" style="font-size:14.5px;color:var(--gray)"></p>
-      <div class="row2">
-        <label class="f">Name<input name="name" autocomplete="name" required aria-describedby="b-e-name"><span class="ferr" id="b-e-name" hidden></span></label>
-        <label class="f">Mobile phone<input name="phone" type="tel" autocomplete="tel" required aria-describedby="b-e-phone"><span class="ferr" id="b-e-phone" hidden></span></label>
+
+    <form class="cal" id="calForm" novalidate>
+      <div id="calPick">
+        <h3>Book a time with Mark</h3>
+        <div class="cal-start" id="calStart">
+          <p>Pick a 45-minute site visit or a 20-minute phone call, then a time that works for you. Your instant price is attached.</p>
+          <button type="button" class="btn btn-red" id="calOpen" aria-expanded="false" aria-controls="calBody">Book my site visit</button>
+          <button type="button" class="linkbtn" id="calOpenAlt">or book a phone call instead</button>
+        </div>
+        <div id="calBody" hidden>
+          <p class="cal-note">Sample calendar for this preview. On the live site, times come from Mark's real calendar.</p>
+
+          <div class="cal-quote"><b>Your quote</b><p id="formQuote">Standby generator · 22 kW · natural gas $18,900, Backup hookup + transfer switch Included. Estimated total $18,900.</p></div>
+
+          <fieldset class="cal-q">
+            <legend>1. What kind of appointment?</legend>
+            <div class="cal-types">
+              <label class="cal-type"><input type="radio" name="appt" value="visit" checked><b>Site visit</b><span>45 min at your home. Mark checks your panel and confirms your price.</span></label>
+              <label class="cal-type"><input type="radio" name="appt" value="call"><b>Phone call</b><span>20 min. Talk through your quote and questions.</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="cal-q">
+            <legend>2. Pick a day</legend>
+            <div class="cal-days" id="calDays"></div>
+          </fieldset>
+
+          <fieldset class="cal-q">
+            <legend>3. Pick a time <span class="tz">(Mountain Time)</span></legend>
+            <div class="cal-slots" id="calSlots"></div>
+            <p class="cal-empty" id="calEmpty" hidden>No open times that day. Try another day, or call Mark.</p>
+          </fieldset>
+
+          <fieldset class="cal-q">
+            <legend>4. Your details</legend>
+            <div class="row2">
+              <label class="f">Name<input name="name" autocomplete="name" required aria-describedby="b-e-name"><span class="ferr" id="b-e-name" hidden></span></label>
+              <label class="f">Mobile phone<input name="phone" type="tel" autocomplete="tel" required aria-describedby="b-e-phone"><span class="ferr" id="b-e-phone" hidden></span></label>
+            </div>
+            <label class="f" style="margin-top:12px">Email (for the calendar invite, optional)<input name="email" type="email" autocomplete="email" aria-describedby="b-e-email"><span class="ferr" id="b-e-email" hidden></span></label>
+            <label class="f" style="margin-top:12px">Address<input name="addr" autocomplete="street-address" placeholder="Street, town"></label>
+            <label class="f" style="margin-top:12px">How did you hear about us? (optional)
+              <select name="src"><option>Choose one</option><option>Google search</option><option>Google Maps</option><option>AI assistant (ChatGPT, Gemini...)</option><option>Friend or neighbor</option><option>Contractor or builder</option><option>Facebook</option><option>Other</option></select>
+            </label>
+          </fieldset>
+
+          <p class="ferr" id="slotErr" hidden>Pick a day and time first.</p>
+          <button class="btn btn-red" type="submit" id="calSubmit">Book my site visit</button>
+        </div>
       </div>
-      <label class="f">Address or town<input name="addr" autocomplete="street-address" placeholder="e.g. Enoch"></label>
-      <label class="f">How did you hear about us? (optional)
-        <select name="src"><option>Choose one</option><option>Google search</option><option>Google Maps</option><option>AI assistant (ChatGPT, Gemini...)</option><option>Friend or neighbor</option><option>Contractor or builder</option><option>Facebook</option><option>Other</option></select>
-      </label>
-      <button class="btn btn-red" type="submit">Send me my price</button>
-      <p class="sent" id="bookSent" role="status">Sample page: nothing was sent. On the live site Mark gets your quote by text and email, and you get a text back.</p>
+
+      <div class="cal-done" id="calDone" hidden tabindex="-1">
+        <div class="cal-check" aria-hidden="true">✓</div>
+        <h3>You're booked</h3>
+        <p class="cal-when" id="calWhen"></p>
+        <p>Mark will text you to confirm. Your quote came with your booking.</p>
+        <p id="calInvite" hidden>A calendar invite is on its way to your inbox.</p>
+        <p class="sent" id="calSample" style="display:block">Sample page: nothing was booked. On the live site this goes straight onto Mark's calendar, and you get a text and email confirmation.</p>
+        <button type="button" class="btn btn-ghost-dark" id="calChange">Change the time</button>
+      </div>
     </form>
   </div>
 </section>
@@ -1282,28 +1365,156 @@ var PRICING = {
   render();
 })();
 
-  // form check: one clear message under each field that needs fixing (sample page: sends nothing)
+  /* ============================================================
+     BOOKING SETTINGS. Pick ONE live mode when Mark is set up:
+     - 'sample': the preview calendar below (fake open times, books nothing).
+     - 'google': books onto Mark's Google Calendar through a Google Apps Script web app, the same
+                 way mindstormlabs.dev's vos-booking.js books onto Jeff's calendar. The script reads
+                 his free times (GET ?action=availability&type=call|walk -> {status:'ok', slots:[{start,end,label}]}),
+                 creates the event with a Google invite to the customer, adds them to his Google
+                 Contacts, emails him from Gmail, and can also post the lead to VOS.
+                 (POST JSON -> {status:'success'} or {status:'error', message}).
+     - 'vos':    every Book button links to his VOS booking page (VOS keeps its own calendar and
+                 contacts; it does not sync to Google today).
+     - LATER 'vos-embed': a booking widget that runs right on this page. Needs a VOS update first: VOS pages
+                 refuse to be framed (X-Frame-Options DENY) and booking has no cross-site API yet.
+     ============================================================ */
+  var BOOKING = { mode: 'sample', scriptUrl: '', vosUrl: '' };
+
   (function(){
-    var form = document.getElementById('bookForm'); if (!form) return;
+    var form = document.getElementById('calForm'); if (!form) return;
+    var daysEl = document.getElementById('calDays'), slotsEl = document.getElementById('calSlots');
+    var TYPES = { visit: { name: 'Site visit', mins: 45, step: 60, btn: 'Book my site visit' },
+                  call:  { name: 'Phone call', mins: 20, step: 30, btn: 'Book my phone call' } };
+    var HOURS = { 1:[8,17], 2:[8,17], 3:[8,17], 4:[8,17], 5:[8,17], 6:[8,13] };   // sample: Mon-Fri 8-5, Sat 8-1
+    var CLOSED = ['0-1','6-4','11-25'];                                              // New Year's Day, July 4, Christmas
+    var DAY = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var S = { appt: 'visit', day: null, time: null }, days = [], live = {};   // live: day key -> [{start,end,label}] in google mode
+
+    // VOS mode: every Book button goes to the VOS booking page
+    if (BOOKING.mode === 'vos' && BOOKING.vosUrl) {
+      document.querySelectorAll('a[href="#book"]').forEach(function(a){ a.href = BOOKING.vosUrl; });
+      document.getElementById('calOpen').addEventListener('click', function(){ location.href = BOOKING.vosUrl; });
+      return;
+    }
+
+    function key(dt){ return dt.getFullYear() + '-' + (dt.getMonth()+1) + '-' + dt.getDate(); }
+    function fmt(h, m){ var ap = h < 12 ? 'AM' : 'PM', hh = h % 12 || 12; return hh + ':' + (m < 10 ? '0' + m : m) + ' ' + ap; }
+    function busy(dt, mins){ var h = (dt.getDate() * 7 + (mins / 30) * 17 + dt.getMonth() * 13) % 10; return h < 3; } // sample: ~30% "booked"
+
+    // ---- open / collapse: the calendar stays folded until someone asks to book ----
+    var startEl = document.getElementById('calStart'), bodyEl = document.getElementById('calBody'), openBtn = document.getElementById('calOpen');
+    function openCal(type){
+      if (type && TYPES[type]) { S.appt = type; var r = form.querySelector('input[name=appt][value="' + type + '"]'); if (r) r.checked = true; }
+      startEl.hidden = true; bodyEl.hidden = false; openBtn.setAttribute('aria-expanded', 'true');
+      loadDays();
+      var first = bodyEl.querySelector('input[name=appt]:checked'); if (first) first.focus({ preventScroll: true });
+    }
+    openBtn.addEventListener('click', function(){ openCal('visit'); });
+    document.getElementById('calOpenAlt').addEventListener('click', function(){ openCal('call'); });
+    // any "Book" link on the page opens it too
+    document.addEventListener('click', function(e){ var a = e.target.closest('a[href="#book"]'); if (a && bodyEl.hidden) openCal('visit'); });
+    if (location.hash === '#book') openCal('visit');
+
+    // ---- days and times ----
+    function sampleDays(){
+      var out = [], d = new Date(); d.setHours(0,0,0,0);
+      while (out.length < 10) { d.setDate(d.getDate() + 1); if (HOURS[d.getDay()] && CLOSED.indexOf(d.getMonth() + '-' + d.getDate()) < 0) out.push(new Date(d)); }
+      return out;
+    }
+    function renderDays(){
+      daysEl.innerHTML = days.map(function(dt, i){
+        return '<label class="cal-day"><input type="radio" name="day" value="' + key(dt) + '"' + (i === 0 ? ' checked' : '') + '><b>' + DAY[dt.getDay()] + '</b><span>' + MON[dt.getMonth()] + ' ' + dt.getDate() + '</span></label>';
+      }).join('');
+      S.day = days.length ? key(days[0]) : null; S.time = null;
+      renderSlots();
+    }
+    function loadDays(){
+      if (BOOKING.mode !== 'google' || !BOOKING.scriptUrl) { days = sampleDays(); renderDays(); return; }
+      daysEl.innerHTML = '<p class="cal-empty">Loading Mark\'s open times…</p>'; slotsEl.innerHTML = '';
+      fetch(BOOKING.scriptUrl + '?action=availability&type=' + S.appt)
+        .then(function(r){ return r.json(); })
+        .then(function(data){
+          if (data.status !== 'ok') throw new Error(data.message || 'no availability');
+          live = {}; days = [];
+          (data.slots || []).forEach(function(s){ var d = new Date(s.start), k = key(d); if (!live[k]) { live[k] = []; var dd = new Date(d); dd.setHours(0,0,0,0); days.push(dd); } live[k].push(s); });
+          if (!days.length) { daysEl.innerHTML = '<p class="cal-empty">No open times right now. Call or text Mark at (435) 383-3570.</p>'; return; }
+          renderDays();
+        })
+        .catch(function(){ daysEl.innerHTML = '<p class="cal-empty">Couldn\'t load Mark\'s calendar. Call or text (435) 383-3570, or <button type="button" class="linkbtn" id="calRetry">try again</button>.</p>'; document.getElementById('calRetry').onclick = loadDays; });
+    }
+    function renderSlots(){
+      var t = TYPES[S.appt], html = '';
+      document.getElementById('calSubmit').textContent = t.btn;
+      if (!S.day) { slotsEl.innerHTML = ''; return; }
+      if (BOOKING.mode === 'google' && BOOKING.scriptUrl) {
+        (live[S.day] || []).forEach(function(s, i){ var d = new Date(s.start); html += '<label class="cal-slot"><input type="radio" name="slot" value="' + i + '"><span>' + fmt(d.getHours(), d.getMinutes()) + '</span></label>'; });
+      } else {
+        var dt = days.filter(function(x){ return key(x) === S.day; })[0], hrs = HOURS[dt.getDay()];
+        for (var m = hrs[0] * 60; m + t.mins <= hrs[1] * 60; m += t.step) {
+          if (busy(dt, m)) continue;
+          var v = Math.floor(m / 60) + ':' + (m % 60);
+          html += '<label class="cal-slot"><input type="radio" name="slot" value="' + v + '"><span>' + fmt(Math.floor(m / 60), m % 60) + '</span></label>';
+        }
+      }
+      slotsEl.innerHTML = html;
+      document.getElementById('calEmpty').hidden = !!html;
+      S.time = null;
+    }
+    form.addEventListener('change', function(e){
+      if (e.target.name === 'appt') { S.appt = e.target.value; if (BOOKING.mode === 'google' && BOOKING.scriptUrl) loadDays(); else renderSlots(); }
+      if (e.target.name === 'day') { S.day = e.target.value; renderSlots(); }
+      if (e.target.name === 'slot') { S.time = e.target.value; document.getElementById('slotErr').hidden = true; }
+    });
+
+    // ---- field checks: one clear message per field ----
     var rules = {
       name: function(v){ return v.trim() ? '' : 'Enter your name so Mark knows who to ask for.'; },
-      phone: function(v){ var d = v.replace(/\D/g, ''); return !v.trim() ? 'Enter a mobile number so Mark can text you.' : (d.length < 10 ? 'Enter a 10-digit phone number, like 435-555-0100.' : ''); }
+      phone: function(v){ var dd = v.replace(/\D/g, ''); return !v.trim() ? 'Enter a mobile number so Mark can text you.' : (dd.length < 10 ? 'Enter a 10-digit phone number, like 435-555-0100.' : ''); },
+      email: function(v){ return !v.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Check the email address, like name@example.com.'; }
     };
-    function checkField(i){
-      var msg = rules[i.name](i.value), e = document.getElementById(i.getAttribute('aria-describedby'));
-      i.setAttribute('aria-invalid', msg ? 'true' : 'false'); e.textContent = msg; e.hidden = !msg; return !msg;
-    }
-    Object.keys(rules).forEach(function(n){
-      var i = form.elements[n];
+    function checkField(i){ var msg = rules[i.name](i.value), e = document.getElementById(i.getAttribute('aria-describedby')); i.setAttribute('aria-invalid', msg ? 'true' : 'false'); e.textContent = msg; e.hidden = !msg; return !msg; }
+    Object.keys(rules).forEach(function(n){ var i = form.elements[n];
       i.addEventListener('blur', function(){ if (i.value.trim()) checkField(i); });
-      i.addEventListener('input', function(){ if (i.getAttribute('aria-invalid') === 'true') checkField(i); });
-    });
+      i.addEventListener('input', function(){ if (i.getAttribute('aria-invalid') === 'true') checkField(i); }); });
+
+    function whenText(){
+      if (BOOKING.mode === 'google' && BOOKING.scriptUrl) { var s = live[S.day][+S.time]; return TYPES[S.appt].name + ' · ' + (s.label || new Date(s.start).toLocaleString()); }
+      var dt = days.filter(function(x){ return key(x) === S.day; })[0], p = S.time.split(':');
+      return TYPES[S.appt].name + ' · ' + DAY[dt.getDay()] + ', ' + MON[dt.getMonth()] + ' ' + dt.getDate() + ' at ' + fmt(+p[0], +p[1]) + ' (Mountain Time)';
+    }
+    function showDone(text, live){
+      document.getElementById('calWhen').textContent = text;
+      document.getElementById('calSample').hidden = !!live;
+      document.getElementById('calInvite').hidden = !(live && form.elements.email.value.trim());
+      document.getElementById('calPick').hidden = true;
+      var done = document.getElementById('calDone'); done.hidden = false; done.focus();
+    }
     form.addEventListener('submit', function(e){
       e.preventDefault();
+      if (S.time === null) { document.getElementById('slotErr').hidden = false; (slotsEl.querySelector('input') || daysEl.querySelector('input') || openBtn).focus(); return; }
       var first = null;
       Object.keys(rules).forEach(function(n){ var i = form.elements[n]; if (!checkField(i) && !first) first = i; });
       if (first) { first.focus(); return; }
-      document.getElementById('bookSent').style.display = 'block';
+      if (!(BOOKING.mode === 'google' && BOOKING.scriptUrl)) { showDone(whenText(), false); return; }
+      // live booking onto Mark's Google Calendar
+      var s = live[S.day][+S.time], btn = document.getElementById('calSubmit');
+      btn.disabled = true; btn.textContent = 'Booking…';
+      fetch(BOOKING.scriptUrl, { method: 'POST', body: JSON.stringify({
+        start: s.start, end: s.end, type: S.appt, name: form.elements.name.value, phone: form.elements.phone.value,
+        email: form.elements.email.value, addr: form.elements.addr.value, heard: form.elements.src.value, quote: document.getElementById('formQuote').textContent, quoteUrl: location.href, source: 'triton-solar-page'
+      }) })
+        .then(function(r){ return r.json(); })
+        .then(function(data){
+          btn.disabled = false; btn.textContent = TYPES[S.appt].btn;
+          if (data.status !== 'success') { var se = document.getElementById('slotErr'); se.textContent = data.message || 'That time was just taken. Pick another.'; se.hidden = false; loadDays(); return; }
+          showDone(whenText(), true);
+        })
+        .catch(function(){ btn.disabled = false; btn.textContent = TYPES[S.appt].btn; var se = document.getElementById('slotErr'); se.textContent = 'Something went wrong. Try again, or call or text (435) 383-3570.'; se.hidden = false; });
+    });
+    document.getElementById('calChange').addEventListener('click', function(){
+      document.getElementById('calDone').hidden = true; document.getElementById('calPick').hidden = false;
+      (slotsEl.querySelector('input') || daysEl.querySelector('input')).focus();
     });
   })();
 
