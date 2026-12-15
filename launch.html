@@ -89,6 +89,44 @@
   footer a{text-underline-offset:2px}
   footer a:hover{color:#fff}
 
+  /* objection FAQ (next five + show all, same as the site pages) */
+  .faq{border-top:1px solid var(--line);padding:56px 0 20px}
+  .faq h2{font-size:clamp(34px,4.6vw,52px);margin:10px 0 24px}
+  .faq details{border-bottom:1px solid var(--line);padding:18px 0}
+  .faq summary{font-weight:700;font-size:18px;color:#fff;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--gold);font-weight:800;font-size:22px;line-height:1}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{color:#d6d6dc;margin-top:10px;max-width:780px}
+  .slot-window{position:relative;overflow:hidden;transition:height .7s cubic-bezier(.4,0,.2,1)}
+  .slot-reel{transition:transform .7s cubic-bezier(.4,0,.2,1);will-change:transform}
+  .slot-window.still,.slot-window.still .slot-reel{transition:none}
+  .slot-window.all{overflow:visible;height:auto!important}
+  .slot-reel > details[data-topic]::before{content:attr(data-topic);display:block;font-size:11.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+  .slot-ctrl{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:26px}
+  .slot-count{font-weight:700;color:var(--muted);font-size:15px;min-width:96px;text-align:center}
+  .faq-next{position:relative;width:58px;height:58px;border-radius:50%;background:#fff;color:#1c1d20;border:1.5px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.3);display:grid;place-items:center;cursor:pointer;padding:0;transition:box-shadow .2s,border-color .2s,color .2s}
+  .faq-next svg{width:28px;height:28px;transition:transform .35s}
+  .faq-next:hover,.faq-next:focus-visible{border-color:var(--gold);color:var(--red);box-shadow:0 10px 24px rgba(245,179,1,.25)}
+  .faq-next:hover svg{animation:faqNudge 1s ease-in-out infinite}
+  .faq-next.up svg{transform:rotate(180deg)}
+  .faq-next.up:hover svg{animation:none}
+  @keyframes faqNudge{50%{transform:translateY(4px)}}
+  .faq-next-tip{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%);background:#fff;color:#0f0f10;font:700 12.5px Inter,system-ui,sans-serif;padding:5px 10px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+  .faq-next:hover .faq-next-tip,.faq-next:focus-visible .faq-next-tip{opacity:1}
+  .linkbtn{background:none;border:0;color:var(--gold);font:700 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;min-height:32px}
+  .judah{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:40px;padding:26px;border-radius:20px;background:var(--char);border:1px solid var(--line)}
+  .judah h3{font-size:30px;margin-bottom:6px}
+  .judah p{color:#d6d6dc}
+  .judah-btns{display:grid;gap:10px;min-width:280px}
+  .judah .call{gap:10px}
+  .judah svg{width:20px;height:20px;flex:none}
+  .save{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:999px;border:1.5px solid #fff;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;transition:background .2s,color .2s}
+  .save:hover{background:#fff;color:#0f0f10}
+  .ask{font-size:13.5px;color:#55575d;text-align:center;margin-top:12px}
+  .ask a{color:#0f0f10;font-weight:700}
+  @media (max-width:700px){.judah{grid-template-columns:1fr}.judah-btns{min-width:0}}
+  @media (prefers-reduced-motion:reduce){.slot-window,.slot-reel{transition:none}.faq-next:hover svg{animation:none}}
   @media (max-width:900px){
     .layout{grid-template-columns:1fr}
     .price{position:static;order:-1}
@@ -203,9 +241,52 @@
     </ul>
     <a class="go" data-plan-link hidden>Continue to secure checkout &rarr;</a>
     <p class="next" data-plan-note hidden>Next: add your name and email, then pay on Stripe&rsquo;s secure page.</p>
+    <p class="ask">Questions? <a href="tel:+12538615716">Call Judah · (253) 861-5716</a></p>
     <p class="waiting" data-plan-missing>Your checkout link is on its way.</p>
   </aside>
 </main>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <p class="kicker">Straight answers</p>
+    <h2>Questions owners ask before they launch</h2>
+    <div class="slot" data-per="5">
+      <div class="slot-window"><div class="slot-reel">
+        <details data-topic="Worth it"><summary>Is this worth it if I'm already busy with work?</summary><p>That's who it's for. When you're on a job and miss a call, that customer usually calls the next electrician. These pages let people book a time or ask for a quote on their own, and it all lands in one place for you to answer when you're off the ladder.</p></details>
+        <details data-topic="Worth it"><summary>Why only $997? What's the catch?</summary><p>No catch. It's our launch price for local service businesses: $997 setup, then $100 a month. Everything you get is listed line by line on this page, and nothing is added later without your OK.</p></details>
+        <details data-topic="Worth it"><summary>What does the $100 a month cover?</summary><p>VOS Lite, your CRM and booking calendar, so every lead and booking is saved and you're notified. It also keeps your two pages changeable with unlimited revisions.</p></details>
+        <details data-topic="Worth it"><summary>I already have a website. Why do I need this?</summary><p>A website that lists services isn't the same as pages built to bring in jobs. These two pages each do one thing: win builder bids, and sell backup power and solar with a price people can see. Your card's QR code and your site also point to different places, and we can clean that up.</p></details>
+        <details data-topic="Your time"><summary>I could probably figure this out myself.</summary><p>You could. It's two pages, schema, Google Search Console, Bing, title tags, a CRM and a booking calendar, set up and tested. That's a lot of nights away from your family. We do it for you and keep changing it until it's right.</p></details>
+        <details data-topic="Your time"><summary>I don't want a giant consulting project.</summary><p>It isn't one. One short kickoff call with Judah, then we build. Your part is OK'ing changes within 5 business days and answering your leads.</p></details>
+        <details data-topic="Your time"><summary>What do I need to do to get started?</summary><p>Check out on this page, then a short kickoff call with Judah. We already have your logo and photo. We'll ask for manager access to your Google Business Profile so we can link it to your site.</p></details>
+        <details data-topic="Tech"><summary>Software usually creates more work. Will this?</summary><p>It's built to take work off you. Customers book themselves, and their details are saved for you instead of living in your texts. You check one place and call people back.</p></details>
+        <details data-topic="Tech"><summary>I don't want another app.</summary><p>You don't have to live in it. You're notified when a lead or booking comes in, and you can open it on your phone when you need to.</p></details>
+        <details data-topic="Tech"><summary>Can my spouse or office manager see the leads?</summary><p>Yes. We can add them so they see new leads and bookings too, and you're not the only one holding everything.</p></details>
+        <details data-topic="Results"><summary>How do I know this will actually work?</summary><p>You've already seen both pages before paying a cent. And our guarantee spells out what working means: every lead reaches you, you're found on Google by name, AI assistants can read your answers, and at least 3 in every 100 visitors call, book or ask for a quote. If that's not true in 90 days, we work for free until it is.</p></details>
+        <details data-topic="Results"><summary>Will this get me more traffic right away?</summary><p>No, and we won't pretend it will. A new site takes longer than 90 days to grow search traffic. What it does right away is turn the people already finding you into calls and booked jobs, and set you up to be found on Google, Bing and AI search.</p></details>
+        <details data-topic="Results"><summary>Are we missing leads right now?</summary><p>Most busy owners are, and they don't know how many. With VOS Lite, every form and booking is saved, so you can see exactly who reached out and whether they got a call back.</p></details>
+        <details data-topic="Support"><summary>Who do I call if something breaks or I want a change?</summary><p>Judah, your client manager, at (253) 861-5716. Changes are included with unlimited revisions.</p></details>
+        <details data-topic="Support"><summary>What if I'm not happy with how the pages look?</summary><p>Tell us and we change them. Unlimited revisions are part of the plan.</p></details>
+      </div></div>
+      <div class="slot-ctrl">
+        <span class="slot-count" aria-live="polite">1–5 of 15</span>
+        <button type="button" class="faq-next" aria-label="Show the next 5 answers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="faq-next-tip">Next 5</span></button>
+        <button type="button" class="linkbtn slot-all" aria-expanded="false">Show all 15</button>
+      </div>
+    </div>
+
+    <div class="judah" id="questions">
+      <div>
+        <h3>Still have questions?</h3>
+        <p>We pride ourselves on excellent customer service. If you have any questions, call Judah, your client manager.</p>
+      </div>
+      <div class="judah-btns">
+        <a class="go call" href="tel:+12538615716"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call Judah · (253) 861-5716</a>
+        <a class="save" href="judah.vcf" download="Judah Becker - Mindstorm Labs.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M19 8v6M16 11h6"/></svg>Save Judah&rsquo;s contact</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="cta-band">
   <div class="wrap">
@@ -223,5 +304,51 @@
 </footer>
 
 <script src="plan-link.js"></script>
+<script>
+  // FAQ "next five": every answer stays in the HTML (search engines and AI tools read them all).
+  // The window shows one set; the white down arrow slowly slides the list to the next set. "Show all" lists everything.
+  (function(){
+    [].slice.call(document.querySelectorAll('.slot')).forEach(function(slot){
+      var per = +slot.dataset.per || 5, win = slot.querySelector('.slot-window'), reel = slot.querySelector('.slot-reel');
+      var items = [].slice.call(reel.querySelectorAll(':scope > details'));
+      var pages = Math.ceil(items.length / per), cur = 0, showingAll = false;
+      var count = slot.querySelector('.slot-count'), next = slot.querySelector('.faq-next'), all = slot.querySelector('.slot-all');
+      function fit(animate){
+        if (showingAll) return;
+        var first = items[cur * per], last = items[Math.min(items.length, (cur + 1) * per) - 1];
+        var top = first.offsetTop, h = last.offsetTop + last.offsetHeight - top;
+        win.classList.toggle('still', !animate);
+        reel.style.transform = 'translateY(' + (-top) + 'px)';
+        win.style.height = h + 'px';
+      }
+      function setPage(p, animate){
+        cur = p;
+        items.forEach(function(d, i){ var on = Math.floor(i / per) === p; if (!on) d.open = false; d.inert = !on; d.setAttribute('aria-hidden', on ? 'false' : 'true'); });
+        count.textContent = (p * per + 1) + '–' + Math.min(items.length, (p + 1) * per) + ' of ' + items.length;
+        var atEnd = p === pages - 1;
+        next.classList.toggle('up', atEnd);
+        next.setAttribute('aria-label', atEnd ? 'Back to the first answers' : 'Show the next ' + per + ' answers');
+        next.querySelector('.faq-next-tip').textContent = atEnd ? 'Back to top' : 'Next ' + per;
+        fit(animate);
+      }
+      setPage(0, false);
+      next.addEventListener('click', function(){ setPage((cur + 1) % pages, true); });
+      // keep the window the right height when an answer opens or closes, or the screen resizes
+      items.forEach(function(d){ d.addEventListener('toggle', function(){ fit(false); }); });
+      window.addEventListener('resize', function(){ fit(false); });
+      all.addEventListener('click', function(){
+        showingAll = all.getAttribute('aria-expanded') !== 'true';
+        all.setAttribute('aria-expanded', showingAll ? 'true' : 'false');
+        all.textContent = showingAll ? 'Show fewer' : 'Show all ' + items.length;
+        next.hidden = showingAll;
+        if (showingAll) {
+          win.classList.add('all'); win.style.height = ''; reel.style.transform = '';
+          items.forEach(function(d){ d.inert = false; d.setAttribute('aria-hidden', 'false'); });
+          count.textContent = 'All ' + items.length + ' answers';
+        } else { win.classList.remove('all'); setPage(cur, false); }
+      });
+    });
+  })();
+</script>
 </body>
 </html>

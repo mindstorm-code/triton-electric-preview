@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Becker;Judah;;;
+FN:Judah Becker
+ORG:Mindstorm Labs
+TITLE:Client Manager
+TEL;TYPE=CELL,VOICE:+12538615716
+URL:https://mindstormlabs.dev
+NOTE:Your Mindstorm Labs client manager for the Triton Electric website.
+END:VCARD
