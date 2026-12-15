@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Launch It! | Triton Electric website plan | Mindstorm Labs</title>
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--red:#c8102e;--black:#0f0f10;--char:#1c1d20;--gold:#f5b301;--green:#16a34a;--muted:#a1a1aa;--line:#2e2f35;
+    --display:"Barlow Condensed",Impact,"Arial Narrow",system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--black);color:#ececf1;line-height:1.55}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  ::selection{background:var(--red);color:#fff}
+  h1,h2,h3{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.3px;line-height:1.02;text-wrap:balance;color:#fff}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  [hidden]{display:none!important}
+
+  header{border-bottom:1px solid var(--line);background:rgba(15,15,16,.96);position:sticky;top:0;z-index:20}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+  header img{height:40px;width:auto;display:block}
+  .back{font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;padding:10px 0}
+  .back:hover{color:#fff}
+
+  .hero{background:radial-gradient(900px 420px at 85% -10%,rgba(245,179,1,.18),transparent 60%),radial-gradient(800px 420px at 0% 110%,rgba(200,16,46,.28),transparent 60%),linear-gradient(160deg,#121214,#1c1d20 60%,#121214);padding:56px 0 40px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:14px}
+  .kicker::before{content:"";width:22px;height:2px;background:currentColor}
+  .hero h1{font-size:clamp(42px,6.4vw,76px);margin:12px 0 14px}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{font-size:19px;color:#d6d6dc;max-width:640px}
+
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start;padding:36px 0 70px}
+  .items{display:grid;gap:16px;counter-reset:item}
+  .item{background:var(--char);border:1px solid var(--line);border-radius:20px;padding:26px 26px 24px;position:relative}
+  .item-head{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin-bottom:14px}
+  .num{counter-increment:item;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:24px}
+  .num::before{content:counter(item)}
+  .item h2{font-size:32px}
+  .tag{display:inline-block;margin-top:6px;background:rgba(245,179,1,.14);color:var(--gold);border:1px solid rgba(245,179,1,.35);font-weight:700;font-size:12.5px;letter-spacing:.4px;padding:3px 10px;border-radius:999px}
+  .item ul{list-style:none;display:grid;gap:10px}
+  .item li{position:relative;padding-left:30px;font-size:15.5px;color:#d6d6dc}
+  .item li b{color:#fff}
+  .item li svg{position:absolute;left:0;top:2px;width:20px;height:20px;color:var(--green)}
+  .item.guarantee{border:1px solid rgba(245,179,1,.55);background:linear-gradient(160deg,#211d12,#1c1d20 70%)}
+  .item.guarantee .num{background:var(--gold);color:var(--black)}
+  .promise{font-family:var(--display);font-size:30px;font-weight:800;text-transform:uppercase;color:#fff;line-height:1.08;margin:4px 0 8px}
+  .promise em{font-style:normal;color:var(--gold)}
+  .sub{color:var(--muted);font-size:14.5px}
+
+  .price{position:sticky;top:84px;background:#fff;color:var(--black);border-radius:22px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+  .price .label{font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red)}
+  .price h3{color:var(--black);font-size:28px;margin:6px 0 14px}
+  .amt{display:flex;align-items:baseline;gap:8px;font-family:var(--display);font-weight:800;line-height:1}
+  .amt b{font-size:58px;font-variant-numeric:tabular-nums}
+  .amt span{font-size:22px;color:#55575d}
+  .amt + .amt{margin-top:6px}
+  .amt.mo b{font-size:40px}
+  .today{margin:16px 0;padding:12px 14px;background:#faf8f5;border:1px solid #e4e4e7;border-radius:12px;font-size:14.5px}
+  .today strong{font-variant-numeric:tabular-nums}
+  .incl{list-style:none;display:grid;gap:6px;margin:0 0 18px;font-size:14px;color:#3f3f46}
+  .incl li{padding-left:22px;position:relative}
+  .incl li::before{content:"";position:absolute;left:2px;top:7px;width:10px;height:6px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+  .go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--gold);color:var(--black);text-decoration:none;font-weight:800;font-size:17px;padding:16px 18px;border-radius:999px;min-height:52px;transition:background .2s}
+  .go:hover{background:#ffc62e}
+  .next{font-size:13px;color:#55575d;margin-top:10px;text-align:center}
+  .waiting{font-size:14px;color:#55575d;text-align:center;padding:12px;border:1px dashed #d4d4d8;border-radius:12px}
+
+  .cta-band{border-top:1px solid var(--line);padding:46px 0;text-align:center}
+  .cta-band h2{font-size:clamp(32px,4.6vw,50px);margin-bottom:10px}
+  .cta-band p{color:var(--muted);margin-bottom:20px}
+  .cta-band .go{display:inline-flex;width:auto;padding:16px 30px}
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;color:#7c7c84;font-size:13px}
+  footer a{text-underline-offset:2px}
+  footer a:hover{color:#fff}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr}
+    .price{position:static;order:-1}
+  }
+  @media (max-width:520px){
+    .item{padding:20px}
+    .item h2{font-size:27px}
+    .amt b{font-size:50px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img src="assets/logo-dark.png" alt="Triton Electric, LLC" width="113" height="40">
+    <a class="back" href="preview.html">&larr; Back to the preview</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Launch It!</p>
+    <h1>Everything Triton Electric <em>gets.</em></h1>
+    <p class="lead">Mark, here&rsquo;s your plan line by line. One price, everything listed, nothing hidden.</p>
+  </div>
+</section>
+
+<main class="wrap layout">
+  <div class="items">
+
+    <article class="item">
+      <div class="item-head">
+        <span class="num" aria-hidden="true"></span>
+        <div><h2>2 funnel site pages</h2><span class="tag">Unlimited revisions</span></div>
+      </div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Builders &amp; Contractors page:</b> the Plans-to-Power Bid offer, plan-review booking and your build timeline from rough-in to final</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Home Solar &amp; Backup page:</b> an instant price builder for generators, batteries, solar and EV backup, with a rebate check by city, county, state and federal</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your 1-year workmanship guarantee and manufacturer warranties, spelled out</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your logo, colors and photo, real customer reviews, and tap-to-call on every page</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Built for phones first, where most of your customers find you</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Unlimited revisions:</b> we change it until it&rsquo;s right</li>
+      </ul>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <span class="num" aria-hidden="true"></span>
+        <div><h2>Basic SEO + AI search</h2><span class="tag">AEO &middot; GEO</span></div>
+      </div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>69 straight answers</b> to the questions builders and homeowners actually ask</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Business and FAQ markup, so Google and AI assistants like ChatGPT and Gemini can read and quote your answers</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Page titles and descriptions written for Cedar City and Iron County searches</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your service area listed: Cedar City, Enoch, Parowan, Kanarraville, Brian Head and Duck Creek</li>
+      </ul>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <span class="num" aria-hidden="true"></span>
+        <div><h2>VOS Lite</h2><span class="tag">CRM + booking</span></div>
+      </div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Online booking:</b> plan-review calls, site walks and home visits, straight onto your calendar in VOS</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>CRM:</b> every lead and booking saved as a contact, all in one place</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Booking confirmations sent to your customers for you</li>
+      </ul>
+    </article>
+
+    <article class="item guarantee">
+      <div class="item-head">
+        <span class="num" aria-hidden="true"></span>
+        <div><h2>Our guarantee</h2></div>
+      </div>
+      <p class="promise">If it&rsquo;s not working in 90 days, <em>we work for free until it does.</em></p>
+      <p class="sub">From Mindstorm Labs, in writing.</p>
+    </article>
+
+  </div>
+
+  <aside class="price" aria-labelledby="priceTitle">
+    <p class="label">Your plan</p>
+    <h3 id="priceTitle">Triton Electric launch</h3>
+    <p class="amt"><b>$997</b><span>setup</span></p>
+    <p class="amt mo"><b>$100</b><span>/ month</span></p>
+    <p class="today">Today: <strong>$1,097</strong> (setup plus your first month), then $100 a month. Sales tax not added.</p>
+    <ul class="incl">
+      <li>2 funnel site pages, unlimited revisions</li>
+      <li>Basic SEO + AI search (AEO / GEO)</li>
+      <li>VOS Lite: CRM + booking</li>
+      <li>90-day guarantee</li>
+    </ul>
+    <a class="go" data-plan-link hidden>Continue to secure checkout &rarr;</a>
+    <p class="next" data-plan-note hidden>Next: add your name and email, then pay on Stripe&rsquo;s secure page.</p>
+    <p class="waiting" data-plan-missing>Your checkout link is on its way.</p>
+  </aside>
+</main>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Ready to launch?</h2>
+    <p>Your plan is filled in. All that&rsquo;s left is your name, your email and the payment.</p>
+    <a class="go" data-plan-link hidden>Launch It! &rarr;</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    A plan by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">Mindstorm Labs</a> for Triton Electric, LLC.
+    Property of <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">mindstormlabs.dev</a>
+  </div>
+</footer>
+
+<script src="plan-link.js"></script>
+</body>
+</html>
