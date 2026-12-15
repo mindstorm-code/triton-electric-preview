@@ -69,6 +69,13 @@
   .incl{list-style:none;display:grid;gap:6px;margin:0 0 18px;font-size:14px;color:#3f3f46}
   .incl li{padding-left:22px;position:relative}
   .incl li::before{content:"";position:absolute;left:2px;top:7px;width:10px;height:6px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+  .val{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px}
+  .val .v{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}
+  .val .y{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:.4px;text-transform:uppercase;color:#0f0f10;background:var(--gold);padding:2px 12px;border-radius:999px}
+  .total-val{font-size:14.5px;color:#55575d;margin:-6px 0 12px;padding-bottom:12px;border-bottom:1px solid #e4e4e7}
+  .total-val b{color:#0f0f10}
+  .you-pay{font-size:12.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#55575d;margin-bottom:4px}
+  .incl em{display:block;font-style:normal;font-size:12.5px;font-weight:700;color:#a1a1aa}
   .go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--gold);color:var(--black);text-decoration:none;font-weight:800;font-size:17px;padding:16px 18px;border-radius:999px;min-height:52px;transition:background .2s}
   .go:hover{background:#ffc62e}
   .next{font-size:13px;color:#55575d;margin-top:10px;text-align:center}
@@ -117,7 +124,7 @@
     <article class="item">
       <div class="item-head">
         <span class="num" aria-hidden="true"></span>
-        <div><h2>2 funnel site pages</h2><span class="tag">Unlimited revisions</span></div>
+        <div><h2>2 funnel site pages</h2><span class="tag">Unlimited revisions</span><p class="val"><span class="v">$5,000 value</span><span class="y">Today $997</span></p></div>
       </div>
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Builders &amp; Contractors funnel page:</b> sells the Plans-to-Power Bid and books plan reviews</li>
@@ -129,7 +136,7 @@
     <article class="item">
       <div class="item-head">
         <span class="num" aria-hidden="true"></span>
-        <div><h2>Basic SEO + AI search</h2><span class="tag">SEO &middot; AEO &middot; GEO</span></div>
+        <div><h2>Basic SEO + AI search</h2><span class="tag">SEO &middot; AEO &middot; GEO</span><p class="val"><span class="v">$5,000 value</span><span class="y">Included with your pages</span></p></div>
       </div>
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Schema markup:</b> local business (electrician), services, service area and FAQ</li>
@@ -146,7 +153,7 @@
     <article class="item">
       <div class="item-head">
         <span class="num" aria-hidden="true"></span>
-        <div><h2>VOS Lite</h2><span class="tag">CRM + booking</span></div>
+        <div><h2>VOS Lite</h2><span class="tag">CRM + booking</span><p class="val"><span class="v">$500/month value</span><span class="y">$100/month</span></p></div>
       </div>
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Online booking:</b> plan-review calls, site walks and home visits, straight onto your calendar in VOS</li>
@@ -183,13 +190,15 @@
   <aside class="price" aria-labelledby="priceTitle">
     <p class="label">Your plan</p>
     <h3 id="priceTitle">Triton Electric launch</h3>
+    <p class="total-val">Total value <b>$10,000</b> + <b>$500/month</b></p>
+    <p class="you-pay">You pay</p>
     <p class="amt"><b>$997</b><span>setup</span></p>
     <p class="amt mo"><b>$100</b><span>/ month</span></p>
     <p class="today">Today: <strong>$1,097</strong> (setup plus your first month), then $100 a month. Sales tax not added.</p>
     <ul class="incl">
-      <li>2 funnel site pages, unlimited revisions</li>
-      <li>Basic SEO + AI search: Google, Bing, schema, ChatGPT</li>
-      <li>VOS Lite: CRM + booking</li>
+      <li>2 funnel site pages, unlimited revisions <em>$5,000 value</em></li>
+      <li>Basic SEO + AI search: Google, Bing, schema, ChatGPT <em>$5,000 value</em></li>
+      <li>VOS Lite: CRM + booking <em>$500/mo value</em></li>
       <li>90-day &ldquo;it works&rdquo; guarantee</li>
     </ul>
     <a class="go" data-plan-link hidden>Continue to secure checkout &rarr;</a>
