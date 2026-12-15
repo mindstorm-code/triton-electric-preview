@@ -158,6 +158,26 @@
   .slot-count{font-weight:700;color:var(--gray);font-size:15px;min-width:96px;text-align:center}
   .linkbtn-x{background:none;border:0;color:var(--red);font:700 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;min-height:32px}
   @media (prefers-reduced-motion:reduce){.slot-window.roll .slot-reel,.slot-window.land .slot-reel,.slot.spinning .slot-spin svg{animation:none}}
+  /* rebates by level */
+  .rb-title{font-family:var(--display);text-transform:uppercase;font-size:22px;margin:18px 0 4px}
+  .rb-found{font-size:15px;color:var(--gray);margin-bottom:12px}
+  .rb-found b{color:#166534}
+  .levels{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .lvl{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+  .lvl-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}
+  .lvl-h b{font-family:var(--display);text-transform:uppercase;font-size:20px}
+  .lvl-h span{font-size:13px;color:var(--gray);text-align:right}
+  .lvl ul{list-style:none;display:grid;gap:10px}
+  .lvl li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:14px}
+  .lvl li b{display:block;font-size:14.5px}
+  .lvl li span:not(.rchip){display:block;color:var(--gray);font-size:13.5px}
+  .rchip{display:inline-block;white-space:nowrap;font-size:11.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;border-radius:6px;padding:3px 7px;margin-top:1px}
+  .st-ok .rchip{background:#dcfce7;color:#166534}
+  .st-none .rchip{background:#f4f4f5;color:#52525b}
+  .st-ended .rchip{background:#fee2e2;color:#991b1b}
+  .st-wait .rchip{background:#fef3c7;color:#92400e}
+  .st-ok{background:#f0fdf4;border-radius:10px;padding:8px;margin:-4px}
+  @media (max-width:640px){.levels{grid-template-columns:1fr} .lvl li{grid-template-columns:1fr;gap:4px} .rchip{justify-self:start}}
   /* custom system builder */
   .sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .sysopt .from{color:var(--char)!important;font-weight:700;margin-top:2px}
@@ -499,7 +519,7 @@
    "name": "Are there rebates for batteries and solar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate."
+    "text": "Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, Utah's state solar tax credit ended for home solar installed in 2024 or later, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate."
    }
   },
   {
@@ -776,7 +796,7 @@
         <details class="step" id="st-area">
           <summary><h3><span class="n">5</span>Check your rebates</h3><span class="chosen" data-chosen="area">Not checked yet</span></summary>
           <div class="step-body">
-            <p class="hint">Rebates come from your utility, not from Triton. Enter your ZIP and answer one question to see what you may qualify for.</p>
+            <p class="hint">We check every level for the systems you picked: your city, Iron County, Utah (including Rocky Mountain Power) and federal. Enter your ZIP and answer one question.</p>
             <div class="row2">
               <label class="f">ZIP code<input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="84720"></label>
               <fieldset class="f rmp"><legend>Do you get a bill from Rocky Mountain Power?</legend>
@@ -786,6 +806,9 @@
               </fieldset>
             </div>
             <p class="area-msg" id="areaMsg" aria-live="polite"></p>
+            <h4 class="rb-title">Rebates available</h4>
+            <p class="rb-found" id="rbFound" aria-live="polite">No rebate matches these systems right now. Prices shown are what you'd pay.</p>
+            <div class="levels" id="rbLevels"><div class="lvl"><div class="lvl-h"><b>City</b><span>Your city</span></div><ul><li class="st-wait"><span class="rchip">Check</span><div><b>Enter your ZIP</b><span>We check your city once we know where you are.</span></div></li></ul></div><div class="lvl"><div class="lvl-h"><b>County</b><span>Iron County</span></div><ul><li class="st-none"><span class="rchip">None found</span><div><b>No county rebate found</b><span>Iron County has no rebate for these systems that we could find (checked December 2026).</span></div></li></ul></div><div class="lvl"><div class="lvl-h"><b>State</b><span>Utah + Rocky Mountain Power</span></div><ul><li class="st-none"><span class="rchip">None found</span><div><b>No rebate for generators</b><span>Neither Utah nor Rocky Mountain Power offers one right now.</span></div></li></ul></div><div class="lvl"><div class="lvl-h"><b>USA</b><span>Federal</span></div><ul><li class="st-none"><span class="rchip">None found</span><div><b>No federal credit for generators</b><span>There's no federal tax credit for backup generators.</span></div></li></ul></div></div>
           </div>
         </details>
       </div>
@@ -938,7 +961,7 @@
         <details data-topic="Solar"><summary>What size solar system do I need?</summary><p>It depends on how much electricity you use. Many Iron County homes land between 6 and 13 kW, while all-electric homes, EV owners and shops go bigger. Mark sizes it from your past power bills.</p></details>
         <details data-topic="Solar"><summary>Roof mount or ground mount?</summary><p>Roof mount suits most homes and costs less. Ground mount suits acreage, shaded roofs or roofs that face the wrong way, and it's easier to clear of snow.</p></details>
         <details data-topic="Solar"><summary>How does Rocky Mountain Power pay me for extra solar power?</summary><p>Power your panels send back to the grid earns a credit on your Rocky Mountain Power bill. Mark files the interconnection application so your system is approved before it's turned on.</p></details>
-        <details data-topic="Rebates"><summary>Are there rebates for batteries and solar?</summary><p>Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate.</p></details>
+        <details data-topic="Rebates"><summary>Are there rebates for batteries and solar?</summary><p>Yes, for batteries. In Utah, Rocky Mountain Power's Wattsmart Battery program pays $1,000 upfront for an eligible home battery, or $2,000 for a single battery of 10 kW or more (terms effective June 15, 2026). No solar is needed, but you must be on a Time of Use rate, get pre-approval before install and enroll for 4 years. Solar panels themselves have no utility rebate, Utah's state solar tax credit ended for home solar installed in 2024 or later, the federal 30% residential clean energy credit ended for systems installed after December 31, 2025, and generators have no utility rebate.</p></details>
         <details data-topic="Rebates"><summary>What's the catch with the Wattsmart Battery rebate?</summary><p>You agree to a 4-year enrollment where Rocky Mountain Power can draw on your battery at peak times, and you repay part of the rebate if you leave early. It always keeps at least 10% for outages, so plan your battery size with that in mind.</p></details>
         <details data-topic="Rebates"><summary>Is the federal solar tax credit still available?</summary><p>No. The 30% residential clean energy credit ended for systems installed after December 31, 2025, according to the IRS. Be careful with any quote that still counts it.</p></details>
         <details data-topic="The job"><summary>What is a transfer switch and do I need one?</summary><p>A transfer switch safely moves your home's circuits from utility power to backup power. It keeps backup power from flowing onto the utility lines and is the safe, code-correct way to connect backup power. It's included with every backup system.</p></details>
@@ -1073,22 +1096,70 @@ var PRICING = {
     return { lines: lines, total: total, pending: pending, empty: !S.sys.length };
   }
 
+  // Rebates by level: City, County, State (incl. the Utah utility), USA. VERIFIED 2026-12-14:
+  //  City   - no Cedar City / Enoch rebate found (their power is Rocky Mountain Power); Parowan runs its own city power, no published rebate found.
+  //  County - no Iron County rebate found.
+  //  State  - Utah RESTC: residential solar PV installed in 2024+ not eligible (energy.utah.gov). Utah Home Energy Rebates (HEAR/HOMES): paused.
+  //           Rocky Mountain Power Wattsmart Battery (Utah utility program): $1,000 / $2,000 (see PRICING.rebates).
+  //  USA    - 25D (solar + battery) ended after Dec 31, 2025; 25C ended Dec 31, 2025; 30C home EV charger ended after June 30, 2026 (IRS).
   function rebates(){
-    var R = PRICING.rebates, out = { list: [], hints: [] };
+    var R = PRICING.rebates, out = { list: [], hints: [], levels: [] };
     var area = PRICING.zips[S.zip];
     var onRmp = S.rmp === '1' || (S.rmp === '' && area && area.rmp === true);
     var offRmp = S.rmp === '0' || (S.rmp === '' && area && area.rmp === false);
+    var isEv = has('ev') || S.add.indexOf('evcharger') > -1, isGen = has('gen') || (has('portable') && !anyBackup());
+    var row = function(status, title, detail){ return { status: status, title: title, detail: detail }; };
+
+    // City
+    var city = [];
+    if (!area && S.zip.length !== 5) city.push(row('wait', 'Enter your ZIP', 'We check your city once we know where you are.'));
+    else if (area && area.rmp === false) city.push(row('none', area.place + ' City Power', area.place + ' runs its own power company. We found no published rebate for these systems; Mark checks with the city.'));
+    else city.push(row('none', 'No city rebate found', (area ? area.place : 'Your city') + ' has no rebate for these systems that we could find (checked December 2026).'));
+    out.levels.push({ level: 'City', place: area ? area.place : 'Your city', rows: city });
+
+    // County
+    out.levels.push({ level: 'County', place: 'Iron County', rows: [ row('none', 'No county rebate found', 'Iron County has no rebate for these systems that we could find (checked December 2026).') ] });
+
+    // State (and the Utah utility)
+    var st = [];
     if (has('battery')) {
-      if (onRmp) out.list.push({ amount: R.battery.amount, source: R.battery.source, condition: R.battery.condition });
-      else if (offRmp) out.hints.push('Wattsmart Battery is a Rocky Mountain Power program' + (area && area.rmp === false ? ' (' + area.place + ' has its own city power)' : '') + ', so it won\'t apply. Mark checks what your utility offers.');
-      else out.hints.push('Answer the Rocky Mountain Power question in step 5 to check the Wattsmart Battery rebate.');
+      if (onRmp) { st.push(row('ok', money(R.battery.amount) + ' Wattsmart Battery', 'Rocky Mountain Power pays it to you after you enroll ($2,000 if Mark installs a single battery of 10 kW or more). Needs a Time of Use rate and a 4-year enrollment.')); out.list.push({ amount: R.battery.amount, source: R.battery.source, condition: R.battery.condition }); }
+      else if (offRmp) st.push(row('none', 'Wattsmart Battery doesn\'t apply', 'It\'s only for Rocky Mountain Power customers. Mark checks what your utility offers.'));
+      else st.push(row('wait', 'Wattsmart Battery: up to $2,000', 'Answer "Do you get a bill from Rocky Mountain Power?" above to check it.'));
     }
+    if (has('solar')) st.push(row('ended', 'Utah solar tax credit ended', 'Home solar installed in 2024 or later no longer qualifies for Utah\'s Renewable Energy Systems Tax Credit.'));
+    if (isGen) st.push(row('none', 'No rebate for generators', 'Neither Utah nor Rocky Mountain Power offers one right now.'));
+    if (isEv) st.push(row('none', 'No home EV charger rebate', 'Rocky Mountain Power\'s charger rebates are for workplaces and apartments. EV drivers can join its Wattsmart Drive bill credits.'));
+    if (S.add.indexOf('panel') > -1 || S.add.indexOf('smart') > -1) st.push(row('none', 'Utah Home Energy Rebates paused', 'The federally funded state program that covered some panel upgrades is paused in Utah.'));
+    if (!st.length) st.push(row('none', 'Nothing to check yet', 'Pick a system in step 1.'));
+    out.levels.push({ level: 'State', place: 'Utah + Rocky Mountain Power', rows: st });
+
+    // USA
+    var us = [];
+    if (has('battery') || has('solar')) us.push(row('ended', 'Federal 30% solar and battery credit ended', 'It doesn\'t apply to systems installed after December 31, 2025 (IRS, section 25D).'));
+    if (isEv) us.push(row('ended', 'Federal EV charger credit ended', 'It doesn\'t apply to chargers installed after June 30, 2026 (IRS, section 30C).'));
+    if (S.add.indexOf('panel') > -1) us.push(row('ended', 'Federal home improvement credit ended', 'It ended for work placed in service after December 31, 2025 (section 25C).'));
+    if (isGen && !us.length) us.push(row('none', 'No federal credit for generators', 'There\'s no federal tax credit for backup generators.'));
+    if (!us.length) us.push(row('none', 'Nothing to check yet', 'Pick a system in step 1.'));
+    out.levels.push({ level: 'USA', place: 'Federal', rows: us });
+
+    // short notes for the price card
+    if (has('battery') && !onRmp) out.hints.push(offRmp ? 'Wattsmart Battery is a Rocky Mountain Power program, so it won\'t apply.' : 'Answer the Rocky Mountain Power question in step 5 to check the Wattsmart Battery rebate.');
     if (has('battery') || has('solar')) out.hints.push(R.federalNote);
-    if (has('solar')) out.hints.push('Solar panels have no utility rebate right now. Rocky Mountain Power credits the extra power you send back on your bill.');
-    if (has('gen') || has('portable')) out.hints.push('No utility rebate matches generators right now.');
-    if (has('ev') || S.add.indexOf('evcharger') > -1) out.hints.push(R.evNote);
+    if (isGen) out.hints.push('No utility rebate matches generators right now.');
+    if (isEv) out.hints.push(R.evNote);
     out.total = out.list.reduce(function(s, r){ return s + r.amount; }, 0);
     return out;
+  }
+
+  function renderLevels(rb){
+    var label = { ok: 'Available', none: 'None found', ended: 'Ended', wait: 'Check' };
+    $('#rbLevels').innerHTML = rb.levels.map(function(l){
+      return '<div class="lvl"><div class="lvl-h"><b>' + l.level + '</b><span>' + l.place + '</span></div><ul>' + l.rows.map(function(r){
+        return '<li class="st-' + r.status + '"><span class="rchip">' + label[r.status] + '</span><div><b>' + r.title + '</b><span>' + r.detail + '</span></div></li>';
+      }).join('') + '</ul></div>';
+    }).join('');
+    $('#rbFound').innerHTML = rb.list.length ? '<b>' + money(rb.total) + ' in rebates found.</b> It\'s shown in your price card, separate from the installed price.' : 'No rebate matches these systems right now. Prices shown are what you\'d pay.';
   }
 
   function chosen(name, text){ var e = $('[data-chosen="'+name+'"]'); if (e) e.textContent = text; }
@@ -1143,6 +1214,7 @@ var PRICING = {
       $('#rbAfterAmt').textContent = money(Math.max(0, q.total - rb.total));
     }
     $('#rbHints').innerHTML = rb.hints.map(function(h){ return '<li>' + h + '</li>'; }).join('');
+    renderLevels(rb);
     $('#sampleTag').textContent = PRICING.sampleNote;
     $('#mbTotal').textContent = q.empty ? '$0' : money(q.total);
     $('#mbLabel').textContent = rb.list.length ? money(Math.max(0, q.total - rb.total)) + ' after rebate' : 'Your instant price';
