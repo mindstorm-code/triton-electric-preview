@@ -1,51 +1,112 @@
-/* Light / dark switch for the Triton pages (index.html, solar-backup.html).
-   Light is the designed default. Dark is set by theme.js as <html data-theme="dark">
-   and remembered in localStorage ('triton-theme'). The header, hero, outage and
-   footer are already dark, so dark mode only re-colors the light sections and cards. */
+/* Two full looks for the Triton pages (index.html, solar-backup.html), switched by theme.js.
+   LIGHT (default, no data-theme): mostly light. Header, hero and booking go light.
+     Dark accents kept: instant-price card, featured review, Meet Mark, outage steps, footer, phone bar.
+   DARK (data-theme="dark"): mostly dark. Every section goes dark.
+     Light accents: the Plans-to-Power offer card, the instant-price card, the featured review.
+   The red trust bar and the gold test banner stay the same in both. */
 
-/* the switch button (always sits on the dark header) */
 :where(.nav-r){display:flex;align-items:center;gap:12px}
 .theme-btn{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border-radius:999px;border:1.5px solid #4a4b52;background:transparent;color:#fff;cursor:pointer;transition:border-color .15s,background .15s}
-.theme-btn:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.theme-btn:hover{border-color:currentColor;background:rgba(127,127,127,.1)}
 .theme-btn svg{width:20px;height:20px}
 .theme-btn .i-sun{display:none}
 html[data-theme="dark"] .theme-btn .i-sun{display:block}
 html[data-theme="dark"] .theme-btn .i-moon{display:none}
 
-/* palette */
+/* =========================== LIGHT =========================== */
+html:not([data-theme="dark"]){--l-ink:#1c1d20;--l-soft:#4b4d53;--l-cream:#faf8f5;--l-line:#e4e4e7;--amber:#a35a00}
+
+/* header */
+html:not([data-theme="dark"]) header{background:rgba(255,255,255,.96);color:var(--l-ink);border-bottom-color:var(--l-line);backdrop-filter:saturate(1.4) blur(8px)}
+html:not([data-theme="dark"]) header .brand img{content:url(assets/logo-light.png)}
+html:not([data-theme="dark"]) header .brand small{color:#6b6d73}
+html:not([data-theme="dark"]) header .brand-txt{color:var(--l-ink)}
+html:not([data-theme="dark"]) header .links a{color:var(--l-soft)}
+html:not([data-theme="dark"]) header .links a:hover{color:var(--red)}
+html:not([data-theme="dark"]) header .nav-r .out{color:var(--red)}
+html:not([data-theme="dark"]) .theme-btn{color:var(--l-ink);border-color:#c9cad0}
+
+/* hero */
+html:not([data-theme="dark"]) .hero{background:radial-gradient(1000px 480px at 88% -10%,rgba(200,16,46,.10),transparent 60%),radial-gradient(800px 420px at 5% 110%,rgba(245,179,1,.14),transparent 60%),linear-gradient(170deg,#ffffff 0%,var(--l-cream) 100%);color:var(--l-ink);border-bottom:1px solid var(--l-line)}
+html:not([data-theme="dark"]) .hero .lead,
+html:not([data-theme="dark"]) .hero .from,
+html:not([data-theme="dark"]) .hero .ratings,
+html:not([data-theme="dark"]) .hero .promise-list{color:var(--l-soft)}
+html:not([data-theme="dark"]) .hero .lead b,
+html:not([data-theme="dark"]) .hero .from b{color:var(--l-ink)}
+html:not([data-theme="dark"]) .hero .eyebrow{color:var(--amber)}
+html:not([data-theme="dark"]) .hero:has(.offer) .eyebrow{background:#fff;border-color:var(--l-line);color:var(--l-ink)}
+html:not([data-theme="dark"]) .hero h1 em{color:var(--red)}
+html:not([data-theme="dark"]) .hero .stars{color:#d99a00}
+html:not([data-theme="dark"]) .hero .btn-ghost{color:var(--l-ink);border-color:var(--l-ink)}
+html:not([data-theme="dark"]) .hero .btn-ghost:hover{background:var(--l-ink);color:#fff}
+html:not([data-theme="dark"]) .steps3{background:#fff;border-color:var(--l-line);box-shadow:0 12px 30px rgba(15,15,16,.06)}
+html:not([data-theme="dark"]) .steps3 b{color:#fff}
+html:not([data-theme="dark"]) .steps3 li:last-child b{color:var(--black)}
+html:not([data-theme="dark"]) .promise-list svg{color:var(--red)}
+html:not([data-theme="dark"]) .offer{box-shadow:0 24px 50px rgba(15,15,16,.12);border:1px solid var(--l-line);border-top:6px solid var(--red)}
+
+/* booking */
+html:not([data-theme="dark"]) .book{background:linear-gradient(170deg,var(--l-cream),#f1efeb);color:var(--l-ink)}
+html:not([data-theme="dark"]) .book p,
+html:not([data-theme="dark"]) .who-card span{color:var(--l-soft)}
+html:not([data-theme="dark"]) :is(.who-card,.callbox){background:#fff;border-color:var(--l-line)}
+html:not([data-theme="dark"]) .callbox a.big{color:var(--l-ink)}
+html:not([data-theme="dark"]) .callbox p{color:var(--l-soft)!important}
+html:not([data-theme="dark"]) .book form{border:1px solid var(--l-line);box-shadow:0 16px 40px rgba(15,15,16,.08)}
+html:not([data-theme="dark"]) .book .btn-ghost{color:var(--l-ink);border-color:var(--l-ink)}
+html:not([data-theme="dark"]) .book .recap li{color:var(--l-ink)}
+
+/* =========================== DARK =========================== */
 html[data-theme="dark"]{
   color-scheme:dark;
   --gray:#a6a6ae; --line:#2e2f35; --light:#141416; --cream:#141416;
   --d-bg:#0f0f10; --d-card:#1a1b1e; --d-card2:#222328; --d-text:#ececef; --d-border:#33343a;
 }
 html[data-theme="dark"] body{background:var(--d-bg);color:var(--d-text)}
+html[data-theme="dark"] :is(.services,.reviews-sec,.quote,.warranty,#who,#process,#compare,#faq,.about,.outage){background:var(--d-bg);color:var(--d-text)}
+html[data-theme="dark"] .about{border-top:1px solid var(--d-border);border-bottom:1px solid var(--d-border)}
 
-/* light sections become dark */
-html[data-theme="dark"] :is(.services,.reviews-sec,.quote,.warranty,#who,#process,#compare,#faq){background:var(--d-bg);color:var(--d-text)}
-
-/* white cards become dark cards */
-html[data-theme="dark"] :is(.offer,.svc,.rev,.who article,form,form.cal,form.lead,.warr-main,.warr-makers,.step,.opt,.card,.sys,.lvl,.incl,.cal-quote,.cal-type,.cal-day,.cal-slot,.seg-opts label,.seg3 button,.seg3 label,.sysopt,.faq-tabs button,.faq-arrow,.chip,.t b){background:var(--d-card);color:var(--d-text);border-color:var(--d-border)}
+/* cards go dark */
+html[data-theme="dark"] :is(.svc,.rev,.who article,form,form.cal,form.lead,.warr-main,.warr-makers,.step,.opt,.card,.sys,.lvl,.incl,.cal-quote,.cal-type,.cal-day,.cal-slot,.seg-opts label,.seg3 button,.seg3 label,.sysopt,.faq-tabs button,.faq-arrow,.chip,.t b){background:var(--d-card);color:var(--d-text);border-color:var(--d-border)}
 html[data-theme="dark"] :is(input,select,textarea){background:var(--d-card2);color:var(--d-text);border-color:#45464d}
 html[data-theme="dark"] :is(input,textarea)::placeholder{color:#8a8a92}
-
-/* chosen options: red tint instead of pale pink */
-html[data-theme="dark"] :is(.seg label:has(input:checked),.addon:has(input:checked),.seg-opts label:has(input:checked),.cal-type:has(input:checked),.cal-day:has(input:checked),.cal-slot:has(input:checked),.promise){background:rgba(200,16,46,.16);border-color:var(--red);color:var(--d-text)}
-
-/* text that was hard-coded dark */
-html[data-theme="dark"] :is(h1,h2,h3,h4,summary,dt,legend,label,th,td,.warr-list dd b,.cal-day b,.cal-type b,.who li,.svc li,.stack li,.step h3,.sys dd,.sys dt,.lvl-h,.area-msg b,.cfg-sub,.seg-opts label .p,.sysopt .from){color:var(--d-text)}
-html[data-theme="dark"] :is(.step h3 .n){background:#3a3b42;color:#fff}
+html[data-theme="dark"] :is(.seg label:has(input:checked),.addon:has(input:checked),.seg-opts label:has(input:checked),.cal-type:has(input:checked),.cal-day:has(input:checked),.cal-slot:has(input:checked)){background:rgba(200,16,46,.16);border-color:var(--red);color:var(--d-text)}
+html[data-theme="dark"] :is(h1,h2,h3,h4,summary,dt,legend,label,th,td){color:var(--d-text)}
+html[data-theme="dark"] .warr-list dd b,html[data-theme="dark"] .cal-day b,html[data-theme="dark"] .cal-type b,html[data-theme="dark"] .who li,html[data-theme="dark"] .svc li,html[data-theme="dark"] .step h3,html[data-theme="dark"] .sys dd,html[data-theme="dark"] .sys dt,html[data-theme="dark"] .lvl-h,html[data-theme="dark"] .area-msg b,html[data-theme="dark"] .cfg-sub,html[data-theme="dark"] .seg-opts label .p{color:var(--d-text)}
+html[data-theme="dark"] .step h3 .n{background:#3a3b42;color:#fff}
 html[data-theme="dark"] thead th{background:var(--d-card2)}
 html[data-theme="dark"] td{border-color:var(--d-border)}
-
-/* buttons drawn for a white background */
 html[data-theme="dark"] :is(.btn-ghost-dark,.btn-line-dark){background:transparent;color:#fff;border-color:#8a8a92}
 html[data-theme="dark"] .faq-next{background:var(--d-card2);color:#fff;border-color:var(--d-border)}
 html[data-theme="dark"] .seal{box-shadow:0 0 0 3px var(--d-card),0 0 0 6px var(--red)}
-
-/* keep these exactly as designed */
 html[data-theme="dark"] .test-banner{color:#0f0f10}
 html[data-theme="dark"] .test-banner a:not(.plan-cta){color:inherit}
 html[data-theme="dark"] .sysopt .from{color:var(--d-text)!important}
 html[data-theme="dark"] .sysopt.incl{background:rgba(21,128,61,.16);border-color:#2f8f55}
 html[data-theme="dark"] .incl-note{color:#86efac!important}
-html[data-theme="dark"] :is(.linkbtn,.who a,.svc a,.also a,.promise b,.offer .label){color:#ff6b80}
+html[data-theme="dark"] :is(.linkbtn,.who a,.svc a,.also a){color:#ff6b80}
+
+/* light accents in dark mode */
+/* 1. the offer card stays white (its own styles) */
+html[data-theme="dark"] .offer{box-shadow:0 30px 60px rgba(0,0,0,.6)}
+html[data-theme="dark"] .offer :is(h2,h3,li,b){color:var(--char)}
+html[data-theme="dark"] .offer :is(.sub,.stack li span){color:#55575d}
+/* 2. the instant-price card flips to white */
+html[data-theme="dark"] .sum{background:#fff;color:var(--char);box-shadow:0 24px 50px rgba(0,0,0,.55)}
+html[data-theme="dark"] .sum :is(h3,b){color:var(--char)!important}
+html[data-theme="dark"] .sum .lines{color:#3f4147;border-bottom-color:#e4e4e7}
+html[data-theme="dark"] .sum :is(.tlabel,.note,.small,.rb-hints){color:#55575d}
+html[data-theme="dark"] .sum .note a{color:var(--red)}
+html[data-theme="dark"] .sum .total{color:var(--red)}
+html[data-theme="dark"] .sum .sum-warr{color:#166534}
+html[data-theme="dark"] .sum .rebates{background:#f4f4f5;color:#3f4147}
+html[data-theme="dark"] .sum .rebates :is(.rb-h,b){color:var(--char)}
+html[data-theme="dark"] .sum .btn-line{color:var(--char);border-color:#c9cad0}
+html[data-theme="dark"] .sum .btn-line:hover{border-color:var(--char)}
+html[data-theme="dark"] :is(#shareBtn,#textBtn,#copyBtn){color:#3f4147}
+html[data-theme="dark"] .sum .toast{background:#f0fdf4;border-color:#86efac;color:#166534}
+/* 3. the featured review flips to white */
+html[data-theme="dark"] .feature-review{background:#fff;color:var(--char)}
+html[data-theme="dark"] .feature-review cite{color:#55575d}
+html[data-theme="dark"] .feature-review .job{background:#f4f4f5;color:var(--char)}
