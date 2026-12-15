@@ -27,6 +27,9 @@
   .toggle button[aria-pressed="true"]{color:#fff}
   .toggle button small{display:block;font-weight:500;font-size:12px;opacity:.85}
 
+  .get{background:#c8102e;color:#fff;text-decoration:none;font:700 14px Inter,system-ui,sans-serif;padding:11px 18px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+  .get:hover{background:#9e0c24}
+  [hidden]{display:none!important}
   .view{display:flex;gap:6px}
   .view button{border:1px solid #3a3b42;background:transparent;color:#cfcfd5;border-radius:10px;padding:9px 12px;font:600 13px Inter,system-ui,sans-serif;cursor:pointer;min-height:40px}
   .view button[aria-pressed="true"]{background:#fff;color:#111;border-color:#fff}
@@ -40,6 +43,7 @@
     .bar{padding:10px 12px}
     .title{display:none}
     .view{display:none}
+    .get{order:3;width:100%;justify-content:center}
     .toggle{min-width:100%}
     .toggle{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:100%}
     .toggle button{font-size:13.5px;padding:8px 8px;white-space:normal;line-height:1.15;min-width:0}
@@ -62,6 +66,8 @@
     <button type="button" data-site="builders" aria-pressed="true">Builders &amp; Contractors<small>New construction, additions, solar</small></button>
     <button type="button" data-site="solar" aria-pressed="false">Home Solar &amp; Backup<small>Solar, batteries, generators</small></button>
   </div>
+
+  <a class="get" data-plan-link hidden>Get started with this site &rarr;</a>
 
   <div class="view" role="group" aria-label="Screen size">
     <button type="button" data-view="desktop" aria-pressed="true">Computer</button>
@@ -117,5 +123,6 @@
     show((location.hash || '#builders').slice(1), false);
   })();
 </script>
+<script src="plan-link.js"></script>
 </body>
 </html>

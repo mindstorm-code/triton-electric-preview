@@ -384,6 +384,8 @@
   .foot-badge{width:72px;height:72px;margin-bottom:12px}
   .test-banner{background:#f5b301;color:#0f0f10;text-align:center;font:600 13.5px Inter,system-ui,sans-serif;padding:7px 14px;line-height:1.4}
   .test-banner b{font-weight:800}
+  .test-banner .plan-cta{display:inline-block;margin-left:8px;background:#0f0f10;color:#fff;text-decoration:none;padding:3px 12px;border-radius:999px;font-weight:700}
+  .test-banner .plan-cta:hover{background:var(--red);color:#fff}
   .test-banner a,.concept-note a,.property a{color:inherit;text-decoration:underline;text-underline-offset:2px}
   .test-banner a:hover,.concept-note a:hover,.property a:hover{color:var(--red)}
   .concept-note a:hover,.property a:hover{color:#fff}
@@ -461,7 +463,7 @@
 </script>
 </head>
 <body>
-<div class="test-banner" role="note"><b>Test site by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">Mindstorm Labs</a>.</b> Not the official Triton Electric website. Prices are samples, and booking and forms don't send anything.</div>
+<div class="test-banner" role="note"><b>Test site by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener">Mindstorm Labs</a>.</b> Not the official Triton Electric website. Prices are samples, and booking and forms don't send anything. <a class="plan-cta" data-plan-link hidden>Mark: see your plan and get started &rarr;</a></div>
 
 <header>
   <div class="wrap nav">
@@ -1442,5 +1444,6 @@ var PRICING = {
     });
   })();
 </script>
+<script src="plan-link.js"></script>
 </body>
 </html>
