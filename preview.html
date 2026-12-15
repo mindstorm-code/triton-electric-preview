@@ -23,15 +23,18 @@
   .title span{font-size:13px;color:#a1a1aa}
 
   /* the site toggle */
-  .toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#26272c;border:1px solid #3a3b42;border-radius:999px;padding:4px;min-width:min(470px,100%);flex:none}
-  .toggle .thumb{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:#c8102e;transition:transform .25s ease}
+  .seg{display:flex;align-items:stretch;background:#26272c;border:1px solid #3a3b42;border-radius:999px;padding:4px;gap:4px;flex:none;max-width:100%}
+  .toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;background:transparent;border:0;border-radius:999px;padding:0;min-width:min(470px,100%);flex:none}
+  .toggle .thumb{position:absolute;top:0;bottom:0;left:0;width:50%;border-radius:999px;background:#c8102e;transition:transform .25s ease}
   .toggle[data-site="solar"] .thumb{transform:translateX(100%)}
   .toggle button{position:relative;z-index:1;border:0;background:transparent;color:#cfcfd5;font:700 15px Inter,system-ui,sans-serif;padding:11px 16px;border-radius:999px;cursor:pointer;white-space:nowrap;min-height:44px}
   .toggle button[aria-pressed="true"]{color:#fff}
   .toggle button small{display:block;font-weight:500;font-size:12px;opacity:.85}
 
-  .get{background:#c8102e;color:#fff;text-decoration:none;font:700 14px Inter,system-ui,sans-serif;padding:11px 18px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
-  .get:hover{background:#9e0c24}
+  .launch{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;text-decoration:none;color:#0f0f10;background:#f5b301;font:800 15px Inter,system-ui,sans-serif;padding:11px 22px;border-radius:999px;white-space:nowrap;min-height:44px;transition:background .2s,transform .2s}
+  .launch small{display:block;font-weight:600;font-size:12px;opacity:.8}
+  .launch:hover{background:#ffc62e}
+  .launch::before{content:"";position:absolute;left:-3px;top:22%;bottom:22%;width:1px;background:#3a3b42}
   [hidden]{display:none!important}
   .view{display:flex;gap:6px}
   .view button{border:1px solid #3a3b42;background:transparent;color:#cfcfd5;border-radius:10px;padding:9px 12px;font:600 13px Inter,system-ui,sans-serif;cursor:pointer;min-height:40px}
@@ -56,8 +59,11 @@
     .title{display:none}
     .view{display:none}
     .bar{flex-wrap:wrap}
-    .right{width:100%}
-    .get{width:100%;justify-content:center}
+    .seg{flex-wrap:wrap;width:100%;border-radius:22px}
+    .seg .toggle{width:100%}
+    .launch{width:100%;padding:9px 12px}
+    .launch::before{display:none}
+    .right{display:none}
     .toggle{min-width:100%}
     .toggle{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:100%}
     .toggle button{font-size:13.5px;padding:8px 8px;white-space:normal;line-height:1.15;min-width:0}
@@ -75,15 +81,16 @@
     <span>Two sample sites by <a href="https://mindstormlabs.dev" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Mindstorm Labs</a>. Flip between them.</span></div>
   </div>
 
+  <div class="seg">
   <div class="toggle" id="toggle" data-site="builders" role="group" aria-label="Choose which site to view">
     <span class="thumb" aria-hidden="true"></span>
     <button type="button" data-site="builders" aria-pressed="true">Builders &amp; Contractors<small>New construction, additions, solar</small></button>
     <button type="button" data-site="solar" aria-pressed="false">Home Solar &amp; Backup<small>Solar, batteries, generators</small></button>
   </div>
+    <a class="launch" data-plan-link hidden>Launch It!<small>See your plan &amp; get started</small></a>
+  </div>
 
   <div class="right">
-  <a class="get" data-plan-link hidden>Get started with this site &rarr;</a>
-
   <div class="view" role="group" aria-label="Screen size">
     <button type="button" data-view="desktop" aria-pressed="true">Computer</button>
     <button type="button" data-view="phone" aria-pressed="false">Phone</button>
